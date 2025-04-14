@@ -1,0 +1,1685 @@
+frame_00000.jpg
+[158, 342, 644, 631], Metal Door, Two gray metal doors with handles and hinges, Metal, Good, Doors appear functional with no obvious damage.
+[40, 278, 111, 335], Ceiling light, Fluorescent lighting fixture, Metal and Glass, Good, The fixture seems intact and functional.
+[409, 625, 503, 674], Electrical outlet, White outlet with four sockets, Plastic, Good, Outlet appears to be undamaged.
+[505, 5, 1000, 998], Floor, Dark red floor, PVC, Good, Floor appears undamaged.
+frame_00001.jpg
+[161, 336, 650, 632], Door, Gray metal double door with handles, Metal, Good, Doors appear functional with no significant damage.
+[434, 620, 502, 672], Electrical outlet, A white square electrical outlet with several plug sockets, Plastic, Good, Clean appearance and intact structure.
+[127, 278, 174, 403], Ceiling light, A dark-colored ceiling-mounted light fixture, Metal and plastic, Good, Solid and complete structure.
+[463, 0, 516, 107], Floor, A red floor, Unknown, Good, No obvious damage, evenly colored.
+frame_00002.jpg
+[113, 325, 164, 500], Pipes, Metal pipes connected to the ceiling, Metal, Good, They are clean and appear to be in good condition.
+[172, 21, 230, 237], Window, Bright rectangular window, Glass, Good, Clean and functional.
+[334, 271, 836, 544], Door, Double gray metal door with handles, Metal, Good, Minimal signs of wear.
+[421, 587, 471, 779], Light Switch, White electrical outlet with four switches, Plastic, Good, Clean and functional with no visible cracks.
+[556, 559, 687, 619], Light Switch, White electrical outlet with four switches, Plastic, Good, Clean and functional with no visible cracks.
+frame_00003.jpg
+Here are the bounding box detections:
+```txt
+[400, 56, 587, 257], Window, A rectangular window with white light coming through, Glass and Metal, Good, No visible damage.
+[610, 252, 1000, 346], Door, Gray metal door with a red sign on the wall nearby, Metal, Good, The door appears to be in good condition with no visible damage.
+[600, 342, 1000, 565], Door, Gray metal door, Metal, Good, No visible damage.
+[879, 575, 1000, 657], Electrical Outlet, A white electrical outlet with several outlets, Plastic, Good, The outlet appears to be in good condition with no visible damage.
+```
+frame_00004.jpg
+[22, 2, 523, 648], Ceiling, Concrete ceiling with lighting fixtures and piping, Concrete, Good, Surface is slightly rough, some pipes are in place, but no significant damage is visible.
+[315, 25, 509, 464], Lighting fixture, Linear fluorescent lighting fixture, Metal, Good, Clean lines and even light distribution suggest proper maintenance.
+[457, 69, 633, 278], Window, Rectangular window with bright light filtering through, Glass, Good, Clean glass with minimal obstructions.
+[568, 278, 677, 448], Window, Small rectangular window with natural light, Glass, Good, Frame appears intact and window clean.
+[676, 534, 953, 713], Door, Flush door with a small handle, Metal, Good, Minor wear around the handle is visible, but the door seems well-maintained overall.
+[679, 645, 964, 896], Door, Door with grey surface, Metal, Good, No visible damage.
+[937, 502, 973, 611], Electrical Outlet, White electrical outlet, Plastic, Good, Appears functional and undamaged.
+frame_00005.jpg
+[0, 5, 197, 128], Window, Rectangular window with dark frame, Glass and Metal, Good, Appears intact with clear glass.
+[215, 121, 459, 324], Window, Rectangular window with dark frame, Glass and Metal, Good, No visible damage.
+[313, 336, 459, 543], Window, Rectangular window with dark frame, Glass and Metal, Good, Frame appears intact.
+[427, 609, 952, 856], Door, Solid metal door, Metal, Good, Shows minor signs of wear, possibly slight scratches.
+[4, 156, 207, 529], Ceiling Light, Long fluorescent ceiling light fixture, Metal and Plastic, Good, Appears functional, some casing may be slightly aged.
+[766, 1, 998, 1000], Floor, Flat surface with possible carpeting or linoleum, Unknown, Good, Appears clean and undamaged.
+frame_00006.jpg
+[32, 114, 152, 300], Window, Rectangular window with bright light shining through, Glass and Metal, Good, No visible cracks or damage.
+[0, 331, 110, 551], Window, Rectangular window with bright light shining through, Glass and Metal, Good, No visible cracks or damage.
+[158, 654, 795, 950], Door, Gray solid door with a metal handle, Metal, Good, Minimal wear and tear with functional handle.
+frame_00007.jpg
+[332, 2, 659, 219], Mirror, Rectangular mirror reflecting a room with metallic structures, Glass, Good, The mirror appears to be intact with no visible cracks or scratches.
+[15, 237, 182, 441], Window, Rectangular window with a metallic frame, Glass and Metal, Good, The window appears to be in good condition with no visible damage.
+[6, 476, 128, 704], Window, Rectangular window with a metallic frame, Glass and Metal, Good, The window appears to be in good condition with no visible damage.
+frame_00008.jpg
+[383, 0, 494, 113], Window, Small window with a reflective glass pane and dark frame, Glass and metal, Good, Appears intact with minimal wear.
+[317, 468, 459, 672], Window, Rectangular window with reflective glass and dark frame, Glass and metal, Good, Seemingly well-maintained with no major flaws.
+[300, 250, 461, 463], Window, Rectangular window with reflective glass and dark frame, Glass and metal, Good, Appears functional and undamaged.
+[12, 96, 163, 591], Ceiling Light, Rectangular fluorescent light fixture, Metal and plastic, Good, Intact and appears to be functioning.
+frame_00009.jpg
+[541, 70, 616, 200], Window, Rectangular window with a visible glass pane, Glass and Metal, Good, Clear glass with minimal visible imperfections.
+[516, 143, 640, 343], Window, Rectangular window partially covered by a dark curtain, Glass and Fabric, Good, Curtain appears intact with no significant tears.
+[478, 336, 614, 517], Window, Rectangular window with a visible glass pane, Glass and Metal, Good, Clear glass with minimal visible imperfections.
+[467, 543, 596, 754], Window, Rectangular window with a visible glass pane, Glass and Metal, Good, Clear glass with minimal visible imperfections.
+frame_00010.jpg
+[0, 224, 158, 715], Ceiling Light, Linear fluorescent light fixture, Metal and Plastic, Good, Appears intact and functional.
+[318, 426, 483, 607], Window, Rectangular window with visible frame, Glass and Metal/Plastic, Good, Glass is clear, frame seems undamaged.
+[283, 627, 431, 860], Window, Rectangular window with visible frame, Glass and Metal/Plastic, Good, No visible cracks or damage.
+[377, 266, 533, 370], Window, Rectangular window with visible frame, Glass and Metal/Plastic, Good, The frame and the glass seem fine.
+[410, 160, 533, 280], Window, Rectangular window with visible frame, Glass and Metal/Plastic, Good, The frame and the glass seem fine.
+frame_00011.jpg
+[271, 0, 700, 330], Mirror, Large rectangular mirror reflecting the interior of a room, Glass, Good, Clear reflection, indicating a clean surface.
+[14, 432, 184, 666], Window, Rectangular window with visible frame, Glass and Metal, Good, Appears intact with a clean frame.
+[54, 719, 186, 926], Window, Arched window with visible frame, Glass and Metal, Good, Intact with minimal signs of wear.
+[135, 118, 277, 326], Window, Rectangular window with frame visible, Glass and Metal, Good, Frame appears undamaged.
+[67, 233, 128, 440], Window, Rectangular window with frame visible, Glass and Metal, Good, Intact with visible frame.
+frame_00012.jpg
+[117, 0, 577, 338], Mirror, A large rectangular mirror reflects the interior of a room, Glass, Good, Reflective surface is clear with no obvious cracks or chips.
+[31, 121, 149, 216], Window, Rectangular window pane allowing natural light to enter, Glass, Good, Window appears intact and clean, providing clear illumination.
+frame_00013.jpg
+[124, 0, 599, 420], Mirror, Large rectangular mirror with a reflective surface, Glass, Good, Reflective surface is intact and appears clean with no visible cracks.
+[31, 121, 153, 250], Window, Rectangular window letting in bright light, Glass, Good, Intact panes with no apparent damage or obstruction.
+frame_00014.jpg
+```txt
+[378, 1, 929, 440], Mirror, A large rectangular mirror reflecting a gym or dance studio interior, Glass, Good, Reflects the environment clearly with minimal distortion visible.
+[259, 152, 380, 268], Window, A rectangular window letting in natural light, Glass and Metal, Good, Appears intact with no cracks visible.
+[222, 132, 336, 248], Window, A rectangular window letting in natural light, Glass and Metal, Good, Appears intact with no cracks visible.
+[66, 519, 278, 777], Window, A rectangular window letting in natural light, Glass and Metal, Good, Appears intact with no cracks visible.
+[87, 768, 253, 974], Window, A rectangular window letting in natural light, Glass and Metal, Good, Appears intact with no cracks visible.
+```
+frame_00015.jpg
+[210, 4, 442, 102], Ceiling Light, A rectangular-shaped light fixture with a white diffuser, Metal and Plastic, Good, The fixture appears complete and illuminated, indicating proper functioning.
+[396, 119, 566, 294], Window, Rectangular window with a frame, Glass and Metal, Good, Window is intact and allows light to pass through.
+[340, 524, 510, 744], Window, Rectangular window with a frame, Glass and Metal, Good, Window is intact and allows light to pass through.
+[310, 763, 467, 973], Window, Rectangular window with a frame, Glass and Metal, Good, Window is intact and allows light to pass through.
+[650, 1, 998, 447], Mirror, A large rectangular mirror reflecting an interior space, Glass and Metal, Good, The mirror appears to be clear and free of any cracks or breaks.
+frame_00016.jpg
+[632, 2, 997, 513], Mirror, Rectangular mirror reflecting an interior space with structural beams and light sources, Glass, Good, The surface is clear and reflective, suggesting it is well-maintained.
+[376, 791, 497, 996], Window, Rectangular window with visible light shining through, Glass and Metal, Good, The window is intact, with no apparent cracks or damage.
+[376, 578, 538, 784], Window, Rectangular window with visible light shining through, Glass and Metal, Good, The window is intact, with no apparent cracks or damage.
+[466, 174, 589, 378], Window, Rectangular window with visible light shining through, Glass and Metal, Good, The window is intact, with no apparent cracks or damage.
+[201, 2, 486, 265], Ceiling light, Long, tubular light fixture emitting a bright light, Metal and Plastic, Good, The light fixture appears fully functional with no visible damage.
+frame_00017.jpg
+[431, 4, 992, 563], Mirror, Large rectangular mirror reflecting an interior space with pillars and flooring, Glass, Good, Reflects the interior space clearly, with no visible cracks.
+[224, 163, 382, 341], Window, Rectangular window with a metal frame, Metal and Glass, Good, Clean glass and intact frame.
+[166, 636, 323, 854], Window, Rectangular window with a metal frame, Metal and Glass, Good, Clean glass and intact frame.
+[228, 899, 341, 1000], Window, Rectangular window with a metal frame, Metal and Glass, Good, Clean glass and intact frame.
+frame_00018.jpg
+Here are the bounding box detections:
+```txt
+[124, 0, 764, 543], Mirror, Large, curved mirror reflecting an empty room with red flooring, Glass, Good, Clear reflection with no visible scratches or cracks.
+[16, 98, 166, 268], Window, Rectangular window with bright light shining through, Glass, Good, Clean glass and intact frame.
+[6, 649, 192, 839], Window, Rectangular window with bright light shining through, Glass, Good, Clean glass and intact frame.
+```
+frame_00019.jpg
+[232, 508, 466, 592], Woman, Woman in dark clothing, Fabric, Good, Appears in good condition with no visible damage.
+[0, 0, 615, 726], Mirror, Large mirror reflecting the interior of a building, Glass, Good, Reflects the scene accurately with no visible scratches or breaks.
+frame_00020.jpg
+[253, 31, 881, 743], Mirror, Large mirror reflecting an empty room, Glass, Good, Appears intact with no visible cracks or scratches.
+[80, 178, 290, 389], Window, Rectangular opening with glass panes, Glass, Good, Clean and functional, allowing natural light.
+[683, 1, 906, 1000], Floor, Red floor, Concrete, Good, Clean and functional.
+[459, 560, 735, 678], Person, A woman standing with a bag in her hand, Clothing, Good, Clean and functional.
+frame_00021.jpg
+[0, 0, 436, 934], Ceiling, Gray ceiling with pipes and fixtures, Concrete, Good, No visible damage, appears well-maintained.
+[367, 2, 473, 113], Ceiling Light, Rectangular light fixture, Metal and Glass, Good, Functional appearance with intact components.
+[399, 197, 546, 411], Window, Rectangular window with metal frame, Glass and Metal, Good, Intact glass, frame in good condition.
+[326, 693, 481, 901], Window, Rectangular window with metal frame, Glass and Metal, Good, Intact glass, frame in good condition.
+[363, 921, 442, 999], Window, Rectangular window with metal frame, Glass and Metal, Good, Intact glass, frame in good condition.
+[614, 6, 997, 761], Mirror, Large reflective surface, Glass, Good, Clear reflection with no visible scratches or cracks.
+[768, 534, 997, 660], Person, A woman wearing a sweater and pants, Fabric, Good, Appears to be in good condition.
+frame_00022.jpg
+```txt
+[0, 0, 297, 979], Ceiling, Concrete ceiling with metal pipes and wiring, Concrete and Metal, Good, No visible damage to the structure.
+[19, 0, 300, 357], Ceiling Light, Long, curved fluorescent light fixture, Metal and Plastic, Good, Intact and brightly lit.
+[412, 241, 558, 454], Window, Rectangular window with a white frame, Glass and Metal, Good, The window appears intact and clean.
+[369, 741, 515, 932], Window, Rectangular window with a white frame, Glass and Metal, Good, The window appears intact and clean.
+[414, 926, 487, 993], Window, Rectangular window with a white frame, Glass and Metal, Good, The window appears intact and clean.
+[650, 5, 998, 770], Mirror, Large mirror reflecting the interior of the room, Glass, Good, The mirror reflects the room clearly with no cracks or blemishes visible.
+[810, 535, 998, 653], Person, A person standing in the room wearing dark clothes, Clothing, Good, The person appears to be unharmed.
+```
+frame_00023.jpg
+Here are the bounding box detections:
+```txt
+[415, 504, 694, 608], Person, A woman with long hair wearing a dark top and pants, Fabric, Good, No visible damage to the clothing.
+[0, 202, 149, 444], Window, Rectangular window with a bright sky visible through the panes, Glass and Metal, Good, Frame and glass appear intact.
+[649, 4, 866, 841], Floor, Red-brown surface with a glossy finish, likely polished, Concrete, Good, Even surface with only minor scuff marks.
+```
+frame_00024.jpg
+[228, 485, 514, 618], Person, A woman wearing glasses, long-sleeved shirt, and leggings, and holding a water bottle, Fabric, Good, Clothing appears clean and intact.
+[288, 699, 436, 848], Shelving Unit, Black shelving unit with multiple compartments, likely for shoes, Metal, Good, Structure seems sturdy, with compartments appearing undamaged.
+[20, 14, 689, 966], Mirror, Large rectangular mirror with a metal frame, Glass and Metal, Good, Mirror shows reflections clearly with no visible cracks or scratches.
+frame_00025.jpg
+Here are the bounding box detections:
+```txt
+[232, 524, 525, 628], Person, A woman in a dark long-sleeved shirt and pants., Fabric, Good, The clothing appears to be in good condition.
+[308, 732, 433, 883], Radiator, A dark radiator with a repetitive pattern., Metal, Good, The radiator looks structurally sound with no obvious signs of damage.
+```
+frame_00026.jpg
+Here are the bounding box detections:
+```txt
+[117, 274, 316, 550], Window, Rectangular window with multiple panes, Glass and Metal, Good, No visible cracks or damage.
+[326, 0, 372, 1000], Mirror, Large, reflective surface covering the back wall, Glass, Good, Surface appears intact and reflective.
+[546, 524, 866, 654], Person, Adult female wearing dark clothing, Textile, Good, Clothing appears clean and undamaged.
+```
+frame_00027.jpg
+Here are the bounding box detections:
+```json
+[804, 495, 995, 631], Person, A woman with glasses, wearing a dark top, stands in the foreground, possibly looking upwards., Fabric, Good, No apparent tears or stains on clothing.
+[376, 337, 525, 589], Window, Rectangular window with a light-colored frame allowing light to enter, likely made of glass, Glass, Good, Frame intact and window appears to be functioning normally.
+[17, 13, 374, 704], Ceiling, White ceiling with various pipes and hanging wires and lights, Concrete, Good, No visible cracks or structural issues.
+[362, 791, 478, 998], Window, Similar window to the previous one, with daylight coming through the glass, Glass, Good, Frame and glass appear clean and intact.
+[601, 15, 994, 941], Mirror, A curved mirrored surface reflecting the room's interior, including lights, windows, pillars, and a person, Glass, Good, The mirror seems intact with a clear reflection, though its shape is distorted due to the fisheye effect.
+```
+frame_00028.jpg
+```txt
+[887, 512, 998, 635], Person, An individual with dark hair and glasses looking upwards, likely in indoor clothing, Fabric/Synthetic, Good, Person appears intact and well.
+[664, 95, 998, 992], Mirror, A round distorted reflection of the indoor environment, Glass, Good, Reflects environment clearly.
+[469, 388, 592, 630], Window, A rectangular window allowing external light, Glass/Metal, Good, Intact glass and frame with natural light ingress.
+[76, 84, 457, 894], Ceiling, Complex ceiling with pipes, lights, and framework, Metal/Plastic, Good, Functional structure with no obvious decay or damage.
+[424, 793, 546, 999], Beam, Structural beams supporting ceiling elements, Metal/Wood, Good, Straight, unblemished supports suggesting reliable stability.
+```
+frame_00029.jpg
+Here are the bounding box detections:
+```json
+[677, 548, 1000, 671], Person, An individual wearing dark clothing, Material N/A, Good, Standing upright and appearing in motion.
+[317, 444, 443, 698], Window, Rectangular opening providing external light, Glass and Metal, Good, Clean glazing with a robust frame.
+[0, 0, 391, 1000], Ceiling, Flat overhead surface with visible fixtures, Plaster, Good, Even surface with minimal staining.
+[787, 0, 955, 130], Floor, Smooth, reflective surface, Tile, Good, Uniform color with some visible reflections.
+[521, 0, 708, 992], Mirror, Reflective surface showing a distorted view of the room, Glass and Metal, Good, Showing an undistorted reflection.
+```
+frame_00030.jpg
+Here are the bounding box detections:
+```txt
+[0, 448, 62, 736], Ceiling light, Rectangular fixture with a bright, uniform glow, Likely metal and plastic, Good, Even illumination and minimal shadows suggest proper functioning.
+[366, 479, 656, 616], Woman, An adult female standing and looking towards the camera, Textile, Good, The woman appears to be in good condition.
+[426, 750, 577, 901], Heating radiator, Metallic row radiator with horizontal slats, Metal, Good, Appears to be in operational condition with minimal visible wear.
+[627, 0, 856, 1000], Floor, A large reddish-brown indoor flooring expanse, Vinyl/Linoleum, Good, No visible cracks or damage.
+[141, 0, 176, 191], Mirror, Large vertical mirror reflecting the space., Glass, Good, The mirror is intact.
+```
+frame_00031.jpg
+Here are the bounding box detections:
+```txt
+[214, 461, 512, 581], Person, A woman with glasses and dark clothing standing indoors, likely cotton blend, Good, No visible tears or stains on clothing.
+[0, 0, 524, 999], Floor, Smooth, red-colored surface covering a large interior area, Polymer/Synthetic, Good, Appears well-maintained, with a consistent sheen and no obvious scratches or damage.
+[0, 0, 151, 999], Mirror, Reflective glass surface framed by a border, Glass, Good, Surface appears clear and reflective with no visible cracks.
+```
+frame_00032.jpg
+[256, 0, 300, 199], Ceiling, White, flat ceiling, Plaster, Good, Clean surface with no visible cracks or stains.
+[672, 0, 903, 999], Floor, Red floor, Concrete, Good, No visible damage
+[454, 487, 740, 616], Person, A person wearing black shirt and pants, Fabric, Good, The person is standing upright and appears unharmed.
+[13, 482, 151, 760], Window, Rectangular window letting in light, Glass and metal, Good, Clean glass and intact frame.
+frame_00033.jpg
+Here are the bounding box detections:
+```json
+[0, 0, 456, 999], Ceiling, Panel ceiling with metal pipes, Composite materials, Good, Visible structure and pipes, appears well-maintained.
+[352, 509, 522, 769], Window, Rectangular window letting in bright light, Glass and Metal, Good, Clear glass pane with sturdy frame.
+[558, 2, 742, 999], Wall, White wall, Plaster, Good, The wall appears to be in good condition.
+[812, 568, 999, 693], Person, Adult person, Textile, Good, Wearing dark clothing.
+```
+frame_00034.jpg
+```txt
+[0, 0, 126, 895], Ceiling Light, Rectangular light fixture providing illumination, Metal and Plastic, Good, Clean, even light distribution suggests recent maintenance.
+[412, 548, 557, 785], Window, Rectangular glass pane, Glass, Good, Clear visibility through the pane indicates cleanliness.
+[617, 8, 998, 993], Mirror, Large mirrored surface reflecting the room, Glass, Good, The mirror appears to be clean and reflective.
+[874, 548, 998, 673], Person, Individual standing with dark hair, Clothing, Good, No visible signs of distress or damage.
+```
+frame_00035.jpg
+Here are the bounding box detections:
+```json
+[658, 489, 987, 701], Person, A person wearing dark clothing, Fabric, Good, No visible damage.
+[725, 1, 770, 171], Floor, A floor with a smooth surface, likely made of concrete or tile, Concrete, Good, The floor appears to be in good condition with no visible cracks or damage.
+[755, 503, 987, 987], Floor, A floor with a smooth surface, likely made of concrete or tile, Concrete, Good, The floor appears to be in good condition with no visible cracks or damage.
+[224, 575, 382, 819], Window, Rectangular window with metal frame, Glass and Metal, Good, Window frame is intact with no visible cracks on the glass.
+[0, 3, 235, 974], Ceiling, Ceiling with exposed metal piping and light fixtures, Metal, Good, All components are well-maintained and securely mounted.
+```
+frame_00036.jpg
+[353, 505, 637, 619], Person, A person is wearing a dark long-sleeved shirt, dark pants, and brown shoes. She is holding a dark object in her right hand., Fabric, Good, The clothing appears clean and undamaged.
+[400, 781, 529, 928], Radiator, Dark-colored cabinet-like object, likely a heating unit, possibly metallic or painted, with numerous slots or perforations, Metal, Good, No obvious signs of damage.
+[118, 14, 805, 999], Room, Interior of a large room with red flooring, multiple gray pillars supporting the ceiling, and a mirror wall covering the entire left side, Concrete/Metal/Mirror, Good, The overall room appears well-maintained, though the flooring seems somewhat worn.
+[0, 610, 100, 858], Ceiling light, A long, narrow fluorescent light fixture attached to the ceiling, presumably with a metallic or plastic housing, and emitting a bright, white light., Metal/Plastic, Good, Functioning and intact.
+frame_00037.jpg
+Here are the bounding box detections:
+```txt
+[229, 516, 473, 638], Person, A woman with long dark hair wearing glasses, a dark top, dark leggings, and brown shoes is standing in a room, Fabric, Good, The clothing appears to be in good condition with no visible tears or stains.
+[222, 2, 366, 69], Heating, A rectangular box attached to the ceiling, Metal, Good, No visible damages.
+```
+frame_00038.jpg
+```txt
+[335, 522, 635, 676], Person, An individual wearing glasses and dark clothing, likely fabric, Good, No visible signs of damage to clothing or person.
+[92, 0, 125, 194], Mirror, Large circular mirror reflecting an indoor space, Glass and reflective coating, Good, Reflects the scene without apparent distortion or cracks.
+```
+frame_00039.jpg
+Here are the bounding box detections:
+```txt
+[0, 0, 368, 703], Ceiling, Curved gray surface with metal pipes, Concrete and Metal, Good, Minor imperfections, no major damage.
+[320, 645, 443, 879], Window, Rectangular window letting in bright light, Glass and Metal, Good, Clear glass, no visible cracks.
+[497, 0, 620, 200], Mirror, Large reflective surface, Glass, Good, Reflects surroundings without distortion.
+[731, 531, 997, 660], Person, Dark-clothed person holding a phone, Fabric and Plastic, Good, Clothing is intact, phone seems functional.
+```
+frame_00040.jpg
+Here are the bounding box detections:
+```txt
+[877, 617, 999, 719], Person, A person with dark hair, wearing glasses, stands near a pole, Human, Good, The person is visible and appears to be in a normal state.
+[403, 719, 522, 941], Window, Rectangular window providing natural light, Glass and Metal, Good, Intact frame and clear glass indicate proper maintenance.
+[23, 0, 521, 993], Ceiling, Textured gray ceiling with visible support beams and pipes, Concrete and Metal, Good, Ceiling surface appears consistent with only minor imperfections visible.
+[218, 0, 503, 150], Ceiling Light, Rectangular recessed light fixture, Metal and Plastic, Good, Clean fixture with no obvious damage or discoloration.
+```
+frame_00041.jpg
+Here are the bounding box detections:
+```txt
+[853, 559, 997, 679], Person, A person standing in an indoor environment, Cloth/Mixed, Good, The person is visible and identifiable.
+[413, 776, 523, 965], Window, Rectangular window pane with daylight shining through, Glass/Metal, Good, Appears intact with no visible cracks.
+[0, 0, 420, 972], Ceiling, Textured ceiling with pipes and fixtures, Concrete/Metal, Good, No obvious signs of significant damage.
+[84, 0, 420, 187], Lighting fixture, Fluorescent lighting unit attached to the ceiling, Metal/Plastic, Good, Clean and well-maintained appearance.
+```
+frame_00042.jpg
+[508, 496, 828, 621], Person, An individual wearing dark clothing and glasses, Human, Good, Appears to be in a typical upright posture and walking.
+[0, 412, 35, 750], Ceiling Light, A rectangular lighting fixture mounted on the ceiling, Metal and Glass, Good, Appears to be fully functional with no visible cracks or damage.
+[165, 795, 290, 971], Window, A rectangular glass window with a frame, Glass and Metal, Good, Shows no apparent cracks or breaks in the glass.
+frame_00043.jpg
+[255, 491, 552, 620], Person, A person wearing glasses, a dark top, and dark pants., Fabric, Good, Appears to be in generally good condition.
+[2, 1, 647, 1000], Mirror, Large curved mirror reflecting the interior of a gym or dance studio, Glass, Good, Reflects the room with minimal distortion, suggesting a clean surface with no visible cracks or blemishes.
+frame_00044.jpg
+[250, 498, 553, 646], Woman, Woman wearing glasses and casual attire, Fabric, Good, No visible damage to attire.
+[502, 0, 544, 998], Floor, Reddish brown floor, Synthetic, Good, Clean and uniform surface.
+[0, 0, 37, 998], Mirror, Large arched mirror showing room reflections, Glass, Good, Reflects the room clearly.
+frame_00045.jpg
+[676, 401, 846, 577], Door, Glass doors with metal frames, Glass and Metal, Good, Clear glass with minimal scratches.
+[317, 792, 426, 968], Window, Rectangular window with sunlight streaming through, Glass and Metal, Good, Clear glass, no visible cracks.
+[540, 485, 998, 577], Person, A woman wearing glasses and dark clothing, Textile, Good, Clean and intact attire, normal appearance.
+frame_00046.jpg
+Here are the bounding box detections:
+```txt
+[0, 0, 416, 921], Ceiling, Textured surface with metal supports and pipes, Mixed (Metal, Acoustic Tiles), Good, Overall clean appearance with functional elements.
+[26, 0, 286, 326], Light, Elongated fluorescent light fixture, Metal and Plastic, Good, Appears functional and evenly lit.
+[434, 843, 546, 997], Light, Small, rectangular ceiling light, likely recessed, Plastic and Glass, Good, Intact and emitting light.
+[416, 789, 478, 921], Window, Window with dark curtains, Glass and Fabric, Good, Curtains are in place and appear functional.
+```
+frame_00047.jpg
+Here are the bounding box detections:
+```txt
+[814, 507, 999, 657], Person, An individual wearing glasses and dark clothing, facing the camera, Human, Good, Subject appears to be in a normal state.
+[429, 929, 486, 1000], Window, Rectangular opening with a bright light source behind it, Glass, Good, Windowpane is clean and intact.
+[0, 0, 348, 1000], Ceiling, Upper interior surface with pipes and fixtures, Plaster, Good, The surface appears smooth with minimal imperfections.
+```
+frame_00048.jpg
+[413, 479, 717, 597], Person, A person with glasses wearing a long-sleeved shirt and dark pants., Fabric, Good, The clothing appears to be clean and undamaged.
+[175, 0, 902, 998], Mirror, Large circular mirror reflecting the interior of a room, Glass, Good, The reflective surface appears intact with no visible cracks or scratches.
+frame_00049.jpg
+[215, 528, 537, 667], Person, A person standing in the room, wearing a dark long-sleeved top, dark pants, and shoes., Fabric, Good, The person appears to be in good condition, with no visible signs of injury or distress.
+[0, 332, 74, 614], Ceiling Light, A rectangular ceiling light fixture, Metal and Glass, Good, The fixture is in working order with no visible damage.
+[0, 0, 890, 1000], Mirror, A large rectangular mirror reflecting the interior of the room, Glass, Good, The mirror appears to be intact with no cracks or breaks.
+frame_00050.jpg
+[377, 454, 694, 601], Person, A woman wearing dark clothing standing indoors, Fabric, Good, No apparent damage.
+[126, 0, 158, 1000], Mirror, Large circular mirror reflecting the interior of a room, Glass, Good, Appears intact with clear reflection.
+[689, 0, 721, 1000], Floor, Reddish-brown floor covering a large area, Synthetic material, Good, Generally clean and appears well-maintained.
+frame_00051.jpg
+Here are the bounding box detections:
+```txt
+[808, 482, 997, 616], Person, A person wearing a dark shirt and eyeglasses is standing in the room, Fabric, Good, The person appears to be in good condition.
+[0, 67, 147, 586], Ceiling Light, A rectangular light fixture embedded in the ceiling, possibly fluorescent or LED, Metal and Plastic, Good, The light appears to be in good working order.
+[0, 7, 408, 620], Ceiling, A concrete ceiling with visible metal supports, Concrete, Good, The ceiling appears to be in good condition with some visible metal supports.
+[565, 412, 608, 507], Mirror, A large, reflective surface, Glass, Good, The mirror appears clean and intact.
+[559, 7, 602, 118], Mirror, A large, reflective surface, Glass, Good, The mirror appears clean and intact.
+```
+frame_00052.jpg
+Here are the bounding box detections:
+```txt
+[859, 552, 982, 763], Person, A person looking upwards, likely female with dark hair, Clothing, Good, Appears intact with no immediate signs of wear and tear
+[665, 538, 754, 649], Ceiling Light, Rectangular ceiling light with a metal casing, Metal and Plastic, Good, Standard fixture with no visible damage
+[35, 67, 395, 871], Ceiling, White concrete ceiling with metallic pipes, Concrete, Good, Appears to be well maintained with no immediate signs of damage
+[0, 128, 373, 636], Ceiling Light, Long tube-shaped fluorescent light fixture, Metal and Glass, Good, The light appears to be functioning and intact
+[905, 32, 994, 493], Floor, The floor, Rubber, Good, No visible damage, clean
+[615, 491, 923, 997], Mirror, Rectangular mirror showing a distorted reflection of the room, Glass and Metal, Good, The mirror appears intact with no cracks or scratches
+```
+frame_00053.jpg
+[469, 534, 799, 672], Person, A woman wearing dark clothes and glasses, holding a phone, Fabric, Good, No visible damage.
+[251, 21, 375, 30], Column, A cylindrical column that supports the ceiling, Concrete, Good, Shows general wear and tear.
+[249, 21, 423, 995], Mirror, A large reflective surface that spans across the room, Glass, Good, The mirror reflects the room, but the edges are blurry.
+[694, 0, 755, 19], Heating, Horizontal metallic pipes running along the top of the wall, Metal, Good, Minor wear.
+[757, 3, 1000, 1000], Floor, A red floor surface, likely made of linoleum or painted concrete, Synthetic material, Good, Uniform texture with a consistent color.
+frame_00054.jpg
+[214, 469, 505, 613], Woman, A woman wearing a dark top and pants, possibly holding a phone, Fabric, Good, Clothing appears clean and well-maintained.
+frame_00055.jpg
+Here are the bounding box detections:
+```txt
+[341, 0, 380, 175], Floor, Red colored floor, Coating, Good, The floor surface appears smooth and uniformly colored with no visible damage.
+[133, 553, 452, 696], Person, A person wearing dark clothing and glasses, Fabric, Good, No visible wear or stains.
+[678, 551, 700, 1000], Rod, Thin metal rod running horizontally across the image, Metal, Good, Appears straight and undamaged.
+[0, 549, 37, 756], Mirror, Rectangular mirror reflecting the interior of a room, Glass, Good, Reflects clearly with no visible cracks or chips.
+[0, 82, 39, 281], Mirror, Rectangular mirror reflecting the interior of a room, Glass, Good, Reflects clearly with no visible cracks or chips.
+```
+frame_00056.jpg
+[539, 513, 867, 643], Person, A person wearing glasses, a dark top, and dark pants walking across a room, Fabric and Possibly Synthetic Materials, Good, Clothing is intact and appearance is neat.
+frame_00057.jpg
+Here are the bounding box detections:
+```json
+[456, 0, 579, 145], Window, Rectangular window with dark frame, Glass and Metal, Good, Visible glass and frame are intact.
+[870, 533, 1000, 678], Person, A woman with glasses looking up, Clothing, Good, Visible as a person wearing glasses.
+[587, 500, 745, 693], Ceiling, White ceiling with lighting fixture, Plaster, Good, Clean appearance with a mounted light.
+[622, 118, 887, 311], Building Interior, Indoor space with pillars and windows, Concrete and Glass, Good, Typical building interior elements present and no major damage.
+```
+frame_00058.jpg
+[0, 2, 382, 992], Ceiling, Textured surface, likely light-colored with curved edges, Plasterboard/Acoustic Tile, Good, Generally uniform appearance with some visible pipes and lighting fixtures.
+[10, 432, 127, 927], Ceiling light, Rectangular light fixture mounted on the ceiling, Metal and Plastic, Good, Clean and functional, without any apparent damage.
+[440, 59, 555, 207], Window, Rectangular window with glass panes, Glass and Metal/Wood, Good, Appears intact with no visible cracks or damage.
+[594, 180, 997, 925], Mirror, Reflective surface showing a distorted view of the room and a person, Glass and Metal/Wood, Good, Clean and largely reflective, though with a fisheye distortion due to the camera lens.
+[837, 551, 997, 682], Person, Human figure standing in a room, dressed in dark clothing, Fabric, Good, Figure appears complete and without visible injuries or abnormalities.
+frame_00059.jpg
+[479, 597, 830, 740], Person, A woman wearing a dark top and pants, Textile, Good, No visible damage.
+[247, 308, 990, 995], Interior, Large room with red floor, white walls, concrete pillars and open ceiling, Mixed, Good, Appears well-maintained with no major damage to walls or floor.
+[387, 73, 716, 175], Door, Metal door with frame, Metal, Good, Appears undamaged and functional.
+[365, 110, 400, 146], Sign, Small sign with green symbol, Plastic, Good, The sign appears intact and legible.
+[749, 0, 782, 84], Floor, Red floor with smooth texture, Vinyl, Good, Appears clean and well-maintained.
+frame_00060.jpg
+Here are the bounding box detections:
+```txt
+[228, 529, 571, 682], Person, A woman with glasses, wearing a long-sleeved shirt and pants, Cloth, Good, Appears to be in good health and well-dressed.
+[0, 273, 618, 323], Wall, A smooth, light-colored vertical wall, Concrete, Good, No visible cracks or discoloration.
+[0, 36, 612, 94], Wall, Vertical structural element in shadow, Concrete, Good, Appears sound, but partially obscured.
+[0, 0, 610, 1000], Floor, Large expanse of reddish-brown, smoothly finished flooring, Vinyl, Good, Uniform color and sheen suggest recent maintenance.
+[1, 178, 618, 323], Mirror, Large circular mirror reflecting the entire room, Glass, Good, Clean surface with no apparent scratches.
+```
+frame_00061.jpg
+Here are the bounding box detections:
+```txt
+[31, 110, 503, 377], Wall, White, painted drywall, Drywall, As-new, The wall appears smooth and freshly painted.
+[174, 556, 493, 692], Person, A person standing in a room, wearing dark clothing and shoes, Fabric, Good, The person is in good condition, fully clothed and standing upright.
+[1, 361, 711, 690], Mirror, Reflective glass surface showing the room, Glass, As-new, Clean and clear with minimal scratches or blemishes.
+[0, 556, 787, 996], Mirror, Reflective glass surface showing the room, Glass, As-new, Clean and clear with minimal scratches or blemishes.
+```
+frame_00062.jpg
+[157, 52, 331, 211], Window, Rectangular window with visible glass panes and dark frame, Glass and metal, Good, Appears structurally sound.
+[510, 530, 861, 678], Person, A woman walking with a phone in her hand, Clothing and accessories, Good, No visible defects in appearance.
+[269, 477, 989, 998], Mirror, Large rectangular mirror reflecting the interior of a room, Glass, Good, Clean and undamaged.
+[393, 379, 912, 998], Floor, Red and gray floor with smooth surface, Concrete, Good, Minimal wear and tear visible.
+frame_00063.jpg
+```txt
+[447, 98, 555, 258], Window, Rectangular opening with visible pane, Glass and metal frame, Good, Intact and functional.
+[612, 19, 695, 91], Emergency Exit Sign, Green square with a white running figure, Plastic, Good, No visible damage.
+[877, 564, 997, 674], Person, An individual standing and looking upwards, Clothing, Good, Appears in good condition.
+[579, 541, 768, 660], Mirror, A reflective surface showing a distorted reflection of the room, Glass, Good, Intact and functional.
+[323, 453, 552, 946], Curtain, Dark, pleated material hanging from a rod, Fabric, Good, Clean, but slightly wrinkled.
+[851, 552, 995, 682], Floor, Pink-toned surface with a smooth appearance, Tile, Good, Clean and well-maintained.
+```
+frame_00064.jpg
+[233, 0, 423, 176], Ceiling, White textured ceiling with visible lights, Unknown, Good, The ceiling appears to be in generally good condition.
+[486, 183, 622, 348], Window, Rectangular window with a metal frame, Metal, Good, The frame and window appear intact.
+[624, 601, 822, 997], Mirror, Rectangular mirror reflecting the surroundings, Glass, Good, The mirror seems to be in good condition.
+[814, 533, 995, 601], Window, Tall, narrow window with visible frame, Unknown, Good, Window is present and appears structurally sound.
+[714, 53, 946, 236], Door, Doorway opening with a wooden frame, Wood, Good, The door frame shows no immediate signs of damage.
+frame_00065.jpg
+[364, 578, 984, 1000], Mirror, Reflective surface showing interior space, Glass and Metal, Good, Clear reflection, frame appears intact.
+[510, 68, 952, 280], Door, Closed door in a wall, Metal, Good, The door appears functional with no evident damage.
+[614, 581, 976, 708], Person, Individual standing, Soft fabric, Good, Person wearing clothing, appears unharmed.
+[230, 172, 388, 345], Window, Glass pane in a wall, Glass and Metal, Good, Clean glass, frame looks undamaged.
+[442, 126, 478, 292], Sign, Illumination above doorway, Plastic, Good, Sign appears operational, with no cracks or fading.
+frame_00066.jpg
+```txt
+[120, 11, 494, 245], Door, Gray metal door with a visible exit sign above, Metal, Good, No visible damage on the door surface.
+[487, 11, 650, 232], Floor, Red floor with a smooth finish, Concrete, Good, Minimal wear and tear is visible.
+[12, 577, 777, 991], Mirror, Reflective surface showing the interior of a room with white walls, columns, and a red floor, Glass, Good, Clear and undamaged surface providing a clear reflection.
+```
+frame_00067.jpg
+[19, 75, 512, 309], Door, A light grey, solid door with a silver handle, possibly painted, Metal, Good, Minimal signs of use, surface appears smooth and undamaged.
+[6, 679, 423, 895], Mirror, A mirrored surface reflecting an interior space, showing pillars and lighting fixtures, Glass, Good, The mirror surface appears intact and reflective with only minor imperfections visible.
+frame_00068.jpg
+[381, 128, 880, 372], Door, Solid, flat, silver door, Metal, Good, No visible damage.
+[343, 197, 376, 248], Exit Sign, Green and white sign, Plastic, Good, Bright and legible.
+[23, 186, 229, 412], Window, Window in frame, Glass and Wood, Good, Clear glass with intact frame.
+[202, 777, 681, 999], Mirror, Large rectangular mirror, Glass, Good, No cracks or smudges are visible.
+[225, 0, 669, 66], Window, Vertical window on the left, Glass and Metal, Good, No cracks or smudges are visible.
+frame_00069.jpg
+[696, 54, 998, 364], Doorway, Rectangular doorway with a dark-colored door visible inside, Wood and Metal, Good, No visible signs of significant damage.
+[426, 210, 554, 427], Window, Rectangular window with a dark frame, Glass and Metal, Good, The window appears to be in good condition.
+[664, 159, 709, 272], Sign, Illuminated emergency exit sign, Plastic and Metal, Good, The sign is illuminated, suggesting it is functional and undamaged.
+[0, 0, 373, 372], Ceiling Light, Long, illuminated light fixture, Metal and Plastic, Good, Light appears to be functioning properly.
+[0, 549, 398, 857], Ceiling, Flat ceiling with pipes and cable trays, Concrete and Metal, Good, The ceiling appears structurally sound.
+frame_00070.jpg
+[9, 34, 271, 478], Ceiling Light, Long fluorescent light fixture, Metal and Plastic, Good, Even illumination suggests proper function.
+[478, 285, 588, 490], Window, Small rectangular window with a metal frame, Metal and Glass, Good, Appears to be intact with no visible cracks or damage.
+[516, 0, 750, 151], Window, Small rectangular window with a metal frame, Metal and Glass, Good, Appears to be intact with no visible cracks or damage.
+[524, 797, 835, 1000], Table, Light-colored table or shelf, Wood, Good, No visible damages.
+[657, 245, 709, 411], Sign, Rectangular exit sign, Plastic, Good, Clear lettering with no visible damage.
+[728, 115, 1000, 450], Door, Metal door with a glass window, Metal and Glass, Good, Appears to be in good condition with no visible dents or damage.
+frame_00071.jpg
+[420, 47, 547, 183], Window, Rectangular window with a gray frame and visible glass, Glass and Metal, Good, Frame appears intact with clear glass.
+[332, 329, 467, 541], Window, Rectangular window with a light-colored frame and visible glass, Glass and Metal, Good, Frame appears intact with clear glass.
+[525, 327, 604, 486], Exit Sign, Green exit sign with an icon of a person running and an arrow pointing down, Plastic, Good, Sign is clearly visible and appears undamaged.
+[614, 220, 1000, 566], Door, Metal door with a light-colored surface and a visible handle, Metal, Good, Door is closed and appears to be in functional condition.
+frame_00072.jpg
+[128, 303, 167, 461], Sign, A green sign with white lettering, Plastic, Good, The sign is clear and undamaged.
+[187, 230, 816, 589], Door, A gray metal door with a handle, Metal, Good, The door appears to be in good condition with no visible damage.
+[537, 478, 634, 553], Handle, Silver-colored door handle, Metal, Good, The handle is intact and functional.
+frame_00073.jpg
+[20, 234, 622, 641], Door, Gray, flat-panel door with metal hardware, Metal, Good, Minimal wear, appears well-maintained.
+frame_00074.jpg
+[27, 373, 644, 812], Door, Flat gray door with a metal handle, possibly steel, Metal, Good, The door appears to be in good condition with no visible damage.
+[0, 99, 592, 376], Wall, White brick wall with a concrete beam running along it, Brick and Concrete, Good, No obvious damages.
+[279, 654, 730, 1000], Wall, White brick wall, Brick, Good, No obvious damages.
+frame_00075.jpg
+Here are the bounding box detections:
+```txt
+[167, 0, 380, 132], Window, Rectangular glass window with visible frame, Glass and Metal, Good, Window frame is intact and glass is undamaged.
+[68, 340, 205, 639], Window, Rectangular glass window with visible frame, Glass and Metal, Good, Window frame is intact and glass is undamaged.
+[344, 320, 972, 717], Door, Metal door with frame and handle, Metal, Good, Appears to be in good condition, with no apparent dents or scratches.
+[283, 416, 403, 577], Exit Sign, Rectangular sign with green exit symbol, Plastic, Good, Clear, readable text and symbol indicating an exit route.
+```
+frame_00076.jpg
+[349, 0, 503, 133], Window, Rectangular window with a bright interior view, Glass, Good, Clear glass and intact frame suggest good condition.
+[594, 296, 996, 740], Door, Large gray door with metal handle and frame, Metal, Good, Appears well-maintained with no visible wear.
+[565, 296, 645, 532], Emergency Exit Sign, Rectangular illuminated sign with green text and arrow, Plastic, Good, Clean surface and legible sign indicate good condition.
+[314, 346, 438, 590], Window, Rectangular window with closed blinds, Glass, Good, Intact structure and closed blinds suggest good condition.
+frame_00077.jpg
+```txt
+[0, 230, 371, 938], Ceiling with pipes, A ceiling covered in a textured material with a network of pipes running along it, Unknown, Good, No visible damage on the ceiling or pipes.
+[419, 15, 550, 191], Window, Small rectangular window with a visible frame, Glass and Metal, Good, The window appears intact.
+[423, 412, 532, 641], Window, Rectangular window with a dark frame, Glass and Wood, Good, The window is intact.
+[605, 483, 715, 604], Exit sign, Green emergency exit sign with a figure running towards a door and a downward arrow, Plastic and Metal, Good, The sign is illuminated and without damage.
+```
+frame_00078.jpg
+```txt
+[171, 70, 342, 254], Window, Rectangular window, Glass and Metal, Good, Appears intact with no visible cracks.
+[135, 493, 263, 756], Window, Rectangular window, Glass and Metal, Good, No visible damage or cracks.
+[338, 149, 919, 444], Wall, White wall with uneven surface, Concrete, Good, The wall appears to be in decent condition with no significant damage visible.
+[423, 453, 993, 838], Door, Gray fire door with a metal handle, Metal, Good, Minor scratches but generally well-maintained.
+[365, 580, 418, 735], Exit Sign, Green and white emergency exit sign, Plastic, Good, Clear and legible.
+```
+frame_00079.jpg
+[70, 166, 716, 521], Wall, Textured white wall with a concrete base, Concrete and paint, Good, The wall appears to be structurally sound.
+[94, 478, 775, 918], Door, A solid gray door with a metal handle and wooden frame, Metal and Wood, Good, The door appears to be well-maintained.
+[94, 657, 149, 788], Exit Sign, A green rectangular sign with a white arrow pointing downwards, Plastic, Good, The sign is clearly visible and functional.
+frame_00080.jpg
+[8, 212, 639, 572], Wall, Beige painted cinder block wall with horizontal texture, Concrete, Good, The wall appears to be in good condition with no visible damage or cracks.
+[60, 715, 137, 833], Exit sign, Green illuminated sign showing running man and arrow, Plastic, Good, Clear and bright, appears to be fully functional.
+frame_00081.jpg
+[227, 74, 424, 271], Window, Rectangular window with frame and glass panes, Glass and Metal, Good, Clear panes and intact frame indicate no significant damage.
+[147, 536, 317, 782], Window, Rectangular window with a dark frame and horizontal panes, Glass and Metal, Good, Frame and panes appear to be in good condition.
+[464, 597, 991, 950], Door, Solid light gray door with a metal frame and hardware, Metal, Good, The door appears to be intact with no visible damage.
+[377, 697, 476, 856], Sign, Green and white exit sign, Plastic, Good, The sign appears to be in good condition with no visible damage.
+frame_00082.jpg
+[0, 0, 437, 893], Ceiling, Textured surface with pipes and cable trays, likely an industrial or commercial space, Concrete, Good, Overall, the ceiling appears structurally sound.
+[12, 547, 193, 949], Ceiling light, Long, thin luminescent light fixture, Metal and Plastic, Good, The light fixture appears to be in working order.
+[475, 93, 618, 296], Window, Rectangular window with a view to the outside, Glass and Metal, Good, The window is intact.
+[450, 564, 572, 783], Window, Rectangular window with a view to the outside, Glass and Metal, Good, The window is intact.
+[631, 734, 677, 895], Exit sign, Green and white emergency exit sign with a figure running through a door and an arrow, Plastic and Metal, Good, The sign is clean and appears to be functional.
+[693, 642, 987, 934], Door, White fire door, Metal, Good, The door appears to be in good condition.
+frame_00083.jpg
+[425, 215, 570, 431], Window, Rectangular window with a dark frame, Glass and metal, Good, Clear glass and intact frame.
+[357, 666, 510, 887], Window, Rectangular window with a dark frame, Glass and metal, Good, Clear glass and intact frame.
+[376, 433, 949, 766], Wall, Light-colored wall with slight texture, Concrete, Good, No visible damage.
+[613, 872, 673, 965], Exit sign, Illuminated exit sign with green background and white pictogram, Plastic and metal, Good, Clear and functional.
+frame_00084.jpg
+Here are the bounding box detections:
+```txt
+[51, 150, 156, 352], Window, Rectangular window with a clear glass pane, Glass and metal frame, Good, Clean glass and well-maintained frame.
+[121, 712, 339, 991], Wall, Smooth white plastered wall, Plaster, Good, Shows minimal wear and tear.
+[121, 712, 379, 991], Door, White fire-resistant door, Metal, Good, The door is in good condition with no visible damage.
+[344, 718, 379, 937], Sign, Green and white exit sign, Plastic, Good, Clearly visible with intact lettering.
+```
+frame_00085.jpg
+[133, 722, 611, 1000], Door, Solid, light-gray door with a handle on the right, likely made of metal, Metal, Good, Minimal wear and tear apparent.
+[542, 54, 645, 730], Concrete Beam, A horizontal, weathered concrete beam running along the base of the wall, Concrete, Good, No significant damage is visible.
+frame_00086.jpg
+[11, 504, 481, 582], Concrete Beam, A vertical concrete beam with visible texture and slightly rough edges, Concrete, Good, Shows no major cracks or deterioration.
+[19, 53, 529, 165], Metal Support, A curved metal support with a wooden backing, Metal, Good, Minimal rust or damage visible.
+[184, 273, 644, 730], Concrete Beam, A horizontal concrete beam running along the wall, Concrete, Good, Appears structurally sound.
+[247, 1, 336, 54], Electrical Box, A small electrical box with exposed wiring, Metal/Plastic, Good, Wiring seems intact and box is securely mounted.
+[0, 101, 388, 514], Wall, A white-painted brick wall with a textured surface, Brick, Good, Paint is intact with minor imperfections.
+[1, 562, 330, 947], Wall, A white-painted brick wall with a textured surface, Brick, Good, Paint is intact with minor imperfections.
+frame_00087.jpg
+[324, 79, 434, 184], Window, Small rectangular window with a white frame, likely overlooking an exterior view, Glass and Aluminum/Plastic, Good, No visible cracks or damage to the frame or glass, appears clean and intact.
+[175, 251, 382, 454], Window, Large rectangular window with a white frame, likely overlooking an exterior view, Glass and Aluminum/Plastic, Good, No visible cracks or damage to the frame or glass, appears clean and intact.
+frame_00088.jpg
+Here are the bounding box detections:
+```txt
+[2, 1, 415, 654], Ceiling, A large surface overhead, showing a combination of flat and curved sections, likely with visible ductwork or pipes., Unknown, Good, Generally uniform appearance indicates recent construction or maintenance.
+[505, 94, 588, 205], Window, Small rectangular window with a dark frame, Glass and Metal, Good, Appears clean and intact.
+[445, 281, 590, 478], Window, Rectangular window with a view to the outside, Glass and Metal, Good, The glass appears clear and the frame is intact.
+[430, 567, 988, 930], Window, A large rectangular window with a light-colored frame, Glass and Metal, Good, The frame is intact and the glass is clear.
+```
+frame_00089.jpg
+Here are the bounding box detections:
+```txt
+[26, 10, 315, 858], Ceiling, Acoustic ceiling with visible metal supports, Acoustic tile and metal, Good, Uniform surface with minimal visible wear.
+[63, 28, 319, 331], Ceiling light, Long, strip ceiling light fixture, Metal and plastic, Good, Clean and intact without visible damage.
+[433, 160, 557, 312], Window, Small rectangular window with a partially visible blind, Glass and metal, Good, Intact glazing and framing with only minor wear.
+[411, 370, 559, 548], Window, Rectangular window with a dark blind, Glass and metal, Good, No visible cracks or damage to the glass.
+[373, 651, 957, 993], Wall, Painted wall with structural supports, Plaster and metal, Good, Smooth surface with minimal signs of damage or wear.
+```
+frame_00090.jpg
+Here are the bounding box detections:
+```txt
+[90, 27, 883, 295], Door Frame, Metal door frame painted gray, Metal, Good, Frame is intact.
+[68, 380, 257, 587], Window, Rectangular window with a white frame, Glass and Metal, Good, The window appears to be in good shape.
+[158, 140, 301, 380], Window, Rectangular window, Glass and Metal, Good, Intact and functional.
+```
+frame_00091.jpg
+[225, 0, 612, 118], Electrical Panel, Gray metal electrical panel with possible rust, Metal, Good, Little visible rust and the panel is still intact.
+frame_00092.jpg
+[191, 0, 640, 231], Cabinet, Metal cabinet with multiple doors, Metal, Good, Shows signs of use but no significant damage.
+[0, 343, 562, 413], Pillar, Metallic pillar supporting the structure, Metal, Good, Appears structurally sound with minimal signs of wear.
+frame_00093.jpg
+```txt
+[420, 136, 859, 402], Wall, White wall with fixtures, Plaster, Good, Clean surface with minimal blemishes.
+[560, 0, 928, 192], Electrical box, Gray rectangular electrical box with labels and buttons, Metal, Good, Appears functional and undamaged.
+[223, 473, 417, 670], Window, Rectangular window with metal frame, Glass, Good, Clear and intact.
+[305, 228, 477, 415], Window, Rectangular window with metal frame, Glass, Good, Clear and intact.
+```
+frame_00094.jpg
+Here are the bounding box detections:
+```txt
+[0, 24, 531, 734], Ceiling, Suspended ceiling tiles with linear light fixtures and pipework, Mineral Fiber/Metal, Good, Consistent surface texture and aligned fixtures.
+[521, 223, 676, 430], Window, Window with frame and dark curtain, Glass/Metal, Good, Clean glazing and well-maintained frame.
+[462, 777, 760, 1000], Window, Window with frame and dark curtain, Glass/Metal, Good, Clean glazing and well-maintained frame.
+[497, 481, 658, 702], Window, Window with frame and dark curtain, Glass/Metal, Good, Clean glazing and well-maintained frame.
+```
+frame_00095.jpg
+[0, 161, 525, 728], Ceiling, White ceiling with pipes and a fluorescent light fixture, Plasterboard and metal, Good, No visible damage.
+[452, 550, 532, 782], Window, A small window with a curtain, Glass and metal, Good, No visible damage.
+[491, 289, 651, 510], Window, A small window with a curtain, Glass and metal, Good, No visible damage.
+frame_00096.jpg
+[188, 296, 361, 523], Window, Rectangular opening with a clear glass pane and dark curtains partially obscuring the view, Glass and Fabric, Good, No visible cracks or tears in the glass or curtains.
+[166, 595, 338, 823], Window, Similar to the other window, featuring a clear glass pane and dark curtains, Glass and Fabric, Good, No visible damage.
+[420, 0, 927, 259], Cabinet, Large, rectangular metal cabinet with visible labels and possibly a meter, Metal, Good, Appears intact with minimal signs of wear.
+frame_00097.jpg
+[124, 39, 710, 322], Cabinet, Metal cabinet with door, Metal, Good, No visible damage.
+[0, 722, 485, 980], Wall, Painted wall, Plaster, Good, The wall is in good condition with no visible damage.
+[0, 293, 681, 697], Wall, Painted wall with metal duct and electrical panel, Plaster, Good, The wall is in good condition with no visible damage.
+[537, 16, 997, 1000], Floor, Red floor, Synthetic Material, Good, The floor is in good condition with no visible damage.
+frame_00098.jpg
+[122, 67, 720, 321], Door, Metallic door, Metal, Good, The door appears to be in good condition with no visible damage.
+[0, 353, 655, 738], Wall, Concrete wall with electrical box and metal pipe, Concrete, Good, Wall is intact with only minor blemishes.
+[547, 0, 840, 209], Trolley, Blue plastic trolley with wheels, Plastic, Good, The trolley appears functional with no major damage.
+frame_00099.jpg
+```txt
+[677, 216, 1000, 468], Electrical Cabinet, Rectangular metal cabinet with multiple panels and labels, Metal, Good, The cabinet appears to be structurally sound with minor wear and tear.
+[28, 646, 877, 866], Window, Rectangular window with visible frame, Glass/Metal, Good, The window is intact with no apparent cracks or breaks.
+[317, 446, 537, 662], Window, Rectangular window with a view to the outside, Glass/Metal, Good, The window is in good condition.
+[211, 697, 408, 914], Window, Rectangular window with a view to the outside, Glass/Metal, Good, The window is in good condition.
+[0, 27, 400, 700], Ceiling, Flat ceiling with pipes and ceiling lights, Concrete, Good, The ceiling appears to be in good condition with no visible damage.
+[0, 214, 185, 716], Ceiling Light, Rectangular fluorescent ceiling light, Metal/Plastic, Good, The light fixture is functional and intact.
+[151, 570, 208, 856], Ceiling Light, Rectangular fluorescent ceiling light, Metal/Plastic, Good, The light fixture is functional and intact.
+```
+frame_00100.jpg
+[846, 340, 1000, 659], Cabinet, A metallic cabinet with a neutral color, probably housing electrical or other utility equipment, Metal, Good, Minimal signs of wear visible.
+[213, 765, 379, 977], Window, A rectangular window showing a bright outdoor view, Glass, Good, The window appears to be intact.
+[300, 806, 427, 987], Window, A rectangular window showing a bright outdoor view, Glass, Good, The window appears to be intact.
+[424, 564, 655, 770], Window, A rectangular window showing a bright outdoor view, Glass, Good, The window appears to be intact.
+[0, 2, 555, 741], Ceiling, A textured ceiling with integrated lighting and pipes, likely made of panels or concrete, Concrete, Good, The ceiling appears to be intact with no visible damage.
+frame_00101.jpg
+Here are the bounding box detections:
+```txt
+[559, 469, 997, 761], Cabinet, Light gray, possibly metallic, rectangular structure with labels and a handle on the door, Metal, Good, No obvious dents, scratches, or rust visible from the angle.
+[135, 543, 482, 807], Window, Rectangular glass window, Glass, Good, Window is intact.
+[0, 1, 357, 553], Pipe, Series of metallic pipes and ducts running along the ceiling, Metal, Good, Generally clean with minimal signs of corrosion.
+```
+frame_00102.jpg
+[244, 418, 793, 693], Cabinet, Tall rectangular cabinet with two doors, Metal, Good, Minor scuffs and scratches but overall in serviceable condition.
+frame_00103.jpg
+[28, 324, 584, 581], Mops and Brooms, An assortment of cleaning tools including mops and brooms, Wood and Plastic, Good, They appear to be in functional condition with minimal wear.
+[50, 575, 613, 900], Cabinet, Tall, rectangular cabinet with a solid door, Metal, Good, The cabinet appears to be in good condition with no visible damage.
+frame_00104.jpg
+[519, 0, 896, 225], Chair, Stacked metal chairs with black seats, Metal and Plastic, Good, Chairs appear uniformly stacked and in usable condition.
+[384, 663, 961, 944], Door, Light beige metal door with document postings, Metal, Good, The door is functional with minor wear and attached documents.
+[0, 361, 135, 685], Pipe, A set of overhead silver pipes, Metal, Good, No visible damage or rust.
+[54, 753, 310, 939], Window, A bright outdoor area seen through a window, Glass and Metal, Good, Clean glass and structurally sound frame visible.
+frame_00105.jpg
+Here are the bounding box detections:
+```txt
+[708, 691, 979, 939], Electrical Box, Rectangular metal box with visible labels and writing on its surface, Metal, Good, The box appears well-maintained with readable labels and no signs of rust or physical damage.
+[0, 336, 487, 705], Light Fixture, A combination of fluorescent lighting fixtures and metal pipes running across the ceiling, Metal and Plastic, Good, The fixtures and pipes appear functional and in good condition with no visible damage.
+[195, 742, 508, 962], Window, Rectangular window with white frame, Glass and PVC, Good, The window appears to be in good condition with no visible cracks or damage.
+```
+frame_00106.jpg
+[752, 93, 895, 213], Chair, Stacked office chairs with dark upholstery, Fabric and Metal, Good, Chairs appear to be in useable condition with no obvious tears or damage.
+[789, 193, 1000, 346], Chair, Office chair with dark upholstery, Fabric and Metal, Good, Standard office chair in good condition.
+[0, 173, 515, 785], Ceiling, White ceiling with visible pipes and lighting fixtures, Plasterboard and Metal, Good, Minimal damage visible.
+[216, 795, 545, 995], Window, Rectangular window with a visible view outside, Glass and Metal, Good, No visible cracks or breaks.
+frame_00107.jpg
+Here are the bounding box detections:
+```json
+[423, 26, 521, 111], Chair, Dark chair with metal frame, Metal and Fabric/Plastic, Good, No visible damage.
+[406, 132, 538, 243], Chair, Stackable chair with black back and seat, Metal and Plastic, Good, Minimal wear and tear.
+[270, 754, 804, 997], Cabinet, Tall, light-colored metal cabinet with some labels/signs, Metal, Good, Generally clean appearance, but labels may be faded or peeling.
+[370, 126, 421, 225], Chair, A dark chair, possibly stacked, obscured by other chairs, Metal and Plastic, Good, Seems structurally sound, but partially hidden.
+```
+frame_00108.jpg
+Here are the bounding box detections:
+```txt
+[207, 37, 379, 328], Chair, Stacked chairs with black seats and silver frames, Metal and fabric/plastic, Good, Showing only slight signs of use with no visible damage.
+[214, 250, 379, 410], Chair, Stacked chairs with black seats and silver frames, Metal and fabric/plastic, Good, Showing only slight signs of use with no visible damage.
+[301, 5, 585, 338], Chairs, A Large stack of chairs with black seats and silver frames, Metal and fabric/plastic, Good, Showing only slight signs of use with no visible damage.
+[239, 137, 363, 275], Chair, Stacked chairs with black seats and silver frames, Metal and fabric/plastic, Good, Showing only slight signs of use with no visible damage.
+[90, 637, 642, 987], Cleaning Supplies, Various cleaning tools including mops and buckets, Metal and Plastic, Good, Showing only slight signs of use with no visible damage.
+```
+frame_00109.jpg
+Here are the bounding box detections:
+```txt
+[558, 0, 689, 101], Chair, Stack of chairs with black seat and back, and metal frame, Metal and Fabric, Good, Frames appear intact, with only minor wear visible on the fabric seats.
+[610, 357, 964, 518], Chair, Stack of chairs with black seat and back, and metal frame, Metal and Fabric, Good, Frames appear intact, with only minor wear visible on the fabric seats.
+[577, 102, 722, 268], Chair, Stack of chairs with black seat and back, and metal frame, Metal and Fabric, Good, Frames appear intact, with only minor wear visible on the fabric seats.
+[653, 95, 722, 207], Chair, Stack of chairs with black seat and back, and metal frame, Metal and Fabric, Good, Frames appear intact, with only minor wear visible on the fabric seats.
+```
+frame_00110.jpg
+[801, 594, 1000, 764], Table, A light colored table, possibly made of wood or a composite material, partially obscured by darkness, Wood/Composite, Good, Partially visible, suggesting it's structurally sound where visible.
+[0, 533, 335, 721], Ceiling light, A bright, rectangular ceiling light fixture, presumably fluorescent, likely embedded in a drop ceiling, Metal/Plastic, Good, Emitting a strong, even light indicating proper functionality.
+[279, 926, 516, 1000], Window, An obscured window revealing a bright external light, Glass, Good, The window appears to be intact.
+[791, 99, 938, 272], Chair, A dark chair, likely made of plastic or a similar synthetic material, partially visible in a dark setting, Plastic/Synthetic, Good, Only the upper part is visible, suggesting it's structurally sound.
+[852, 160, 989, 253], Chair, A dark chair, likely made of plastic or a similar synthetic material, partially visible in a dark setting, Plastic/Synthetic, Good, Only the upper part is visible, suggesting it's structurally sound.
+[842, 254, 987, 389], Chair, A dark chair, likely made of plastic or a similar synthetic material, partially visible in a dark setting, Plastic/Synthetic, Good, Only the upper part is visible, suggesting it's structurally sound.
+[832, 392, 997, 567], Chair, A dark chair, likely made of plastic or a similar synthetic material, partially visible in a dark setting, Plastic/Synthetic, Good, Only the upper part is visible, suggesting it's structurally sound.
+[0, 0, 545, 380], Ceiling, A ceiling consisting of panels or boards, possibly with exposed piping, Construction Material, Good, Appears structurally sound from what is visible.
+[0, 373, 339, 536], Wall, A wall of concrete, Concrete, Good, The wall is in good condition with no visible damage.
+frame_00111.jpg
+Here are the bounding box detections:
+```txt
+[674, 0, 1000, 132], Stack of Chairs, Stacked chairs with dark upholstery, Metal and Fabric, Good, Minor wear from stacking, no significant damage.
+[596, 112, 759, 219], Stack of Chairs, Stacked chairs with dark upholstery, Metal and Fabric, Good, Minor wear from stacking, no significant damage.
+[621, 204, 794, 295], Stack of Chairs, Stacked chairs with dark upholstery, Metal and Fabric, Good, Minor wear from stacking, no significant damage.
+[648, 277, 814, 410], Stack of Chairs, Stacked chairs with dark upholstery, Metal and Fabric, Good, Minor wear from stacking, no significant damage.
+[674, 477, 1000, 702], Stack of Chairs, Stacked chairs with dark upholstery, Metal and Fabric, Good, Minor wear from stacking, no significant damage.
+[0, 364, 346, 1000], Ceiling, Light-colored ceiling with pipes, Concrete and Metal, Good, No visible cracks or structural issues.
+```
+frame_00112.jpg
+Here are the bounding box detections:
+```json
+[307, 195, 461, 330], Stacked Chair, Stack of dark chairs with frames, Metal/Plastic, Good, Visible stacking with minimal wear.
+[314, 501, 774, 702], Stacked Chair, Tall stack of dark chairs with metal frames, Metal/Plastic, Good, Orderly stacking with no apparent damage.
+[354, 227, 752, 341], Stacked Chair, Stack of chairs, Metal/Plastic, Good, Chairs appear to be in good condition.
+[361, 319, 752, 507], Stacked Chair, Stack of dark-colored chairs with metal frames, Metal/Plastic, Good, Stacked neatly with no clear defects.
+```
+frame_00113.jpg
+Here are the bounding box detections:
+```txt
+[277, 0, 327, 36], Ceiling Light, Rectangular ceiling light fixture, Plastic, Good, Even light distribution.
+[386, 113, 623, 215], Heating, Dark rectangular panel heater, Metal, Good, Appears structurally sound with no rust.
+[392, 261, 530, 347], Chair, Gray seat and metal frame chair, Metal and Plastic, Good, No visible breaks in the frame.
+[415, 360, 747, 445], Chair, Stacked chairs with black seats and metal frames, Metal and Plastic, Good, Frames show no signs of rust or bending.
+[420, 467, 854, 681], Chair, Stacked chairs with dark seats and metal legs, Metal and Plastic, Good, Stacked neatly, indicating structural integrity.
+[415, 684, 883, 893], Chair, Dark seat and metal frame chairs, Metal and Plastic, Good, Minimal wear and tear visible.
+[426, 0, 609, 115], Mirror, The mirror is rectangular with blurry reflection, Glass, Good, The mirror is in good condition with no visible damage.
+```
+frame_00114.jpg
+Here are the bounding box detections:
+```json
+[799, 114, 958, 233], Chair, Dark upholstered chair with a metal frame, Fabric and Metal, Good, Minor wear visible, but structurally sound.
+[786, 203, 945, 317], Chair, Partially visible chair with dark upholstery, Fabric, Good, The chair is in good condition with no visible damage.
+[823, 236, 995, 361], Chair, Dark upholstered chair with a metal frame, Fabric and Metal, Good, No immediate signs of damage or significant wear.
+[832, 396, 995, 505], Chair, Black upholstered chair with obscured details, Fabric, Good, Obscured details; but the chair looks well-maintained.
+[825, 527, 995, 649], Chair, Upholstered chair with a dark fabric covering, Fabric, Good, Well-maintained with no noticeable defects.
+[802, 696, 995, 847], Chair, Dark colored chair with fabric material, Fabric, Good, The chair is in good condition with no visible damage.
+```
+frame_00115.jpg
+[251, 0, 580, 125], Structure, Building structure with supports and framework, Concrete and Metal, Good, Overall structure appears sound with no major damage visible.
+[816, 107, 973, 242], Chair, Dark-colored chairs, likely of upholstered material, Fabric, Good, Minimal wear and tear visible on the chairs.
+[868, 218, 999, 372], Chair, Dark-colored chair, likely of upholstered material, Fabric, Good, Minimal wear and tear visible on the chair.
+frame_00116.jpg
+[576, 173, 692, 280], Stacked Chair, Dark colored stackable chair with metal frame, Metal and Fabric, Good, Minimal wear and tear observed, likely from normal use.
+[608, 444, 995, 624], Stacked Chair, Dark colored stackable chair with metal frame, Metal and Fabric, Good, Minimal wear and tear observed, likely from normal use.
+[583, 617, 965, 780], Stacked Chair, Dark colored stackable chair with metal frame, Metal and Fabric, Good, Minimal wear and tear observed, likely from normal use.
+[588, 775, 884, 949], Stacked Chair, Dark colored stackable chair with metal frame, Metal and Fabric, Good, Minimal wear and tear observed, likely from normal use.
+frame_00117.jpg
+Here are the bounding box detections:
+```txt
+[316, 412, 732, 546], Chair, Black seat and backrest with metal frame, Metal and Plastic, Good, Stacked chairs show no major wear.
+[350, 910, 856, 1000], Chair, Black seat and backrest with metal frame, Metal and Plastic, Good, Stacked chairs show no major wear.
+[310, 520, 741, 690], Chair, Black seat and backrest with metal frame, Metal and Plastic, Good, Stacked chairs show no major wear.
+[314, 702, 836, 882], Chair, Black seat and backrest with metal frame, Metal and Plastic, Good, Stacked chairs show no major wear.
+[366, 0, 577, 122], Radiator, Dark colored with horizontal fins, Metal, Good, Appears to be in operational condition with no visual damage.
+```
+frame_00118.jpg
+Here are the bounding box detections:
+```txt
+[137, 0, 502, 120], Window, Rectangular glass with silver frame, Glass and Aluminum, Good, Clear glass, frame in good condition.
+[511, 0, 878, 158], Chair, Stack of chairs with black seats and silver frames, Metal and Fabric/Plastic, Good, Some wear and tear, but functional.
+[531, 157, 930, 373], Chair, Stack of chairs with black seats and silver frames, Metal and Fabric/Plastic, Good, Some wear and tear, but functional.
+[540, 352, 945, 521], Chair, Stack of chairs with black seats and silver frames, Metal and Fabric/Plastic, Good, Some wear and tear, but functional.
+[546, 490, 992, 681], Chair, Stack of chairs with black seats and silver frames, Metal and Fabric/Plastic, Good, Some wear and tear, but functional.
+[531, 665, 986, 897], Chair, Stack of chairs with black seats and silver frames, Metal and Fabric/Plastic, Good, Some wear and tear, but functional.
+[535, 800, 832, 974], Chair, Stack of chairs with black seats and silver frames, Metal and Fabric/Plastic, Good, Some wear and tear, but functional.
+```
+frame_00119.jpg
+```txt
+[880, 176, 1000, 292], Chair, Dark colored office chair with a high back and armrests, Fabric and Metal, Good, Visible wear but no major damage.
+[908, 325, 1000, 442], Chair, Dark colored office chair with a high back and armrests, Fabric and Metal, Good, Visible wear but no major damage.
+[896, 480, 1000, 645], Chair, Dark colored office chair with a high back and armrests, Fabric and Metal, Good, Visible wear but no major damage.
+[0, 0, 566, 664], Ceiling, Textured surface with linear features and some visible hardware, Concrete and Metal, Good, Appears structurally sound with minor surface imperfections.
+[427, 700, 876, 1000], Wall, Painted wall with subtle texture, Concrete, Good, Even surface with minimal defects.
+```
+frame_00120.jpg
+Here are the bounding box detections:
+```json
+[218, 0, 565, 148], Window, A window structure embedded in the building's corner, Glass and Metal, Good, The window seems to be in a good state, with no visible damage to the frame or glass.
+[10, 713, 487, 997], Ceiling, The ceiling appears as a uniform surface, likely made of concrete or plaster, Concrete, Good, The ceiling's structure seems solid, lacking visible signs of deterioration or wear.
+[868, 159, 997, 293], Chair, Chair made of dark material with a visible backrest, Plastic, Good, The chair appears to be well-maintained, without significant damage to its structure.
+[878, 305, 997, 449], Chair, Chair made of dark material with a visible backrest, Plastic, Good, The chair appears to be well-maintained, without significant damage to its structure.
+[900, 504, 997, 682], Chair, Chair made of dark material with a visible backrest, Plastic, Good, The chair appears to be well-maintained, without significant damage to its structure.
+```
+frame_00121.jpg
+[441, 17, 835, 239], Stacked Chairs, A stack of chairs, likely folded for storage, Metal and Plastic, Good, Chairs appear to be neatly stacked and in usable condition.
+[463, 309, 915, 500], Stacked Chairs, A stack of chairs, folded for storage, Metal and Plastic, Good, Chairs appear stacked and generally in good condition.
+[475, 493, 962, 689], Stacked Chairs, A stack of chairs, folded for storage, Metal and Plastic, Good, Chairs appear stacked and generally in good condition.
+[489, 660, 929, 832], Stacked Chairs, A stack of chairs, likely folded for storage, Metal and Plastic, Good, Chairs appear to be stacked and generally in usable condition.
+[495, 823, 831, 996], Stacked Chairs, A stack of chairs, likely folded for storage, Metal and Plastic, Good, Chairs appear to be stacked and generally in usable condition.
+frame_00122.jpg
+Here are the bounding box detections:
+```txt
+[304, 3, 591, 120], Heater, Dark-colored heater, Metal, Good, No visible damage
+[293, 721, 706, 874], Chair, Stack of dark-colored chairs with a metallic frame, Metal and Plastic, Good, No visible damage.
+[285, 191, 615, 300], Chair, Stack of dark-colored chairs with a metallic frame, Metal and Plastic, Good, No visible damage.
+[283, 275, 617, 367], Chair, Stack of dark-colored chairs with a metallic frame, Metal and Plastic, Good, No visible damage.
+[285, 404, 660, 575], Chair, Stack of dark-colored chairs with a metallic frame, Metal and Plastic, Good, No visible damage.
+[272, 572, 687, 729], Chair, Stack of dark-colored chairs with a metallic frame, Metal and Plastic, Good, No visible damage.
+[297, 829, 747, 1000], Chair, Stack of dark-colored chairs with a metallic frame, Metal and Plastic, Good, No visible damage.
+[279, 116, 633, 278], Chair, Stack of dark-colored chairs with a metallic frame, Metal and Plastic, Good, No visible damage.
+```
+frame_00123.jpg
+Here are the bounding box detections:
+```txt
+[410, 0, 656, 244], Heater, Dark rectangular appliance with metallic fins, Metal, Good, Intact form with some possible cosmetic aging.
+[368, 734, 834, 907], Chair, Dark chair with tubular metal legs, Metal, Good, Visible use, but generally sturdy appearance.
+[341, 288, 736, 452], Chair, Stacked dark chair with tubular metal legs, Metal, Good, Stacked neatly, minimal signs of use.
+[347, 543, 782, 742], Chair, Black chair stacked on top of others with metal legs, Metal, Good, Visible use but overall in good condition.
+[347, 405, 741, 571], Chair, Black chair with metal frame and legs stacked with others, Metal, Good, Stacked and well-maintained.
+[357, 834, 782, 999], Chair, Stacked dark chair with tubular metal legs, Metal, Good, Visible use, but generally sturdy appearance.
+```
+frame_00124.jpg
+```txt
+[799, 98, 961, 194], Chair, Dark office chair with a high back, likely upholstered, Synthetic, Good, Appears intact with minimal wear and tear visible.
+[814, 192, 999, 326], Chair, Dark office chair with a high back, likely upholstered, Synthetic, Good, Appears intact with minimal wear and tear visible.
+[836, 332, 999, 504], Chair, Dark office chair with a high back, likely upholstered, Synthetic, Good, Appears intact with minimal wear and tear visible.
+[805, 523, 999, 696], Chair, Dark office chair with a high back, likely upholstered, Synthetic, Good, Appears intact with minimal wear and tear visible.
+[784, 698, 999, 851], Chair, Dark office chair with a high back, likely upholstered, Synthetic, Good, Appears intact with minimal wear and tear visible.
+[91, 793, 401, 999], Window, A window with an aluminum frame, Metal, Good, The frame appears to be in good condition with no visible damage.
+[133, 0, 501, 191], Window, A window with an aluminum frame, Metal, Good, The frame appears to be in good condition with no visible damage.
+```
+frame_00125.jpg
+[38, 0, 564, 226], Window frame, Rectangular frame with a window, Metal, Good, The window frame looks to be in overall good condition with no major visible damage.
+[502, 826, 777, 1000], Window frame, Rectangular frame with a window, Metal, Good, The window frame looks to be in overall good condition with no major visible damage.
+frame_00126.jpg
+Here are the bounding box detections:
+```json
+[53, 0, 530, 276], Ceiling, Light purple ceiling with a slight curve, Plasterboard, Good, Appears well-maintained with minimal imperfections.
+[831, 644, 999, 812], Chair, Dark office chair with a high back and no visible armrests, Synthetic fabric, Good, Clean appearance with no noticeable tears or wear.
+[858, 347, 999, 474], Chair, Dark office chair with a high back and no visible armrests, Synthetic fabric, Good, Clean appearance with no noticeable tears or wear.
+[874, 468, 999, 644], Chair, Dark office chair with a high back and no visible armrests, Synthetic fabric, Good, Clean appearance with no noticeable tears or wear.
+[842, 187, 999, 335], Chair, Dark office chair with a high back and no visible armrests, Synthetic fabric, Good, Clean appearance with no noticeable tears or wear.
+```
+frame_00127.jpg
+Here are the bounding box detections:
+```txt
+[532, 0, 834, 201], Heater, Dark-colored rectangular device with visible vents, Metal, Good, Minimal wear observed.
+[556, 208, 904, 426], Chair, Dark-colored chair with backrest and legs, Plastic/Metal, Good, No visible damage.
+[565, 421, 967, 543], Chair, Dark-colored chair with backrest and legs, Plastic/Metal, Good, No visible damage.
+[579, 542, 998, 692], Chair, Dark-colored chair with backrest and legs, Plastic/Metal, Good, No visible damage.
+[579, 726, 934, 871], Chair, Dark-colored chair with backrest and legs, Plastic/Metal, Good, No visible damage.
+[565, 910, 876, 993], Chair, Dark-colored chair with backrest and legs, Plastic/Metal, Good, No visible damage.
+[76, 79, 630, 996], Wall, Large, flat surface with a slightly textured appearance, Plaster/Paint, Good, The surface appears to be well-maintained with no visible cracks or discoloration.
+```
+frame_00128.jpg
+Here are the bounding box detections:
+```txt
+[304, 0, 695, 180], Heater, Dark metallic object with multiple fins, Metal, Good, Appears to be intact and functional.
+[277, 220, 660, 400], Chair, Stack of metal chairs with plastic seats and backrests, Metal and Plastic, Good, Stacks are stable and appear undamaged.
+[285, 353, 695, 533], Chair, Stack of metal chairs with plastic seats and backrests, Metal and Plastic, Good, Stacks are stable and appear undamaged.
+[308, 518, 718, 670], Chair, Stack of metal chairs with plastic seats and backrests, Metal and Plastic, Good, Stacks are stable and appear undamaged.
+[308, 653, 735, 831], Chair, Stack of metal chairs with plastic seats and backrests, Metal and Plastic, Good, Stacks are stable and appear undamaged.
+[317, 811, 735, 910], Chair, Stack of metal chairs with plastic seats and backrests, Metal and Plastic, Good, Stacks are stable and appear undamaged.
+[343, 869, 735, 1000], Chair, Stack of metal chairs with plastic seats and backrests, Metal and Plastic, Good, Stacks are stable and appear undamaged.
+```
+frame_00129.jpg
+[333, 0, 700, 288], Radiator, Black stacked metal radiator with multiple fins, Metal, Good, The radiator appears to be intact with no visible signs of damage.
+[295, 345, 660, 516], Chair, Stacked chair with a dark seat and metal legs, Metal and Plastic, Good, Minor scratches or scuffs may be present, but the chair is generally in good condition.
+[295, 469, 713, 650], Chair, Stacked chair with a dark seat and metal legs, Metal and Plastic, Good, Minor scratches or scuffs may be present, but the chair is generally in good condition.
+[320, 640, 748, 791], Chair, Stacked chair with a dark seat and metal legs, Metal and Plastic, Good, Minor scratches or scuffs may be present, but the chair is generally in good condition.
+[328, 775, 751, 956], Chair, Stacked chair with a dark seat and metal legs, Metal and Plastic, Good, Minor scratches or scuffs may be present, but the chair is generally in good condition.
+[348, 827, 768, 1000], Chair, Stacked chair with a dark seat and metal legs, Metal and Plastic, Good, Minor scratches or scuffs may be present, but the chair is generally in good condition.
+frame_00130.jpg
+[4, 0, 475, 321], Ceiling, Light gray ceiling with visible beams, Concrete, Good, Appears structurally sound with minimal blemishes.
+[758, 346, 993, 523], Chair, Black office chair with high back, Synthetic fabric and metal, Good, Visible signs of use but no apparent damage.
+[722, 530, 993, 692], Chair, Black office chair with high back, Synthetic fabric and metal, Good, Visible signs of use but no apparent damage.
+[710, 705, 966, 849], Chair, Black office chair with high back, Synthetic fabric and metal, Good, Visible signs of use but no apparent damage.
+[672, 846, 993, 970], Chair, Black office chair with high back, Synthetic fabric and metal, Good, Visible signs of use but no apparent damage.
+frame_00131.jpg
+Here are the bounding box detections:
+```txt
+[11, 0, 488, 288], Ceiling Panel, White, flat panel, likely part of a suspended ceiling, Composite Material, Good, Appears clean and undamaged.
+[0, 391, 564, 993], Wall, Beige, textured surface, likely part of a wall, Concrete, Good, No visible damage.
+[525, 0, 988, 402], Wall, White wall with a slight curve, Concrete, Good, Appears in good condition with no visible cracks.
+```
+frame_00132.jpg
+Here are the bounding box detections:
+```txt
+[5, 0, 533, 485], Ceiling, White ceiling with some lighting fixtures, Plasterboard, Good, The ceiling appears to be in good condition with no visible damage.
+[323, 496, 998, 999], Wall, White concrete wall with some visible bricks, Concrete, Good, The wall appears to be in good condition with no visible damage.
+[856, 579, 998, 765], Chair, Black office chair, Fabric, Good, The chair is in good condition with no visible damage.
+```
+frame_00133.jpg
+Here are the bounding box detections:
+```txt
+[418, 0, 917, 393], Folding Table, Stacked folding tables with a dark surface and metal frames, Metal and Plastic, Good, Some tables are slightly misaligned, but overall structure appears intact.
+[546, 550, 920, 712], Folding Chair, Black folding chair with a metal frame and dark fabric seat, Metal and Fabric, Good, Minor scratches and wear are visible, but the chair is functional.
+[547, 707, 903, 873], Folding Chair, Black folding chair with a metal frame and dark fabric seat, Metal and Fabric, Good, Some fading of the fabric is present, but the chair is structurally sound.
+[572, 835, 795, 981], Folding Chair, Black folding chair with a metal frame and dark fabric seat, Metal and Fabric, Good, A few light marks on the fabric, but no significant damage observed.
+```
+frame_00134.jpg
+Here are the bounding box detections:
+```json
+[323, 0, 793, 403], Table, Stack of folding tables with black surfaces, Metal and plastic, Good, Consistent finish and tight stacking suggest minimal wear.
+[311, 531, 675, 713], Chair, Folding chair with metal frame and dark seat, Metal and plastic, Good, Minimal wear is suggested by the aligned arrangement and consistent appearance.
+[325, 694, 733, 820], Chair, Metal-framed folding chair with dark seat, Metal and plastic, Good, The chair looks well-maintained with no visible defects.
+[355, 808, 739, 936], Chair, Collapsible chair with dark seating on a metal base, Metal and plastic, Good, Its upright stance indicates structural soundness with no evident bending.
+[363, 888, 738, 997], Chair, Compact folding chair with a dark seat and metal frame, Metal and plastic, Good, Clean lines and stable positioning signal proper care.
+```
+frame_00135.jpg
+[307, 2, 760, 521], Stacked tables, Stack of rectangular black tables with metal frames, Metal and composite, Good, All tables appear to be structurally sound with minimal wear.
+[332, 610, 716, 823], Stacked chairs, Stack of chairs with black seats and silver frames, Metal and plastic, Good, Chairs appear to be in functional condition with possible minor scratches.
+[365, 822, 771, 1000], Stacked chairs, Stack of chairs with black seats and silver frames, Metal and plastic, Good, Chairs appear to be in functional condition with possible minor scratches.
+frame_00136.jpg
+[0, 535, 360, 999], Ceiling, Flat surface with slight variations in texture and color, Concrete, Good, No major cracks or damage are evident.
+[615, 686, 994, 1000], Chair, Black office chair with a high back and armrests, Fabric and Metal, Good, Appears functional with no obvious tears or defects.
+[88, 0, 340, 195], Ceiling Light, Silver metallic fixture with diffused light source, Metal and Plastic, Good, Clean appearance with light evenly distributed.
+frame_00137.jpg
+Here are the bounding box detections:
+```txt
+[20, 20, 573, 553], Window, Rectangular window with multiple panes and a metal frame, Glass and Metal, Good, Appears well-maintained with no obvious damage.
+[0, 707, 340, 983], Wall, Flat, gray wall, Concrete, Good, There are no cracks or other damage.
+[454, 571, 984, 925], Wall, Interior white or light-colored wall, Plaster, Good, Shows a uniform surface with no visible cracks or stains.
+```
+frame_00138.jpg
+[0, 0, 482, 553], Ceiling, Gray ceiling with visible beams and pipes, Concrete and Metal, Good, Minor discoloration and some visible fixtures suggest normal wear.
+[326, 656, 946, 1000], Wall, White wall with a slightly textured surface, Concrete, Good, No significant damage or discoloration is apparent.
+frame_00139.jpg
+Here are the bounding box detections:
+```txt
+[524, 52, 996, 568], Table, Stacked folding tables with metal frames and dark table tops, Metal and Wood, Good, Shows signs of use but no major damage is apparent.
+[521, 714, 856, 771], Column, Vertical structural member, Concrete, Good, No visible damage.
+[137, 497, 837, 771], Column, Tall vertical support structure, Concrete, Good, Intact surface with minimal wear.
+[517, 742, 904, 1000], Chairs, Stack of dark, possibly folding, chairs, Metal and Plastic, Good, The chairs appear to be in a functional condition with no obvious breakage.
+```
+frame_00140.jpg
+[361, 0, 653, 175], Folding table, Stack of black folding tables with metal frames, Metal and Plastic, Good, Tables appear stacked neatly and show no major defects.
+[384, 110, 976, 293], Folding table, Stack of black folding tables with metal frames, Metal and Plastic, Good, Tables are stacked and show no major defects.
+[387, 293, 979, 736], Folding table, Stack of black folding tables with metal frames, Metal and Plastic, Good, Tables appear to be in decent condition with no major damage visible.
+[375, 797, 751, 1000], Folding chair, Stack of metal folding chairs, Metal and Plastic, Good, Chairs are stacked and do not show visible damage.
+frame_00141.jpg
+[0.78, 0.06, 0.29, 0.65], Pipes, Metal pipes, Metal, Good, The pipes appear to be in good condition with no visible damage.
+frame_00142.jpg
+[48, 99, 671, 729], Ceiling, A flat, white surface with visible light fixtures and pipes, Concrete, Good, No major damages observed, just standard wear.
+[234, -2, 283, 213], Window, Narrow, vertical window letting in bright daylight, Glass, Good, Clean glass and intact frame indicate proper upkeep.
+frame_00143.jpg
+[0 1, 462, 109], Window, Rectangular window with visible glass pane, Glass and Metal, Good, Appears intact with no visible cracks.
+[1, 151, 664, 761], Ceiling, A ceiling with lights and pipes, Concrete and Metal, Good, No visible damage or cracks.
+frame_00144.jpg
+Here are the bounding box detections:
+```txt
+[25, 23, 162, 148], Window, Bright blue light emanating from an obscured window frame, Glass, Good, Clear illumination source, seemingly intact.
+[0, 406, 289, 739], Ceiling Light, Long, rectangular fluorescent light fixture, Metal and Plastic, Good, Shows even light distribution and no visible breaks.
+```
+frame_00145.jpg
+[322, 92, 829, 567], Table stack, Stack of light-colored rectangular tabletops with metal frames, Wood and metal, Good, Tables are neatly stacked, with no apparent major damage
+[463, 381, 968, 988], Table stack, Stack of dark-colored rectangular tabletops with metal frames, Wood and metal, Good, Tables are neatly stacked, with no apparent major damage
+frame_00146.jpg
+Here are the bounding box detections:
+```txt
+[371, 91, 936, 622], Stacked Tables, Stack of white tables with metal frames and legs, Wood and Metal, Good, Consistent color and finish, minimal signs of use.
+[489, 470, 991, 905], Stacked Tables, Stack of dark tables with metal frames and legs, Wood and Metal, Good, Consistent color and finish, minimal signs of use.
+```
+frame_00147.jpg
+Here are the bounding box detections:
+```txt
+[23, 385, 456, 695], Ceiling Light, Rectangular lighting fixture with fluorescent tubes, Metal and Plastic, Good, Clean and functional appearance with uniform light distribution
+[273, 1, 489, 196], Window, Rectangular window with light passing through, Glass and Metal, Good, Intact with no visible cracks or damage
+```
+frame_00148.jpg
+[0, 0, 112, 27], Window, Narrow rectangular window, Glass and metal frame, Good, The glass appears intact, with no visible cracks or breaks.
+[431, 37, 633, 281], Window, Rectangular window with visible light coming through, Glass and metal frame, Good, Frame is in good condition.
+[0, 351, 470, 739], Ceiling Light, Rectangular ceiling light fixture with a white diffuser, Metal and plastic, Good, Diffuser is clean and the light appears functional.
+frame_00149.jpg
+Here are the bounding box detections:
+```txt
+[214, 14, 437, 280], Window, Rectangular window with bright light shining through, Glass and metal frame, Good, Frame appears intact, glass is clean.
+[0, 469, 295, 823], Ceiling Light, Long, rectangular light fixture mounted on the ceiling, Metal and plastic, Good, Appears functional, with no visible damage.
+```
+frame_00150.jpg
+[499, 320, 1000, 764], Tables, Stack of multiple tables with metal frames and wooden tops, Wood and Metal, Good, Tables show only minor wear and tear with stable structure.
+[45, 30, 155, 190], Window, Bright source of light, Glass, Good, Intact, allowing light transmission without visible flaws.
+frame_00151.jpg
+Here are the bounding box detections:
+```txt
+[250, 390, 917, 762], Storage Pallet, Stack of layered shelves supported by wooden pallets with metal reinforcements, Wood and Metal, Good, Overall structure appears sound with minor wear on edges
+[412, 756, 923, 967], Storage Pallet, Single shelf atop wooden pallet with metal support arms, Wood and Metal, Good, Shows signs of usage but maintains structural integrity.
+```
+frame_00152.jpg
+Here are the bounding box detections:
+```txt
+[437, 460, 972, 989], Stacked Tables, A tall stack of foldable tables with metal frames and light-colored table tops, Metal & Wood, Good, General wear and tear consistent with use.
+[31, 55, 154, 299], Light, A bright, rectangular light source, likely artificial, Glass & Metal, As-new, The light appears to be in perfect working order with no visible defects.
+```
+frame_00153.jpg
+```txt
+[376, 0, 653, 120], Window, Rectangular window with a dark curtain, Glass, Good, The window and curtain appear to be in good condition.
+[378, 194, 554, 427], Window, Rectangular window with a dark curtain, Glass, Good, The window and curtain appear to be in good condition.
+[433, 444, 584, 647], Window, Rectangular window with a dark curtain, Glass, Good, The window and curtain appear to be in good condition.
+[25, 293, 263, 803], Ceiling light, Long rectangular ceiling light fixture, likely with fluorescent tubes or LED panels, Metal and Plastic, Good, The light appears to be in good working condition.
+```
+frame_00154.jpg
+[387, 263, 413, 860], Ceiling, Flat ceiling with visible pipes and wiring, Concrete, Good, No visible damage.
+[429, 0, 906, 245], Window, Window with a view of a building, Glass and wood, Good, Clear visibility through the glass.
+[429, 326, 580, 533], Window, Window with curtains, Glass and wood, Good, Clear visibility through the glass.
+[3, 281, 212, 815], Fluorescent light, A bright fluorescent light fixture on the ceiling, Metal and plastic, Good, The light is fully functional and intact.
+[427, 536, 568, 732], Vent, A dark vent covered by curtains, Metal, Good, The vent appears to be in working order with no visible damage.
+frame_00155.jpg
+[314, 0, 982, 243], Door, Glass door with wooden frame, Glass and Wood, Good, The door appears structurally sound with no visible cracks or breaks.
+[311, 343, 461, 535], Window, Window with reflective glass, Glass and Metal, Good, The window is in good condition with no visible damage.
+[280, 552, 433, 754], Window, Window with a black cloth covering part of it, Glass and Fabric, Good, The window is in good condition, but part of it is covered.
+[0, 280, 41, 504], Window, Rectangular window near the ceiling, Glass and Metal, Good, The window is intact.
+frame_00156.jpg
+[0, 0, 720, 206], Door, A set of glass doors with metal frames, Metal and Glass, Good, Frames and glass panes appear intact and functional.
+[0, 309, 122, 552], Window, Small rectangular window letting in light, Glass, Good, Appears intact and sealed.
+[426, 679, 916, 1000], Tables, Stack of white and black tables, Wood and Metal, Good, Stacked evenly with only minor scuffs visible.
+frame_00157.jpg
+Here are the bounding box detections:
+```txt
+[0, 0, 518, 255], Door, Glass door with aluminum frames, Glass and Aluminum, Good, Glass is intact, frames show no signs of damage.
+[276, 702, 921, 1000], Shelves, Stacked shelves with gray tops and black supports, Wood and Metal, Good, Mostly neat stack, some disarray present.
+```
+frame_00158.jpg
+[153, 0, 877, 344], Door, Glass door with metal frame, Metal and Glass, Good, The door appears intact with no visible cracks or breaks.
+[134, 431, 314, 647], Window, Horizontal window with metal frame, Metal and Glass, Good, Window pane is clear and frame is intact.
+[136, 673, 297, 898], Window, Dark window opening with a covered or dark interior, Unknown, Unknown, Obscured view; cannot assess condition or material.
+frame_00159.jpg
+[491, 0, 1000, 352], Glass door, Glass door with metal frame, Glass and Metal, Good, The door is in good condition with no visible damage.
+[460, 448, 619, 654], Window, Window with glass and dark fabric, Glass and Fabric, Good, The window is in good condition with no visible damage.
+[70, 433, 235, 924], Ceiling light, Rectangular ceiling light fixture, Metal and Plastic, Good, The ceiling light is in good condition with no visible damage.
+frame_00160.jpg
+Here are the bounding box detections:
+```txt
+[481, 0, 986, 407], Door, Glass door with metal frame, Metal and Glass, Good, The door is in good condition with no visible damage.
+[461, 504, 617, 707], Window, The window has an aluminum frame and glass, Metal and Glass, Good, The window appears to be in good condition.
+[93, 547, 239, 982], Ceiling light, Long, white ceiling light with a metal support structure, Metal and Plastic, Good, The lighting appears functional and in good condition.
+[222, 0, 387, 225], Ceiling light, Long, white ceiling light with a metal support structure, Metal and Plastic, Good, The lighting appears functional and in good condition.
+```
+frame_00161.jpg
+Here are the bounding box detections:
+```txt
+[61, 5, 840, 447], Door, Glass door with metal frame, Metal and Glass, Good, Glass panels are intact and the frame appears sturdy.
+[113, 577, 272, 989], Window, Small window with curtain above, Glass and Fabric, Good, The window looks intact and the curtain is hanging normally.
+```
+frame_00162.jpg
+[5, 25, 580, 495], Glass Door, Transparent glass doors with metal frames, Metal and Glass, Good, Clear panes and intact framework, indicating regular maintenance.
+[386, 0, 1000, 1000], Floor, Smooth, flat pink flooring surface, Synthetic Material, Good, Uniform color and even texture suggest proper upkeep.
+frame_00163.jpg
+[0.25, 0.01, 0.76, 0.55], Door, Glass door with a metal frame, Metal and Glass, Good, The door appears to be in good condition with no visible damage.
+[0.55, 0.4, 0.99, 1.0], Floor, Pinkish-red floor covering a large area, Unknown, Good, Uniform color and finish suggest good maintenance.
+frame_00164.jpg
+[416, 642, 566, 842], Window, Rectangular window with a dark curtain on one side, Glass and fabric, Good, The window appears to be intact with no visible cracks.
+[418, 15, 995, 548], Door, Glass double doors, Glass and metal, Good, The doors are clean and appear functional.
+[25, 440, 408, 1000], Ceiling, White textured ceiling with metal pipes and fixtures, Plaster and metal, Good, The ceiling is clean and has no visible cracks.
+[213, 0, 460, 314], Ceiling light, Long tube-shaped ceiling light, Metal and plastic, Good, The light fixture appears to be in working condition.
+frame_00165.jpg
+[438, 699, 558, 906], Window, Rectangular window letting in light, Glass and Metal, Good, Clear glass pane with no apparent cracks or damage.
+[207, 6, 445, 268], Ceiling Light, Long fluorescent light fixture attached to the ceiling, Metal and Plastic, Good, The light is functioning and the fixture appears intact.
+[375, 64, 993, 649], Door, Large glass door with a metal frame, Glass and Metal, Good, The door is in good condition with no visible damage.
+frame_00166.jpg
+[249, 43, 999, 645], Glass Door, A glass door with a metal frame, Glass and Metal, Good, The glass is clear and the frame appears intact.
+[231, 42, 271, 241], Ceiling, A white ceiling, Concrete, Good, The ceiling appears to be in good condition with no visible damage.
+[241, 752, 394, 957], Window, A square window, Glass and Metal, Good, The window is clean and in good condition.
+frame_00167.jpg
+Here are the bounding box detections:
+```txt
+[0, 11, 357, 640], Door, Metal framed door with glass panels, Metal and Glass, Good, No visible damages.
+[72, 446, 739, 638], Doorframe, Rectangular frame structure, likely metal or wood, Good, Structurally sound
+[559, 4, 998, 1000], Floor, Flat surface with red hue, likely tile or concrete, Good, Clean and well-maintained
+```
+frame_00168.jpg
+[0, 0, 580, 737], Double Door, A pair of glass doors with metal frames, Metal and Glass, Good, Appears to be in good working order, with no visible damage.
+[419, 0, 999, 1000], Floor, Red floor, Polymer, Good, No visible damage.
+frame_00169.jpg
+[218, 18, 995, 773], Door, Double glass door with a metal frame, Metal and Glass, Good, The doors appear to be in good condition with clear glass and no obvious damage.
+[0, 0, 379, 940], Ceiling, A textured ceiling with a curved element, Concrete, Good, The ceiling appears to be intact and in good condition.
+[394, 420, 995, 605], Door Frame, Frame of the double glass door, Metal, Good, The door frame is intact with no obvious damage.
+[241, 792, 381, 998], Window, A small square window, Glass, Good, The window glass is clear.
+frame_00170.jpg
+[147, 59, 348, 474], Ceiling Light, Long, thin light fixture emitting a bright, white light, likely fluorescent or LED, Plastic and Metal, Good, Functioning and appearing intact with no visible damage.
+[435, 49, 1000, 797], Door, Glass and metal framed entry door with multiple panes and an exit sign, Metal and Glass, Good, Appears well-maintained and functional with no major flaws.
+[454, 793, 530, 941], Window, Small rectangular window inset in the upper right corner, Glass, Good, Clean glass surface with no visible cracks or blemishes.
+[536, 857, 586, 945], Window, Another small, bright window in the top right corner, Glass, Good, Intact glass with no evident wear.
+frame_00171.jpg
+Here are the bounding box detections:
+```txt
+[0, 77, 237, 543], Ceiling light, Long rectangular light fixture with multiple fluorescent tubes, Metal and plastic, Good, The light appears to be intact and functional, with no visible damage to the fixture.
+[326, 77, 999, 816], Outer door, Large glass door with aluminum frame, Glass and metal, Good, The door and frame appear well-maintained with no significant damage visible.
+[353, 794, 381, 913], Window, Small, square window on the upper right side of the frame, Glass and metal, Good, No visible cracks or breaks.
+[424, 851, 491, 999], Window, Square window in the upper right corner, Glass and metal, Good, Window appears to be intact.
+```
+frame_00172.jpg
+```txt
+[73, 0, 991, 856], Window and Door, A pair of doors with large glass panes and a frame, Metal and Glass, Good, The frame appears sturdy with intact glazing.
+```
+frame_00173.jpg
+Here are the bounding box detections:
+```txt
+[0, 308, 695, 917], Door, Glass door with metal frame, Metal and Glass, Good, No visible damage to the frame or glass.
+[526, 0, 1000, 1000], Floor, Flat, smooth, pinkish floor, Synthetic material, Good, No visible damage or blemishes.
+```
+frame_00174.jpg
+[1, 393, 653, 968], Door, Double glass door with metal frame and an emergency exit sign, Metal and Glass, Good, The doors and glass panes appear to be in good condition.
+[429, 0, 1000, 992], Floor, A smooth, evenly-colored floor in shades of purple and brown, Polymer, Good, The floor shows no apparent cracks or damage, with a clean surface.
+frame_00175.jpg
+[176, 72, 995, 951], Door, Consists of a frame with clear glass panes, allowing visibility to the outside. The door has a dark frame, appears to be a double door with metal handles, Metal and Glass, Good, The door is in good condition with no visible damage.
+[0, 0, 317, 957], Ceiling, Appears to be a flat, lightly textured surface with metal fixtures and pipes, Concrete, Good, No significant damage visible, suggesting it's structurally sound.
+frame_00176.jpg
+```txt
+[121, 338, 245, 870], Ceiling light, Rectangular fluorescent lamp fixture with multiple tubes, Metal and plastic, Good, The light appears functional and well-maintained, with no visible damage.
+[429, 393, 999, 940], Glass door, Double door with glass panels in a metal frame, Metal and glass, Good, Doors are clean and appear to be in good condition.
+```
+frame_00177.jpg
+Here are the bounding box detections:
+```txt
+[8, 413, 167, 926], Ceiling light, A long, illuminated light fixture, likely fluorescent tubes with a metal frame, Metal and plastic, Good, It appears functional with no obvious physical damage.
+[311, 144, 999, 968], Door, A large glass and metal frame door, Metal and Glass, Good, The door appears intact with no visible cracks or damage.
+```
+frame_00178.jpg
+[2, 18, 999, 982], Glass Door, A set of glass doors with metal frames, Metal and Glass, Good, The glass is transparent and the frames appear structurally sound.
+frame_00179.jpg
+[0, 0, 583, 252], Outer door, Metal framed door with glass panels, Metal and Glass, Good, Shows normal use, no significant damage.
+[0, 252, 583, 515], Outer door, Metal framed door with glass panels, Metal and Glass, Good, Shows normal use, no significant damage.
+[0, 515, 583, 999], Outer door, Metal framed door with glass panels, Metal and Glass, Good, Shows normal use, no significant damage.
+[475, 0, 504, 170], Floor, Smooth, evenly colored surface, likely made of vinyl or epoxy, Synthetic, Good, Appears well-maintained with minimal wear.
+frame_00180.jpg
+[240, 354, 1000, 1000], Door, Aluminum-framed glass door with an exit sign, Aluminum and Glass, Good, No apparent damage, clear visibility through the glass.,
+[473, 0, 933, 312], Wall, Dark gray wall with a smooth surface, Concrete, Good, The wall appears intact and unblemished.
+frame_00181.jpg
+[142, 628, 285, 972], Ceiling Light, A long, linear fluorescent light fixture, arranged in parallel rows and emitting a bright, white glow, Metal and Plastic, Good, Uniform illumination suggests functional integrity, minimal dust or wear.
+[457, 343, 783, 994], Door, Glass door with metal frames, Glass and Metal, Good, Clear panes and intact frames suggest recent maintenance or light use.
+[3, 0, 418, 488], Ceiling, Flat ceiling with what appears to be some sort of panels, Unknown, Good, Ceiling looks well maintained with no cracks or damage.
+frame_00182.jpg
+Here are the bounding box detections:
+```txt
+[0, 0, 337, 386], Ceiling, Dark, textured surface, likely concrete or plasterboard, Poor, Lack of clarity and apparent discoloration suggest degradation.
+[0, 352, 337, 710], Ceiling, Gray textured surface, possibly concrete or plasterboard, Poor, Lack of clarity and apparent discoloration suggest degradation.
+[277, 386, 998, 979], Door, Large glass door with dark metal frame, Glass and metal, Good, The door is in good condition with no visible damage.
+```
+frame_00183.jpg
+[0, 381, 759, 997], Door, Aluminum framed glass door with visible signage, Metal and Glass, Good, Minimal wear and tear observed.
+[588, 25, 999, 398], Floor, Maroon colored floor with smooth surface, Concrete, Good, The floor surface appears well-maintained with no significant damage.
+frame_00184.jpg
+Here are the detected objects with their descriptions:
+
+[0, 1, 623, 485], Wall, Light colored wall with a smooth texture, Plaster, Good, No visible cracks or damage.
+[395, 0, 999, 1000], Floor, Plain red floor with a smooth, non-reflective surface, Vinyl, Good, Appears to be in good condition with minimal wear.
+[0, 461, 641, 1000], Glass door, Glass paneled doors with aluminum frames, Glass and Aluminum, Good, The glass is clear and the frame shows no signs of damage.
+frame_00185.jpg
+[69, 488, 950, 793], Door, A glass door with a metal frame, Metal and Glass, Good, Minimal wear and tear is apparent.
+[83, 681, 918, 996], Door, A glass door with a metal frame, Metal and Glass, Good, Minimal wear and tear is apparent.
+frame_00186.jpg
+[0, 0, 475, 541], Ceiling, A broad expanse of pale ceiling with visible support beams and some overhead lighting fixtures, likely with a textured finish, Concrete, Good, The ceiling appears to be in serviceable condition with no major damage apparent in the field of view.
+[385, 508, 1000, 1000], Door frame, A framed opening with a view to the outside showing a building with windows, likely an exit door frame, Metal and Glass, Good, The door frame seems to be in satisfactory condition with no immediate signs of disrepair.
+frame_00187.jpg
+[223, 42, 445, 322], Fluorescent lamp, A long, thin fluorescent light fixture attached to the ceiling, Metal and plastic, Good, No visible damage or defects.
+[334, 614, 995, 999], Door frame, A dark-colored door frame with a building reflection in the open space, Wood, Good, The frame appears solid with no major damage visible.
+frame_00188.jpg
+[30, 23, 228, 221], Ceiling light, Long, curved fluorescent light fixture, likely encased in a protective cover, Metal and plastic, Good, The light appears to be functioning and intact, without visible damage.
+[84, 694, 965, 997], Door, Framed glass entranceway offering a view of a multi-story building and outdoor landscape, Glass and metal, Good, The door frame seems structurally sound, and the glass is transparent with no apparent cracks or damage.
+frame_00189.jpg
+```txt
+[3, 653, 728, 998], Window, Rectangular framed window with visible exterior view, Glass and Metal, Good, Clear glass and intact frame suggest proper maintenance.
+```
+frame_00190.jpg
+Here are the bounding box detections:
+```txt
+[80, 724, 664, 999], Door, Glazed door with metal frame reflecting outdoor scenery, Metal and Glass, Good, Reflection of outside suggests intact and functional glass.
+[440, 475, 1000, 649], Floor, Smooth, reddish-brown surface, probably made of tiles or polished concrete, Concrete, Good, Clean and undamaged appearance.
+```
+frame_00191.jpg
+Here are the bounding box detections:
+```txt
+[522, 0, 733, 81], Window, Vertical window with multiple panes and a dark frame, Glass and Metal, Good, Appears to be well-maintained with no visible cracks or damage.
+[426, 97, 507, 201], Window, A rectangular window, Glass and Metal, Good, Visible panes and a solid frame suggest good condition.
+[375, 100, 470, 309], Window, Rectangular window with multiple panes and a dark frame, Glass and Metal, Good, Glass appears intact and the frame is well-defined.
+[99, 779, 777, 1000], Door, Tall outer door or entryway with a gray frame, likely made of metal or composite, Metal, Good, The frame appears intact and the overall structure seems sound.
+```
+frame_00192.jpg
+[118, 83, 332, 483], Ceiling Light, Fluorescent tube light with a metal housing, Metal and Plastic, Good, No visible damage.
+[454, 13, 701, 735], Curtain, Dark, pleated fabric hanging in folds, Fabric, Good, No visible tears or stains.
+[419, 727, 861, 1000], Window, Rectangular frame with glass panels, Metal and Glass, Good, Reflective surface with no cracks.
+[412, 13, 498, 996], Pipe, Long, horizontal metal pipes possibly for heating, Metal, Good, Minor surface corrosion is visible.
+frame_00193.jpg
+```txt
+[247, 153, 393, 541], Ceiling light, A long, rectangular fluorescent light fixture with a metallic housing, Metal and Plastic, Good, The light fixture appears to be functional and well-maintained.
+[584, 44, 669, 124], Window, A small square window, Glass and metal, Good, No visible cracks or damage.
+[502, 753, 815, 1000], Window, Large glass window reflecting buildings, Glass and metal, Good, The window looks intact and clean, reflecting a clear outdoor view.
+[4, 729, 504, 999], Ceiling, Flat ceiling with a grid pattern, Plasterboard, Good, The ceiling appears to be in a standard condition.
+```
+frame_00194.jpg
+[0, 154, 154, 612], Ceiling light, Long, white fluorescent light fixture, Plastic and metal, Good, No visible signs of damage or wear
+[374, 131, 469, 187], Window, Small window, Glass and metal, Good, No visible damage
+[243, 845, 780, 1000], Outer door, Exterior door, Glass and metal, Good, No visible damage
+[377, 0, 651, 79], Window, Long window, Glass and metal, Good, No visible damage
+frame_00195.jpg
+[170, 15, 547, 233], Wall, Textured white vertical surface with faint horizontal lines, Plaster, Good, Minor imperfections, but structurally sound.
+frame_00196.jpg
+[3, 6, 473, 261], Wall, White plastered wall with horizontal brick pattern, Plaster, Good, Minor wear, no significant damage.
+frame_00197.jpg
+[167, 98, 550, 355], Wall, Smooth textured wall with a pale tone, Plaster, Good, No visible cracks or discoloration.
+[58, 156, 185, 273], Window, Rectangular window with glazing, Glass and metal frame, Good, Clean glazing with no cracks.
+frame_00198.jpg
+[300, 790, 578, 995], Window, Rectangular window with bright light, Glass and Metal, Good, The window appears intact.
+[315, 203, 567, 341], Window, Rectangular window with bright light, Glass and Metal, Good, The window appears intact.
+[330, 213, 419, 433], Heating pipe, Cylindrical metallic pipe with yellow supports, Metal, Good, No visible damages or rust.
+[335, 235, 584, 892], Curtain, Dark fabric curtain with pleats, Fabric, Good, No visible damages.
+[0, 300, 151, 825], Ceiling light, Elongated fluorescent light fixture, Metal and Plastic, Good, No visible damages.
+[320, 885, 841, 1000], Window, Rectangular window with bright light, Glass and Metal, Good, The window appears intact.
+frame_00199.jpg
+Here are the bounding box detections:
+```txt
+[0, 0, 537, 980], Ceiling, Gray paneled surface with visible seams, Plasterboard, Good, Consistent color and minimal signs of wear.
+[166, 445, 306, 928], Ceiling Light, Long curved fluorescent fixture, Metal and Plastic, Good, Clean and functioning.
+[335, 0, 455, 104], Ceiling Light, Linear fluorescent tube, Metal and Plastic, Good, Emitting bright light.
+[518, 263, 706, 990], Curtain, Dark heavy fabric in vertical folds, Fabric, Good, Clean condition with even distribution of folds.
+[468, 266, 521, 823], Pipe, Series of parallel metal pipes, Metal, Good, Clean and in good condition.
+[563, 78, 634, 233], Window, Glazed window with a view outside, Glass and Metal, Good, Clear glass.
+[516, 78, 630, 216], Window, Glazed window with metal frame, Glass and Metal, Good, Clean and undamaged.
+```
+frame_00200.jpg
+[157, 31, 361, 230], Ceiling light, A long, thin, fluorescent ceiling light with a metal fixture, Metal and Glass, Good, The light appears to be fully functional with no visible damage.
+[0, 577, 71, 791], Ceiling light, A small, square fluorescent ceiling light, Metal and Glass, Good, The light appears to be in working order with no visible damage.
+[364, 17, 712, 239], Window, A window with multiple glass panes and metal frames, Glass and Metal, Good, The window is intact with no cracks or broken panes.
+[354, 256, 481, 391], Window, Small square window with metal frame, Glass and Metal, Good, The window appears undamaged and functional.
+[437, 455, 996, 1000], Wall, Plain white wall, Concrete, Good, No visible defects or damage on the wall.
+[0, 794, 68, 1000], Ceiling light, Rectangular ceiling light, Metal and Glass, Good, Functional and undamaged.
+frame_00201.jpg
+Here are the bounding box detections:
+```txt
+[9, 265, 70, 411], Window, Rectangular window with glass panes, Glass and Metal, Good, Clear glass and intact frame.
+[45, 74, 856, 999], Floor, Flat surface with red color, Concrete, Good, Even surface with minimal wear.
+```
+frame_00202.jpg
+[300, 1, 363, 35], Door Frame, Rectangular frame with a purple hue, likely made of metal or wood, Good, Appears intact with no obvious damage.
+[2, 97, 299, 706], Window, Wall with windows, Concrete, Good, Good general condition.
+frame_00203.jpg
+[59, 2, 504, 162], Door, Glass door with a metal frame, Metal and Glass, Good, The door appears to be structurally sound with no visible cracks or breaks in the glass.
+[13, 227, 148, 404], Window, Rectangular window with clear glass, Glass and Metal, Good, The window looks clean and well-maintained.
+frame_00204.jpg
+[312, 531, 518, 999], Curtain, Long, pleated dark fabric, Fabric, Good, Well-maintained with consistent pleats.
+[378, 190, 506, 399], Window, Rectangular glass pane, Glass, Good, Clear glass with intact frame.
+[346, 0, 767, 178], Window, Framed glass panel, Glass, Good, No visible cracks or damage.
+[287, 527, 406, 748], Heating system, White rectangular tube, Metal, Good, Regular structure, appear to be functional.
+[100, 1, 352, 178], Ceiling light, Rectangular fixture, Metal and Glass, Good, Clean appearance.
+frame_00205.jpg
+Here are the bounding box detections:
+```txt
+[202, 0, 375, 247], Ceiling Light, A long, rectangular light fixture, Metal and Plastic, Good, Appears to be functional with no visible damage.
+[537, 0, 746, 141], Window, A framed window with a view to the outside, Glass and Metal, Good, No apparent cracks or damage.
+[525, 199, 606, 388], Window, Square window, Glass and Metal, Good, The window is in good condition.
+[738, 0, 1000, 550], Wall, White brick wall, Brick, Good, The wall appears to be well-maintained.
+[471, 550, 656, 1000], Curtain, Black curtain, Fabric, Good, The curtain is in good condition with no visible damage.
+[525, 377, 638, 526], Curtain, Dark-colored curtain, Fabric, Good, Appears well-maintained with no visible rips or tears.
+```
+frame_00206.jpg
+Here are the bounding box detections:
+```txt
+[320, 0, 734, 176], Window, Glazed window with metal frame, Glass and Metal, Good, Frame is intact, glazing is clear.
+[320, 241, 442, 429], Window, Small rectangular window, Glass, Good, The window appears intact.
+[0, 0, 258, 248], Ceiling light, Elongated fluorescent tube light fixture, Metal and Plastic, Good, Light fixture is intact.
+[413, 618, 966, 988], Wall, Light-colored, textured vertical wall, Concrete, Good, The wall shows no significant damage.
+```
+frame_00207.jpg
+Here are the bounding box detections:
+```txt
+[0, 225, 95, 426], Window, Rectangular glass window with metal frame, Glass and Metal, Good, Window frame is intact with no visible cracks.
+```
+frame_00208.jpg
+[327, 629, 631, 966], Wall, White, layered blocks with a textured surface, Concrete, Good, No significant damage is visible.
+frame_00209.jpg
+Here are the bounding box detections:
+```txt
+[205, 0, 712, 106], Window, Vertical window with a metal frame and multiple glass panes, Metal and Glass, Good, Clear glass panes and intact metal frame.
+[91, 205, 292, 416], Window, Rectangular window with a white frame, Metal and Glass, Good, Clean appearance with no visible cracks.
+```
+frame_00210.jpg
+```txt
+[53, 5, 285, 391], Ceiling Light, Elongated fluorescent lighting fixture, Metal and Plastic, Good, The fixture appears intact and illuminates the area well.
+[0, 557, 424, 823], Ceiling, Flat surface with visible texture, Plaster or Drywall, Good, Ceiling shows minor imperfections but generally in good condition.
+[421, 233, 572, 456], Window, Rectangular window with visible glass, Glass and Metal/Plastic Frame, Good, The window is intact and allows light to pass through.
+[437, 0, 671, 142], Window, Rectangular window with visible glass, Glass and Metal/Plastic Frame, Good, The window is intact and allows light to pass through.
+[422, 670, 589, 1000], Curtain, Dark-colored fabric hanging down, Fabric, Good, Curtains appear well-maintained with even folds.
+```
+frame_00211.jpg
+[478, 314, 630, 533], Window, Rectangular window with a light-colored frame, Glass and metal/plastic, Good, The window appears intact with no visible cracks or damage.
+[498, 1, 829, 224], Window, Framed window with visible glazing, Glass and metal, Good, The window's structure and glass are seemingly undamaged.
+[0, 73, 331, 506], Ceiling light, Long tube-shaped light fixture with a reflective casing, Metal and plastic, Good, The light appears functional and has no obvious physical damage.
+[257, 598, 471, 925], Ceiling light, Long, linear lighting fixture, likely fluorescent or LED, Metal and plastic, Good, No visible damage, suggesting it is well-maintained.
+frame_00212.jpg
+Here are the bounding box detections:
+```txt
+[82, 0, 742, 257], Door, Glass-paneled door with a metal frame, Metal and Glass, Good, Appears functional with clean glass and sturdy frame.
+[157, 359, 329, 592], Window, Rectangular window with a clear glass pane, Glass and Metal, Good, Clear glass with frame in place.
+[336, 91, 890, 401], Wall, Light-colored wall with a uniform, textured surface, Concrete, Good, Appears well-maintained with a clean surface.
+```
+frame_00213.jpg
+[225, 19, 496, 121], Glass door, A set of glass doors with metal frames, Glass and Metal, Good, The glass appears intact and the frames are in good condition.
+[89, 121, 446, 922], Wall, A white wall with horizontal lines, Concrete, Good, The wall appears to be in good condition with no visible damage.
+[515, 133, 756, 856], Wall Base, A gray wall base, Concrete, Good, The wall base appears to be in good condition with no visible damage.
+[0, 137, 660, 846], Floor, A red floor, Unknown, Good, The floor appears to be in good condition.
+[34, 706, 640, 980], Pillar, Gray pillar, Concrete, Good, The pillar appears to be in good condition.
+frame_00214.jpg
+Here are the bounding box detections:
+```txt
+[2, 0, 472, 208], Door, Framed glass panel door with metal handles, Glass and Metal, Good, Appears structurally sound with functional hardware.
+[1, 28, 842, 995], Wall, Large flat surface with rough texture, Concrete, Good, Surface shows consistent coloring and only minor wear.
+```
+frame_00215.jpg
+Here are the bounding box detections:
+```txt
+[0, 454, 46, 574], Ceiling Light, Rectangular light fixture with diffused illumination, Plastic and Metal, Good, Consistent light output without flickering.
+[70, 372, 251, 626], Window, Rectangular window with a white frame and translucent glass, Glass and Metal, Good, No visible cracks or blemishes.
+[33, 0, 742, 208], Door, Glazed exterior door with metal frame, Metal and Glass, Good, Intact glass and functional hardware.
+```
+frame_00216.jpg
+[62, 42, 415, 946], Ceiling, Textured white ceiling with fluorescent light fixture and metal supports, Plaster and Metal, Good, Shows no major cracks or damage.
+[451, 0, 886, 250], Window, Arched window with metal frame and visible glass panes, Metal and Glass, Good, Intact frame and glass.
+[422, 395, 577, 619], Window, Rectangular window with metal frame, Metal and Glass, Good, Frame appears solid, and glass is intact.
+[372, 771, 756, 993], Arch, Curved metal arch, Metal, Good, Arch structure appears to be in good shape, without visible damage.
+frame_00217.jpg
+[0, 37, 526, 775], Light fixture, Long, rectangular fluorescent light fixture, Metal and plastic, Good, Appears functional with no visible damage.
+[446, 425, 609, 659], Window, Small rectangular window with frame, Glass and metal/plastic, Good, Clean appearance, suggests it is well maintained.
+[558, 0, 912, 268], Window, Large window structure with multiple panes, Glass and metal, Good, Frame and glass look to be in sound condition.
+frame_00218.jpg
+[89, 451, 258, 712], Window, A rectangular window with a visible frame and transparent glass, Glass and Metal, Good, Intact frame with no visible cracks in the glass.
+[0, 573, 69, 660], Ceiling Light, A small, recessed ceiling light fixture, Metal and Plastic, Good, The fixture appears intact with no visible damage.
+frame_00219.jpg
+[447, 438, 1000, 997], Floor, Red flat surface with some shadows and a smooth texture, Vinyl/Linoleum, Good, Even color distribution and minimal scuff marks.
+frame_00220.jpg
+[10, 0, 553, 252], Door, Glass doors with metal frames, Metal and Glass, Good, Frames show no rust or significant wear.
+[16, 211, 674, 998], Wall, Light-colored wall with textured surface, Concrete or Plaster, Good, Shows consistent texture and no visible cracks.
+frame_00221.jpg
+Here are the bounding box detections:
+```txt
+[10, 325, 102, 866], Ceiling, Flat surface with visible texture, Unknown, Good, No visible damage.
+[305, 466, 461, 690], Window, Rectangular glass window with metal frame, Glass and Metal, Good, Clear and well-maintained.
+[331, 0, 954, 278], Door, Metal framed glass door, Metal and Glass, Good, Intact with visible transparency.
+```
+frame_00222.jpg
+[557, 14, 970, 340], Door, A glass door with a metal frame, Glass and Metal, Good, No visible damage to the glass or frame.
+[512, 530, 627, 759], Window, Rectangular window with a gray frame, Metal and Glass, Good, Clean glass and no signs of damage to the frame.
+[172, 490, 287, 948], Light, Long, curved fluorescent light fixture, Metal and Plastic, Good, Light is functional and casing is intact.
+[0, 455, 490, 1000], Ceiling, Flat ceiling with a textured surface, Plasterboard, Good, No visible cracks or stains.
+[0, 0, 457, 68], Light, Rectangular ceiling light fixture, Metal and Plastic, Good, The light fixture appears to be fully functional with no visible damage.
+frame_00223.jpg
+[227, 13, 984, 439], Window, Large multi-pane window with a green tarp visible through some panes, Glass and Metal, Good, The frames and glass appear intact with only minor wear visible.
+[234, 606, 400, 841], Window, Small rectangular window, Glass, Good, The window appears to be in good condition.
+frame_00224.jpg
+[4, 1, 592, 295], Door, Double glass door with metal frame, Glass and Metal, Good, The doors appear intact with no apparent cracks or damage.
+[0, 295, 692, 987], Wall, White brick wall with concrete base, Brick and Concrete, Good, The wall seems structurally sound with only minor wear.
+frame_00225.jpg
+Here are the bounding box detections:
+```txt
+[16, 46, 505, 398], Door, Multiple panes of glass set in metal frames, with a visible handle, Metal and Glass, Good, The panes appear intact with no cracks, and the frame shows no signs of significant wear.
+[16, 378, 624, 998], Wall, White brick wall with horizontal mortar lines, Brick and Mortar, Good, Surface is clean and intact with no visible damage.
+```
+frame_00226.jpg
+[507, 0, 719, 66], Wall, Gray wall with smooth surface, Concrete, Good, No visible cracks or damage.
+[23, 46, 815, 503], Outer Door, Silver-framed glass door with an emergency exit sign above it, Metal and Glass, Good, No visible damage to the frame or glass panels, and the door is operational.
+[46, 724, 215, 931], Window, Rectangular window with a bright white opening, Glass, Good, The window appears intact with no visible cracks or breaks.
+frame_00227.jpg
+[436, 0, 1000, 493], Door, Glass-panelled door with a metal frame, Metal and Glass, Good, No visible damage on the frame or glass panels.
+[423, 679, 546, 895], Window, Rectangular window set high in a wall, Glass and Metal, Good, The window appears intact with no cracks or breaks.
+[58, 27, 127, 300], Ceiling light, Elongated light fixture mounted on the ceiling, Metal and Plastic, Good, Uniform illumination suggests proper function and good condition.
+frame_00228.jpg
+[343, 12, 1000, 524], Door, Glass and metal door system with transparent panels, Metal and Glass, Good, Appears functional with minimal wear.
+[359, 712, 505, 918], Window, Rectangular window with frame, likely with light filtering or privacy features, Glass and Metal, Good, Intact glazing and solid framing.
+[62, 0, 257, 284], Ceiling light, Linear fluorescent fixture, Metal and Plastic, Good, Functional lighting setup.
+frame_00229.jpg
+[2, 2, 759, 576], Door, Aluminum framed glass door, likely a multiple door system, Aluminum and Glass, Good, Structure appears intact with mostly clear glass panels.
+[28, 683, 235, 958], Window, Rectangular shaped window, possibly made of glass, Glass, Good, Clean panes, suggest regular maintenance.
+frame_00230.jpg
+[277, 0, 517, 101], Wall, Gray wall with a somewhat rough texture, Concrete, Good, No significant damage is observed.
+[0, 149, 582, 648], Door, Double door with glass panels and aluminum frames, Glass and Metal, Good, Appears to be in good working order with no obvious damage.
+frame_00231.jpg
+[45, 64, 323, 673], Canopy, A metal-framed canopy structure with a clear corrugated roof, Metal and plastic, Good, The structure looks sturdy with no major signs of damage.
+[291, 52, 771, 673], Door, A glass door with an aluminum frame, Metal and glass, Good, No visible damage to the frame or glass panels.
+[650, 43, 1000, 996], Floor, Red-colored floor with a smooth surface, Concrete, Good, Surface is smooth with no visible cracks or major imperfections.
+[52, 25, 662, 84], Wall, White wall, Plaster, Good, No visible damage.
+frame_00232.jpg
+```txt
+[28, 2, 244, 271], Window, Rectangular window with translucent glass, Glass and metal frame, Good, Clean glass and intact frame suggest good maintenance.
+[321, 4, 911, 640], Door, Metal-framed glass door with an emergency exit sign, Metal and glass, Good, The door appears well-maintained and functional.
+[417, 419, 1000, 640], Door, Metal-framed glass door with central pillars, Metal and glass, Good, The door appears well-maintained and functional.
+[334, 763, 468, 973], Window, Rectangular window with translucent glass, Glass and metal frame, Good, Clean glass and intact frame suggest good maintenance.
+```
+frame_00233.jpg
+[91, 28, 341, 382], Ceiling Light, Long, linear fluorescent light fixture, Metal and Plastic, Good, The fixture appears to be intact and functional.
+[421, 46, 998, 755], Door, Glass door with metallic frame, Metal and Glass, Good, The door appears to be in good condition with no visible damage.
+[418, 795, 561, 998], Window, Small rectangular opening, Glass, Good, The window appears to be intact and in good condition.
+frame_00234.jpg
+Here are the bounding box detections:
+```txt
+[175, 55, 999, 821], Entrance, Glass doors with aluminum frames, Glass and aluminum, Good, No visible damage, clean glass.
+[0, 10, 219, 346], Ceiling light, Curved fluorescent light, Plastic, Good, The light is complete and undamaged.
+[136, 50, 184, 342], Pipes, Metal pipes along the ceiling, Metal, Good, No rust is visible.
+```
+frame_00235.jpg
+[395, 0, 674, 146], Wall, Gray concrete wall with visible mounting hardware, Concrete, Good, No major cracks or damage is visible.
+[13, 215, 767, 829], Door, Glass doors with metal frame, Metal and Glass, Good, The doors appear intact with no visible cracks or significant damage.
+frame_00236.jpg
+[420, 41, 533, 239], Floor, A smooth, even surface in a shade of pink, likely covering the entire room., Synthetic material, Good, The floor appears to be in good condition with minimal signs of wear or damage.
+[74, 321, 632, 764], Doors, Double glass doors with metal frames, Metal and Glass, Good, The doors seem functional with no visible major defects.
+[71, 726, 709, 974], Door frame, A gray, possibly concrete frame supporting a door., Concrete, Good, The frame looks sturdy and intact with minimal weathering or damage.
+[257, 41, 332, 270], Wall, Grayish wall surface, probably textured., Concrete, Good, The wall appears to be in good condition with no visible damage.
+frame_00237.jpg
+[36, 43, 358, 278], Ceiling light, A long, bright, illuminated tube light fixture on the ceiling, likely fluorescent or LED, Metal and Plastic, Good, Light appears fully functional and evenly lit without any noticeable defects.
+[2, 308, 994, 405], Outer door, A large glass and metal frame door structure, Metal and Glass, Good, Doors appear intact with frames in decent condition and glass panels clean.
+frame_00238.jpg
+[93, 173, 592, 431], Ceiling light, A long, rectangular ceiling light fixture, Metal and plastic, Good, Light is uniformly distributed and casing is intact.
+[270, 424, 1000, 1000], Outer door, Glass door with metal frame and emergency exit sign, Glass and metal, Good, Glass panels are clear and frame is sturdy.
+frame_00239.jpg
+[40, 159, 493, 395], Ceiling light, Elongated lighting fixture with multiple fluorescent tubes, Metal and plastic, Good, Consistent illumination, no visible damage to the casing.
+[85, 451, 1000, 996], Entrance Door, A set of glass doors with metal frames leading into a building, Metal and glass, Good, The door is intact with a visible "exit" sign, but obscured and partially obstructed.
+[855, 390, 997, 550], Door, An old, grey door with metal handles and apparent wear and tear, Metal, Damaged, Shows multiple signs of deterioration with what appear to be scratches and imperfections.
+frame_00240.jpg
+```txt
+[11, 150, 369, 377], Ceiling Light, Curved light fixture with multiple LED panels, Metal and plastic, Good, Appears to be functioning properly with no visible damage.
+[3, 457, 1000, 999], Door, Multi-pane glass door with metal frame, Glass and metal, Good, Appears intact, no visible cracks.
+[510, 647, 906, 890], Green Tarpaulin, Wrinkled green tarpaulin draped over an object, Plastic, Good, The tarpaulin appears to be in good condition with no visible tears or punctures.
+[700, 402, 797, 538], Wall, Lower section of an interior wall, Concrete, Good, Appears structurally sound with a few minor scuffs.
+[841, 403, 972, 542], Floor, Dark gray floor tile, Ceramic, Good, No visible cracks or damage.
+```
+frame_00241.jpg
+Here are the bounding box detections:
+```txt
+[444, 444, 661, 598], Wall, Grey wall with multiple cracks, Concrete, Damaged, Several cracks are visible on the wall.
+[0, 544, 840, 998], Door, Metal framed glass door, Metal, Good, The door is in good condition with no visible damage.
+```
+frame_00242.jpg
+Here are the bounding box detections:
+```txt
+[431, 728, 631, 875], Drawer, A light gray drawer with three handles, Wood, Good, The drawer appears to be in a decent state, with visible handles.
+[49, 302, 206, 500], Window, A rectangular window with a dark pane, Glass, Good, Appears to be intact and functional.
+[398, 0, 638, 178], Stacking Box, Stacked boxes of "Vivi Kola", Cardboard, Good, The boxes appear to be in good condition with minimal damage.
+```
+frame_00243.jpg
+Here are the bounding box detections:
+```txt
+[457, 0, 722, 180], Boxes, Stack of dark boxes with possible printed labels, Cardboard, Good, Seem stacked neatly, possibly containing products or materials.
+[417, 731, 619, 860], Drawers, Set of three old drawers with metal handles, Wood, Damaged, Signs of wear and tear, possibly staining.
+[34, 34, 340, 446], Window, Rectangular dark window, Glass and metal, Good, Clear glass with no cracks visible.
+[0, 495, 87, 624], Ceiling light, White tube light, Metal and plastic, Good, Clean and in working order.
+[34, 268, 734, 729], Partition, A wooden structure with a stepped design, Wood, Good, Appears to be in good condition.
+```
+frame_00244.jpg
+Here are the bounding box detections:
+```txt
+[6, 466, 571, 702], Wall, Smooth painted surface, likely plasterboard or similar, Good, Clean appearance with no visible blemishes
+[383, 495, 508, 646], Concrete, Gray concrete with metal handles, Damaged, Visible cracks and discolouration with wear
+[526, 740, 997, 931], Door, Metal framed door with glass, Metal and Glass, Good, Intact panels and frame, no signs of damage
+[13, 659, 529, 786], Glass Door, Glazed metal framed door, Metal and Glass, Good, Clear glazing with clean frame
+[511, 494, 560, 683], Floor, Red linoleum floor, Plastic, Good, Smooth, uniform surface with minimal wear
+```
+frame_00245.jpg
+[7, 1, 842, 463], Staircase, Wooden staircase with visible steps, Wood, Good, Some minor wear but overall structure is intact.
+[431, 503, 647, 767], Concrete Wall, Gray concrete wall with metal handles, Concrete, Damaged, Noticeable cracks and weathering present on the concrete surface.
+frame_00246.jpg
+Here are the bounding box detections:
+```txt
+[382, 272, 919, 550], Stairs, A set of concrete stairs leading upwards, Concrete, Good, Minimal wear and consistent coloration across steps.
+```
+frame_00247.jpg
+[0, 0, 999, 328], Mirror, Rectangular mirror reflecting an interior space with columns and a staircase, Glass, Good, Clear reflection indicates the surface is intact.
+[19, 319, 784, 435], Column, Tall vertical structural support, possibly made of concrete or plaster, Concrete/Plaster, Good, Shows minimal wear and tear.
+[25, 445, 506, 526], Column, Vertical structural support, possibly made of concrete or plaster, Concrete/Plaster, Good, Minimal wear and tear, no obvious cracks or damage.
+[37, 530, 427, 576], Window, Rectangular window frame, possibly with glazing, Glass, Good, Clean surface and no visible cracks on the glass.
+[319, 354, 898, 567], Staircase, A series of steps leading upwards, possibly made of stone or concrete, Concrete/Stone, Good, Appears structurally sound and well-maintained.
+[418, 569, 902, 677], Floor, Ground surface likely made of tiles or concrete, Concrete/Tiles, Good, No visible cracks or major damages.
+frame_00248.jpg
+[0.26, 0.03, 1.00, 0.27], Mirror, Rectangular mirror showing reflections of the surroundings, Glass, Good, Clean and reflective surface, indicating minimal scratches or damage.
+[0.40, 0.15, 0.66, 0.48], Ceiling light, A long, rectangular fluorescent light fixture, Metal and Plastic, Good, The light fixture is intact and appears to be functional.
+[0.75, 0.58, 1.00, 0.76], Wall, Light-colored wall with a slightly textured surface, Plaster, Good, The wall appears well-maintained with no visible cracks or damage.
+frame_00249.jpg
+[18, 293, 292, 598], Ceiling Light, A long rectangular ceiling light with a silver metal casing and white diffuser, Metal and Plastic, Good, Minimal signs of wear visible.
+[723, 63, 1000, 438], Stairs, Concrete steps leading upwards, Concrete, Good, Minor wear and tear is visible, but structurally sound.
+[723, 510, 1000, 1000], Wall, Smooth, painted white wall, Plaster, Good, Uniform appearance with no visible cracks or blemishes.
+[831, 430, 1000, 571], Stairs, Concrete steps leading upwards, Concrete, Good, Minor wear and tear is visible, but structurally sound.
+frame_00250.jpg
+Here are the bounding box detections:
+```txt
+[17, 403, 272, 652], Ceiling Light, A rectangular fluorescent ceiling light fixture with a reflective housing, Metal and Plastic, Good, The fixture appears intact with no visible damage.
+[834, 410, 999, 573], Floor, Concrete floor with steps, Concrete, Good, The floor appears structurally sound.
+[683, 23, 999, 410], Floor, Concrete floor, Concrete, Good, No visible damage.
+```
+frame_00251.jpg
+Here are the bounding box detections:
+```txt
+[0, 347, 142, 630], Ceiling Light, Rectangular ceiling light fixture with a metal support, Metal and Plastic, Good, Appears to be functional and adequately maintained.
+[575, 110, 827, 503], Staircase, Concrete staircase with multiple steps, Concrete, Good, The stairs are in serviceable condition with minimal wear and tear.
+[661, 472, 1000, 997], Wall, Plain wall with a smooth surface, Plaster, Good, Appears to be in good condition with a smooth surface and no visible cracks.
+```
+frame_00252.jpg
+Here are the bounding box detections:
+```txt
+[533, 76, 749, 163], Cardboard Box, Stack of cardboard boxes with the "VIVI KOLA" logo on each box, Cardboard, Good, The boxes are stacked neatly with the logo visible on each box.
+[372, 55, 440, 139], Window, Small rectangular window, Glass and Metal, Good, Glass is intact, frame appears sturdy.
+```
+frame_00253.jpg
+[191, 217, 262, 351], Window, Rectangular framed window, Glass and Metal/Plastic, Good, Clean glass, frame intact.
+[355, 303, 541, 388], Cabinet, Dark-colored cabinet with multiple drawers, likely for storage, Wood/Metal, Good, Shows minor wear but appears functional.
+[14, 0, 458, 381], Mirror, Large rectangular mirror reflecting the interior of the room, Glass and Metal/Plastic, Good, Reflective surface is clear and seems undamaged.
+[170, 462, 1000, 1000], Wall, Large expanse of what appears to be a textured, reddish-brown wall, Plaster/Concrete, Good, Uniform texture, minimal signs of wear.
+[140, 379, 220, 550], Floor, Red colored floor, Concrete, Good, Clean and evenly colored surface.
+frame_00254.jpg
+[281, 250, 501, 375], Crate Stack, Vertically stacked crates, possibly made of plastic, with "VIVI KOLA" printed on them, Plastic, Good, No visible damage.
+frame_00255.jpg
+Here are the bounding box detections:
+```txt
+[91, 48, 198, 233], Ceiling Light, A long, curved light fixture with a metallic finish and small LED lights along its length, Metal and Plastic, Good, The fixture appears to be intact and the lights are likely functional.
+[439, 109, 691, 315], Stacking Storage Containers, Stacked black plastic containers with visible label slots, Plastic, Good, Stacked neatly and appears to be intact.
+[38, 487, 150, 710], Window, A window in a white frame, Glass and Metal, Good, Appears to be intact and functional.
+[110, 294, 893, 1000], Wall, A large, expansive wall with a rough, orange-brown texture, likely made of plywood, Plywood, Good, The wall is intact.
+```
+frame_00256.jpg
+[308, 570, 493, 998], Wall, White wall, Plaster, Good, No visible damage.
+[348, 413, 525, 613], Window, Grey window, Glass, Good, No visible damage.
+[332, 0, 495, 160], Wall, White wall, Plaster, Good, No visible damage.
+[436, 150, 768, 307], Wall, White wall, Plaster, Good, No visible damage.
+[269, 0, 315, 292], Ceiling Light, White ceiling light, Metal, Good, No visible damage.
+[383, 0, 765, 194], Chair, Black chair, Plastic, Good, No visible damage.
+[332, 0, 372, 152], Ceiling Light, White ceiling light, Metal, Good, No visible damage.
+frame_00257.jpg
+```txt
+[827, 282, 997, 766], Radiator, Horizontal radiator with multiple sections, Metal, Good, Appears intact with a solid structure.
+[620, 0, 683, 193], Mirror, Rectangular mirror mounted on a wall, Glass, Good, The mirror appears to be in good condition, reflecting the environment without any visible flaws.
+[302, 0, 352, 195], Ceiling light, Rectangular ceiling light fixture with visible bulbs, Metal and Glass, Good, The fixture appears to be in working order and free of damage.
+[402, 453, 564, 649], Window, A small window with a grey frame, Metal and Glass, Good, Appears functional with no obvious damage.
+[214, 0, 314, 195], Ceiling light, A long fluorescent ceiling light fixture, Metal and Plastic, Good, Appears to be in working order and well-maintained.
+[406, 619, 566, 1000], Wall, A plain, light-colored wall, Plaster, Good, Appears to be in good condition with a smooth surface.
+[758, 10, 997, 193], Chair, A dark colored chair with visible frame, Wood and Fabric, Good, Chair seems well-maintained with no apparent issues.
+[758, 193, 997, 332], Wall heater, A white wall heater, Metal and Plastic, Good, The heater appears to be in good working condition with no visible damage.
+```
+frame_00258.jpg
+[0, 0, 346, 403], Ceiling, Grayish ceiling with visible beams and fixtures, Concrete, Good, No obvious signs of damage or degradation.
+[137, 479, 319, 707], Window, Rectangular window with a gray frame, Metal, Good, Appears intact with no visible cracks.
+[469, 0, 873, 344], Crate, Stacked black plastic crates with "VIVI KOLA" printed on the sides, Plastic, Good, No significant damage is visible, and the crates appear stacked securely.
+frame_00259.jpg
+[349, 0, 738, 371], Beverage Crates, Stack of black plastic beverage crates with "VIVI KOLA" printed on the sides, Plastic, Good, The crates appear to be structurally sound with minimal wear.
+frame_00260.jpg
+[482, 88, 908, 538], Plastic Crates, Stack of dark colored plastic crates with "VIVI KOLA" branding, Plastic, Good, The crates appear to be intact with minimal signs of wear, with some crates containing items
+[0, 0, 330, 488], Ceiling, Concrete ceiling with a fluorescent light fixture, Concrete, Good, The ceiling appears structurally sound with no visible cracks or damage
+[34, 30, 230, 278], Fluorescent Light, Rectangular fluorescent light fixture, Metal and Plastic, Good, The light appears to be in working condition with no visible damage
+frame_00261.jpg
+Here are the bounding box detections:
+```txt
+[0, 42, 522, 545], Ceiling panel, White rectangular ceiling panel with acoustic texture, Acoustic tile, Good, The panel appears intact and well-maintained.
+[296, 791, 628, 1000], Ceiling panel, White rectangular ceiling panel with acoustic texture, Acoustic tile, Good, The panel appears intact and well-maintained.
+```
+frame_00262.jpg
+Here are the bounding box detections:
+```txt
+[16, 133, 541, 456], Ceiling Light, A long, rectangular fluorescent light fixture, Metal and Plastic, Good, Appears to be functional with no visible cracks or significant damage.
+[475, 368, 862, 644], Door, White painted door with a window, Wood, Good, The paint is mostly intact with only minor smudges visible.
+[827, 373, 914, 466], Outlet, Two chrome cylindrical pipes and a chrome faucet, Metal, Good, The chrome components are shiny with no signs of corrosion or damage.
+[837, 422, 995, 693], Bag, Blue textile bag, Fabric, Good, Bag seems to be in good condition with no obvious tears.
+```
+frame_00263.jpg
+[0, 90, 140, 194], Ceiling, Grayish flat surface with irregular texture, Concrete, Good, No visible cracks or damage.
+[50, 195, 267, 332], Light, Elongated rectangular fixture with bright illumination, Metal and Plastic, Good, Appears functional and without significant wear.
+[0, 313, 138, 454], Ceiling, Grayish flat surface with irregular texture, Concrete, Good, No visible cracks or damage.
+frame_00264.jpg
+```txt
+[284, 233, 674, 801], Crates, Stack of black crates with "VIVI KOLA" printed on the sides, Plastic, Good, Minor wear and tear visible.
+[17, 17, 457, 329], Wall, Flat wall, Plaster, Good, The wall appears to be in good condition with minimal surface imperfections.
+```
+frame_00265.jpg
+```txt
+[0, 0, 878, 940], Room, A room with white walls, a red floor, and a variety of objects including crates, a table and ceiling fixtures, Mixed, Good, The room appears to be functional with no major visible damage.
+[0, 404, 289, 601], Ceiling light, Long, rectangular light fixture embedded in the ceiling, likely fluorescent or LED, Metal and plastic, Good, Appears functional and intact, providing illumination to the room.
+```
+frame_00266.jpg
+Here are the bounding box detections:
+```txt
+[127, 0, 459, 239], Ceiling, White rectangular panel on the ceiling, Plasterboard, Good, No visible cracks or sagging.
+[743, 402, 823, 443], Electrical Outlet, White electrical outlet with multiple sockets, Plastic, Good, Clean appearance, securely mounted.
+```
+frame_00267.jpg
+[227, 6, 566, 157], Cabinet, Gray metal cabinet with two doors, Metal, Good, Appears functional with minimal wear.
+[371, 162, 470, 199], Electrical Outlet, White electrical outlet with black sockets, Plastic, Good, Standard residential outlet with visible screw holes.
+[326, 442, 407, 479], Electrical Outlet, White electrical outlet with black sockets, Plastic, Good, Minimal wear and tear on the surface.
+[437, 483, 806, 993], Crates, Stack of dark-colored crates labeled "VIVI KOLA", Plastic, Good, Appears to be well-maintained and structurally sound.
+[27, 666, 106, 850], Ceiling Light, Rectangular ceiling light fixture, Plastic, Good, Minimal scratches or discoloration visible.
+[47, 160, 614, 691], Wall, White wall with slight texture, Plaster, Good, Relatively clean surface with minimal imperfections.
+[55, 626, 104, 779], Wall, White wall with slight texture, Plaster, Good, No major cracks or discoloration are visible.
+frame_00268.jpg
+[328, 545, 673, 990], Cola Crate, Stack of dark crates with "Vivi Kola" branding, Plastic, Good, Stacked neatly, labels visible, likely in use
+frame_00269.jpg
+[620, 516, 1000, 955], Soda Crates, Stack of dark-colored soda crates with white 'VIVI KOLA' lettering, likely stacked for storage, Plastic, Good, Despite being stacked and in possible storage, the crates appear structurally sound and well-maintained.
+[1, 332, 384, 952], Ceiling, Concrete ceiling with visible support beams, overhead lights, and a sectioned, suspended ceiling, Concrete, Good, The concrete appears sturdy with visible support beams; the suspended ceiling sections are well-maintained.
+frame_00270.jpg
+```txt
+[540, 528, 584, 575], Wall, Flat, painted surface, Plaster, Good, No visible cracks or peeling paint.
+[609, 0, 900, 191], Door, Curved, gray metal door, Metal, Good, Minimal wear visible.
+[601, 786, 910, 814], Floor, Gray surface, Concrete, Good, Appears well-maintained with minimal signs of wear.
+[165, 567, 540, 962], Ceiling Light, Rectangular lighting fixture with integrated light, Metal and plastic, Good, Intact fixture with consistent light distribution.
+[192, 0, 551, 152], Ceiling Light, Rectangular lighting fixture with integrated light, Metal and plastic, Good, Intact fixture with consistent light distribution.
+[173, 575, 454, 762], Ceiling Light, Rectangular ceiling tile, Plasterboard, Good, No visible damage or stains.
+[559, 795, 769, 985], Window, Rectangular frame around a window, Glass and Metal, Good, The window appears intact with no cracks or damage.
+```
+frame_00271.jpg
+[154, 358, 379, 647], Ceiling Light, Rectangular light fixture mounted on the ceiling, likely fluorescent or LED, with a diffuser panel, Metal and plastic, Good, The light fixture appears to be functioning and well-maintained.
+[129, 734, 304, 997], Outer Door, Appears to be a partially obscured section of an exterior doorway, Glass and metal, Good, The door seems structurally sound from the partial view.
+[205, 548, 711, 772], Outer Door, Full-height glass door or partition providing access or view to the outside, Glass and metal, Good, The door's glass panes appear intact and the frame seems undamaged.
+[375, 565, 797, 837], Outer Door, Glazed door providing exterior access, Glass and metal, Good, Appears to be in operational condition with no visible cracks or breaks.
+[422, 892, 460, 957], Window, Rectangular window unit with a view to the outside, Glass and metal, Good, Window glass appears clear and frame is structurally sound.
+frame_00272.jpg
+[382, 441, 690, 804], Boxes of drinks, Stacked dark-colored boxes with white text, likely drinks, arranged in multiple layers, Cardboard, Good, Boxes appear intact and well-stacked with visible branding.
+[0, 583, 80, 821], Ceiling light, Rectangular fluorescent light fixture mounted on the ceiling, Metal and Plastic, Good, Clean and functional, with no visible damage or issues.
+[0, 148, 676, 352], Wall, A large plain wall, painted in a light color, Plaster, Good, No visible damages.
+[134, 793, 546, 1000], Door, Glass and metal door, Metal and Glass, Good, The door is in good condition with no visible damage.
+frame_00273.jpg
+Here are the bounding box detections:
+```txt
+[165, 0, 289, 104], Ceiling Light, Rectangular light fixture emitting bright light, Metal and Plastic, Good, Light appears functional with no visible damage.
+[350, 165, 651, 400], Double Door, Gray metal double door with handles, Metal, Good, No visible rust or damage.
+[505, 401, 547, 433], Electrical Outlet, White rectangular electrical outlet with visible ports, Plastic, Good, No visible cracks or damage.
+[474, 799, 816, 1000], Cardboard Boxes, Stack of dark boxes with white lettering, Cardboard, Good, Sturdy stack of boxes with no visible tears or damage.
+```
+frame_00274.jpg
+[673, 202, 1000, 474], Door, Gray metal door with vertical paneling, Metal, Good, Appears to be in functional condition with no major damage visible.
+[347, 1, 433, 54], Window, Small window providing natural light, Glass, Good, Clean and intact with no visible cracks.
+[301, 1, 526, 205], Window, A window with light streaming in, Glass, Good, The glass appears to be in good condition.
+[840, 468, 955, 526], Electrical Outlet, Standard white electrical outlet, Plastic, Good, Clean and intact, suggesting regular use.
+[747, 486, 795, 675], Electrical Outlet, White electrical outlet, Plastic, Good, The outlet appears to be in good condition.
+[0, 660, 362, 950], Wall, Concrete wall with a smooth surface and pipes running along it, Concrete, Good, The wall appears to be well-maintained.
+[26, 0, 621, 850], Ceiling, Textured white ceiling with dark spots and a pipe, Acoustic Tile, Good, Some spots are visible but overall the condition is acceptable.
+frame_00275.jpg
+[244, 0, 452, 113], Window, Rectangular frame with translucent panes, Glass and Metal, Good, Clean glass and intact frame.
+[278, 104, 573, 270], Window, Rectangular frame with translucent panes, Glass and Metal, Good, Clean glass and intact frame.
+[639, 278, 1000, 569], Door, Double door with metal surface and handles, Metal, Good, Minimal wear and tear.
+[795, 574, 915, 636], Electrical outlet, White square with multiple sockets, Plastic, Good, Minor scuffs.
+[703, 596, 740, 680], Electrical outlet, Yellow square with metal lock, Plastic, Good, Minor scuffs.
+[0, 0, 573, 617], Ceiling, Flat surface with visible pipes and installations, Concrete, Good, Visible installations.
+frame_00276.jpg
+[223, 320, 606, 622], Double door, Two-door gray metal door with a vertical handle on each door, Metal, Good, Appears to be in functional condition with only minor wear visible.
+[418, 605, 495, 660], Electrical outlet, White rectangular electrical outlet with multiple sockets, Plastic, Good, Functionality cannot be determined.
+[392, 308, 502, 332], Fire Extinguisher, Red cylindrical fire extinguisher mounted on the wall, Metal, Good, Appears to be fully functional with no dents.
+[72, 53, 155, 250], Wall light, Rectangular fluorescent wall light, Metal, Good, Appears to be in functional condition.
+[373, 0, 677, 291], Wall, White wall with light gray baseboard, Concrete, Good, Appears to be in functional condition.
+[378, 326, 740, 1000], Floor, Red floor with slight darkening, Concrete, Good, The floor appears to be in good condition.
+frame_00277.jpg
+[170, 0, 290, 155], Window, Rectangular window providing natural light, Glass and Metal, Good, Clean glass and intact frame.
+[229, 151, 427, 331], Window, Rectangular window providing natural light, Glass and Metal, Good, Clean glass and intact frame.
+[0, 242, 324, 564], Ceiling Light, Long rectangular ceiling light fixture, Metal and Plastic, Good, Intact with no visible damage.
+[187, 646, 895, 1000], Wall, Light-colored wall, Concrete, Good, Minor scuffs but generally well-maintained.
+[763, 6, 896, 391], Floor, The floor is red, Concrete, Good, The floor is in good condition
+[448, 398, 895, 710], Door, Double metal door, Metal, Good, Doors are in good condition
+[592, 717, 746, 787], Electrical Outlet, White electrical outlet, Plastic, Good, Intact with no visible damage.
+[518, 739, 630, 805], Electrical Outlet, White electrical outlet, Plastic, Good, Intact with no visible damage.
+frame_00278.jpg
+Here are the bounding box detections:
+```txt
+[616, 475, 997, 609], Door, A gray, flat door, Metal, Good, No visible damages.
+[653, 603, 996, 686], Door, A gray, flat door, Metal, Good, No visible damages.
+[576, 676, 992, 833], Door, A gray, flat door, Metal, Good, No visible damages.
+[250, 17, 486, 257], Window, A rectangular window with a bright light shining through, Glass, Good, No visible damages.
+[411, 247, 579, 412], Window, A rectangular window with a bright light shining through, Glass, Good, No visible damages.
+[0, 65, 581, 786], Ceiling, A plain, slightly curved ceiling, Concrete, Good, No visible damages.
+[0, 305, 474, 645], Ceiling light, A rectangular ceiling light with a white cover, Metal, Good, No visible damages.
+```
+frame_00279.jpg
+[135, 0, 220, 145], Window, Rectangular window with a white frame and a bright view outside, Glass and Metal, Good, Appears intact and well-maintained.
+[273, 183, 442, 358], Window, Rectangular window with a white frame and a bright view outside, Glass and Metal, Good, Appears intact and well-maintained.
+[5, 383, 348, 598], Ceiling Light, Rectangular ceiling light fixture with a metal housing, Metal and Plastic, Good, Appears functional and in good working order.
+[485, 416, 931, 758], Door, Metal door with a silver handle and hinges, Metal, Good, Appears well-maintained with minimal wear.
+[559, 781, 604, 927], Electrical outlet, Small electrical outlet with a cover, Plastic, Good, Functioning as intended.
+[657, 766, 781, 823], Electrical outlet, Small electrical outlet with multiple plugs, Plastic, Good, Functioning as intended.
+[814, 16, 980, 1000], Floor, Maroon tiled floor, Tile, Good, Surface is clean and intact.
+frame_00280.jpg
+[131, 13, 348, 183], Window, A rectangular window letting light into the room, Glass and metal, Good, The window appears intact with no visible cracks or damage.
+[0, 250, 266, 475], Ceiling light, A rectangular fluorescent ceiling light fixture, Metal and plastic, Good, The light fixture is clean and appears functional.
+[424, 262, 827, 575], Door, A gray, closed double door with metal hardware, Metal, Good, The door appears well-maintained with no significant signs of wear.
+[482, 603, 553, 643], Electrical Outlet, A small electrical outlet with a switch, Plastic, Good, The outlet is intact and in working order.
+[560, 578, 678, 631], Electrical Outlet, A electrical outlet with multiple sockets, Plastic, Good, The outlet is clean and appears undamaged.
+[845, 689, 983, 816], Mobile Phone, A smartphone displaying a clock, Glass and metal, Good, The phone appears to be in working condition with no visible damage to the screen.
+[690, 12, 1000, 1000], Floor, A smooth floor surface, Concrete, Good, The floor is clean and smooth with no visible damage.
+frame_00281.jpg
+Here are the bounding box detections:
+```txt
+[127, 0, 319, 151], Window, Rectangular opening providing natural light, Glass, Good, Clean glass panel.
+[400, 240, 802, 561], Door, Double metal doors with handles, Metal, Good, Doors appear intact with no major defects.
+[531, 555, 654, 616], Electrical Outlet, Four-gang electrical outlet, Plastic, Good, The outlet is intact.
+[6, 245, 234, 456], Ceiling Light, Fluorescent ceiling light fixture, Metal and Plastic, Good, The lighting fixture is intact.
+```
+frame_00282.jpg
+Here are the bounding box detections:
+```txt
+[828, 634, 1000, 760], Mobile Phone, Black smartphone with a blue screen, Glass and metal, Good, The device appears to be in good working condition with no visible cracks or significant scratches.
+[375, 238, 779, 564], Double Door, Two closed gray doors with silver handles, Metal, Good, Minimal signs of wear.
+[26, 250, 211, 452], Ceiling Light, Fluorescent light fixture, Metal and plastic, Good, The light is in working order.
+[482, 566, 632, 612], Electrical Outlet, White electrical outlet, Plastic, Good, No visible damage.
+[94, 0, 296, 152], Window, Rectangular window with light shining through, Glass and metal, Good, Intact.
+[701, 16, 945, 990], Floor, Red tiled floor, Tile, Good, The tiles appear to be intact.
+```
+frame_00283.jpg
+```txt
+[688, 616, 956, 751], Cellphone, A modern smartphone with a dark bezel and a bright blue screen, Glass and Metal, As-new, The screen appears undamaged and the device is powered on.
+[255, 209, 694, 549], Door, Double metal door, Metal, Good, No obvious damages, seems to be well maintained.
+[364, 566, 437, 607], Electrical Outlet, A single electrical outlet, Plastic, Good, The outlet is intact with no visible cracks.
+[435, 537, 552, 591], Electrical Outlet, A group of four electrical outlets, Plastic, Good, The outlets are intact with no visible cracks.
+[49, 0, 193, 117], Window, A rectangular window showing a bright light source, Glass, Good, Appears to be in good condition.
+[12, 263, 95, 435], Ceiling Light, A fluorescent ceiling light fixture, Metal and Plastic, Good, The light is on and the fixture appears to be functional.
+```
+frame_00284.jpg
+[291, 192, 713, 520], Door, Metallic grey double door with lever handles, Metal, Good, Minimal wear and tear.
+[718, 597, 970, 720], Smartphone, Black smartphone with a glass screen and metal frame, Good, Screen is intact and the phone appears functional.
+[378, 515, 571, 571], Electrical switch, White electrical switch panel with multiple buttons, Plastic, Good, Appears to be in good working condition with no visible damage.
+[82, 503, 695, 1000], Wall, Plain wall with pipes running along the surface, Concrete, Good, The wall appears to be in good condition.
+[0, 245, 119, 415], Ceiling light, Fluorescent ceiling light, Metal and plastic, Good, Functional with no visible damage.
+[378, 548, 408, 636], Outlet, Empty liquor bottle hanging on the wall, Glass, Damaged, Broken neck of the bottle.
+[456, 534, 488, 623], Outlet, White electrical outlet, Plastic, Good, Appears to be in good working condition with no visible damage.
+[715, 597, 743, 714], Door, Red floor, Red carpet, Good, No damage.
+frame_00285.jpg
+Here are the bounding box detections:
+```txt
+[308, 163, 707, 503], Door, Large metal door with two handles, Metal, Good, The door is intact with no visible dents or rust.
+[462, 513, 567, 548], Electrical Outlet, White electrical outlet with multiple switches, Plastic, Good, Clean, functional outlet.
+[379, 536, 410, 615], Electrical Outlet, White electrical outlet, Plastic, Good, Clean, functional outlet.
+[385, 817, 416, 907], Electrical Outlet, Single white electrical outlet, Plastic, Good, Clean, functional outlet.
+[10, 347, 111, 392], Fluorescent Light Fixture, Long rectangular fixture with a white diffuser, Metal & Plastic, Good, Intact and functioning.
+[735, 582, 965, 701], Smartphone, Modern touchscreen smartphone with a visible display, Glass & Metal, Good, Appears to be in working order, screen is clear.
+[57, 113, 206, 276], Light fixture, Silver cylindrical light fixture connected to ceiling with pipes, Metal, Good, No visible damage, clean.
+[68, 0, 229, 98], Fluorescent Light, Bright white fluorescent light, Glass & Metal, Good, Emitting strong light.
+```
