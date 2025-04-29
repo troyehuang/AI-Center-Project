@@ -1,0 +1,71 @@
+filename,true_label,prediction,response_time
+Radiateur acier ,Good,AVERAGE,13.334172487258911
+Caméra de surveillance,Good,GOOD,5.310643434524536
+Pack WC (cuvette et réservoir),Good,GOOD,6.065461158752441
+Armoire électrique,Good,AVERAGE,4.454629898071289
+Armoire électrique,Good,GOOD,3.93302845954895
+Bloc porte,Good,GOOD,3.711775302886963
+Dalle de plafond,Poor,AVERAGE,5.4375221729278564
+Petite baie de brassage,Good,AVERAGE,5.861792087554932
+Distributeur de papier WC,Average,GOOD,4.904460191726685
+Distributeur de papier WC,Good,GOOD,5.6839439868927
+Distributeur de papier WC ,Good,AVERAGE,4.050440073013306
+Ferme-Porte,Good,GOOD,3.5797512531280518
+porte coupe-feu,Good,AVERAGE,4.784451246261597
+Distributeur essuie-mains papier,Average,GOOD,4.960958480834961
+Cassette Plafond,Good,AVERAGE,4.5522074699401855
+bloc porte coupe-feu,Good,GOOD,3.778669595718384
+Lavabo suspendu,Good,AVERAGE,5.892613649368286
+Fiche Matériau,Good,AVERAGE,4.354387998580933
+Dalle vitrée encastrée,Good,AVERAGE,4.158536195755005
+Chemin de cable,Good,GOOD,5.190221309661865
+spot lumineux encastré,Good,GOOD,5.694795608520508
+Dalle vitrée encastrée,Good,GOOD,5.237245798110962
+Dalle de plafond,Good,AVERAGE,4.707505941390991
+butée de porte,Good,AVERAGE,3.372953176498413
+Chemin de c?ble,Good,AVERAGE,5.273043632507324
+Disjoncteur de branchement différentiel,Good,AVERAGE,4.058288335800171
+Luminaire LED plafond,Good,GOOD,4.094650030136108
+Prise de courant,Good,AVERAGE,3.9592432975769043
+Bloc porte,Good,GOOD,5.3697638511657715
+Echelle,Good,AVERAGE,4.314384698867798
+bloc porte coupe-feu,Good,GOOD,5.52032208442688
+Urinoir,Average,AVERAGE,5.558793783187866
+Cloison démontable,Good,ERROR,
+Radiateur eau chaude acier,Good,GOOD,4.8512022495269775
+Interrupteur,Good,AVERAGE,5.179156303405762
+bouton d'arrêt d'urgence,Good,AVERAGE,4.116552114486694
+armoire Baie de brassage,Average,GOOD,5.694324254989624
+Urinoir,Good,ERROR,
+écran déroulant,Good,GOOD,4.167616844177246
+bureaux amphis profondeur,Good,AVERAGE,3.9845173358917236
+Distributeur essuie-mains papier,Good,ERROR,
+Evier,Good,AVERAGE,5.922913312911987
+Dalle de plafond,Good,POOR,5.046252012252808
+détecteur de présence,Good,GOOD,3.984158754348755
+Lavabo collectif,Good,GOOD,3.685194253921509
+Dalle de plafond,Good,GOOD,3.993072986602783
+WC cuvette indépendante,Good,ERROR,
+Bloc porte vitrée,Good,GOOD,4.996549844741821
+Robinetterie,Good,AVERAGE,5.124989986419678
+distributeur de savon,Good,ERROR,
+Interrupteur  double,Good,AVERAGE,5.535698652267456
+poubelle de voirie,Good,AVERAGE,5.95023775100708
+Prise RJ45,Good,AVERAGE,37.49908256530762
+Armoire Baie de brassage,Average,AVERAGE,6.190668106079102
+Luminaire LED plafond,Good,NEW,4.105347633361816
+Robinet temporisé mural,Good,ERROR,
+coffre-fort,Good,AVERAGE,4.501081705093384
+Caméra de surveillance,Good,AVERAGE,5.167843341827393
+Table Pique-nique avec bancs intégrés,Good,ERROR,
+Armoire électrique,Good,AVERAGE,5.011959791183472
+cassette plafond,Good,AVERAGE,4.812988996505737
+Armoire Baie de brassage,Good,AVERAGE,6.2352094650268555
+plaque signalétique porte,Good,GOOD,4.161700010299683
+Vidoir,Good,ERROR,
+Cloison démontable,Good,GOOD,3.9000771045684814
+Radiateur acier,Average,GOOD,5.60605001449585
+barre d'appui coudée PMR,Good,GOOD,5.267409086227417
+Robinet Presto,Average,AVERAGE,4.267180681228638
+spot lumineux encastré LED,Good,NEW,3.9372200965881348
+Panneau led,Good,NEW,3.95696759223938

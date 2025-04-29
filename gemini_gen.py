@@ -3,7 +3,7 @@ from google import genai
 import PIL.Image
 import time
 
-client = genai.Client(api_key="")  
+client = genai.Client(api_key="")
 
 
 PROMPT = """Please detect all object with bounding box in this image (The label of bounding box is not 100% correct with the object in the bounding box, please give the true label of corresponding object in bounding box), and for each object with bounding box, please analyze the object and provide the following information in English, separated by commas:
