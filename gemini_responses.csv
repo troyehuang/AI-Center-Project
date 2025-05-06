@@ -1,71 +1,147 @@
 filename,true_label,prediction,response_time
-Radiateur acier ,Good,AVERAGE,13.334172487258911
-Caméra de surveillance,Good,GOOD,5.310643434524536
-Pack WC (cuvette et réservoir),Good,GOOD,6.065461158752441
-Armoire électrique,Good,AVERAGE,4.454629898071289
-Armoire électrique,Good,GOOD,3.93302845954895
-Bloc porte,Good,GOOD,3.711775302886963
-Dalle de plafond,Poor,AVERAGE,5.4375221729278564
-Petite baie de brassage,Good,AVERAGE,5.861792087554932
-Distributeur de papier WC,Average,GOOD,4.904460191726685
-Distributeur de papier WC,Good,GOOD,5.6839439868927
-Distributeur de papier WC ,Good,AVERAGE,4.050440073013306
-Ferme-Porte,Good,GOOD,3.5797512531280518
-porte coupe-feu,Good,AVERAGE,4.784451246261597
-Distributeur essuie-mains papier,Average,GOOD,4.960958480834961
-Cassette Plafond,Good,AVERAGE,4.5522074699401855
-bloc porte coupe-feu,Good,GOOD,3.778669595718384
-Lavabo suspendu,Good,AVERAGE,5.892613649368286
-Fiche Matériau,Good,AVERAGE,4.354387998580933
-Dalle vitrée encastrée,Good,AVERAGE,4.158536195755005
-Chemin de cable,Good,GOOD,5.190221309661865
-spot lumineux encastré,Good,GOOD,5.694795608520508
-Dalle vitrée encastrée,Good,GOOD,5.237245798110962
-Dalle de plafond,Good,AVERAGE,4.707505941390991
-butée de porte,Good,AVERAGE,3.372953176498413
-Chemin de c?ble,Good,AVERAGE,5.273043632507324
-Disjoncteur de branchement différentiel,Good,AVERAGE,4.058288335800171
-Luminaire LED plafond,Good,GOOD,4.094650030136108
-Prise de courant,Good,AVERAGE,3.9592432975769043
-Bloc porte,Good,GOOD,5.3697638511657715
-Echelle,Good,AVERAGE,4.314384698867798
-bloc porte coupe-feu,Good,GOOD,5.52032208442688
-Urinoir,Average,AVERAGE,5.558793783187866
-Cloison démontable,Good,ERROR,
-Radiateur eau chaude acier,Good,GOOD,4.8512022495269775
-Interrupteur,Good,AVERAGE,5.179156303405762
-bouton d'arrêt d'urgence,Good,AVERAGE,4.116552114486694
-armoire Baie de brassage,Average,GOOD,5.694324254989624
-Urinoir,Good,ERROR,
-écran déroulant,Good,GOOD,4.167616844177246
-bureaux amphis profondeur,Good,AVERAGE,3.9845173358917236
-Distributeur essuie-mains papier,Good,ERROR,
-Evier,Good,AVERAGE,5.922913312911987
-Dalle de plafond,Good,POOR,5.046252012252808
-détecteur de présence,Good,GOOD,3.984158754348755
-Lavabo collectif,Good,GOOD,3.685194253921509
-Dalle de plafond,Good,GOOD,3.993072986602783
-WC cuvette indépendante,Good,ERROR,
-Bloc porte vitrée,Good,GOOD,4.996549844741821
-Robinetterie,Good,AVERAGE,5.124989986419678
-distributeur de savon,Good,ERROR,
-Interrupteur  double,Good,AVERAGE,5.535698652267456
-poubelle de voirie,Good,AVERAGE,5.95023775100708
-Prise RJ45,Good,AVERAGE,37.49908256530762
-Armoire Baie de brassage,Average,AVERAGE,6.190668106079102
-Luminaire LED plafond,Good,NEW,4.105347633361816
-Robinet temporisé mural,Good,ERROR,
-coffre-fort,Good,AVERAGE,4.501081705093384
-Caméra de surveillance,Good,AVERAGE,5.167843341827393
-Table Pique-nique avec bancs intégrés,Good,ERROR,
-Armoire électrique,Good,AVERAGE,5.011959791183472
-cassette plafond,Good,AVERAGE,4.812988996505737
-Armoire Baie de brassage,Good,AVERAGE,6.2352094650268555
-plaque signalétique porte,Good,GOOD,4.161700010299683
-Vidoir,Good,ERROR,
-Cloison démontable,Good,GOOD,3.9000771045684814
-Radiateur acier,Average,GOOD,5.60605001449585
-barre d'appui coudée PMR,Good,GOOD,5.267409086227417
-Robinet Presto,Average,AVERAGE,4.267180681228638
-spot lumineux encastré LED,Good,NEW,3.9372200965881348
-Panneau led,Good,NEW,3.95696759223938
+Radiateur acier ,Good,GOOD,2.7826790809631348
+Cam锟斤拷ra de surveillance,Good,GOOD,3.705050230026245
+Pack WC (cuvette et r锟斤拷servoir),Good,GOOD,2.9110541343688965
+Armoire 锟斤拷lectrique,Good,AVERAGE,4.055134057998657
+Armoire 锟斤拷lectrique,Good,GOOD,4.049414873123169
+Bloc porte,Good,GOOD,3.3391849994659424
+Dalle de plafond,Poor,GOOD,3.1726510524749756
+Petite baie de brassage,Good,GOOD,3.3609371185302734
+Distributeur de papier WC,Average,GOOD,3.735883951187134
+Distributeur de papier WC,Good,AVERAGE,3.742172956466675
+Distributeur de papier WC ,Good,GOOD,2.5712010860443115
+Ferme-Porte,Good,GOOD,2.506150007247925
+porte coupe-feu,Good,AVERAGE,2.829148292541504
+Distributeur essuie-mains papier,Average,GOOD,3.1024980545043945
+Cassette Plafond,Good,GOOD,2.3330070972442627
+bloc porte coupe-feu,Good,GOOD,3.653113842010498
+Lavabo suspendu,Good,ERROR,
+Fiche Mat锟斤拷riau,Good,ERROR,
+Dalle vitr锟斤拷e encastr锟斤拷e,Good,ERROR,
+Chemin de cable,Good,GOOD,2.823884963989258
+spot lumineux encastr锟斤拷,Good,GOOD,2.9764673709869385
+Dalle vitr锟斤拷e encastr锟斤拷e,Good,GOOD,3.4137678146362305
+Dalle de plafond,Good,GOOD,4.355000019073486
+but锟斤拷e de porte,Good,AVERAGE,3.2739882469177246
+Chemin de c?ble,Good,GOOD,3.640092134475708
+Disjoncteur de branchement diff锟斤拷rentiel,Good,AVERAGE,3.2390291690826416
+Luminaire LED plafond,Good,GOOD,2.3421928882598877
+Prise de courant,Good,AVERAGE,3.526146173477173
+Bloc porte,Good,GOOD,3.7175869941711426
+Echelle,Good,GOOD,3.5490670204162598
+bloc porte coupe-feu,Good,GOOD,4.053031921386719
+Urinoir,Average,GOOD,3.6720471382141113
+Cloison d锟斤拷montable,Good,GOOD,3.3004331588745117
+Radiateur eau chaude acier,Good,GOOD,3.8623621463775635
+Interrupteur,Good,GOOD,3.3865818977355957
+bouton d'arr锟斤拷t d'urgence,Good,ERROR,
+armoire Baie de brassage,Average,ERROR,
+Urinoir,Good,AVERAGE,3.7672712802886963
+锟斤拷cran d锟斤拷roulant,Good,GOOD,2.9087908267974854
+bureaux amphis profondeur,Good,GOOD,3.6270692348480225
+Distributeur essuie-mains papier,Good,GOOD,3.4468441009521484
+Evier,Good,AVERAGE,4.025164842605591
+Dalle de plafond,Good,AVERAGE,2.767350673675537
+d锟斤拷tecteur de pr锟斤拷sence,Good,GOOD,2.3215231895446777
+Lavabo collectif,Good,AVERAGE,3.3794479370117188
+Dalle de plafond,Good,GOOD,2.8319973945617676
+WC cuvette ind锟斤拷pendante,Good,GOOD,3.43646502494812
+Bloc porte vitr锟斤拷e,Good,AVERAGE,4.0064380168914795
+Robinetterie,Good,AVERAGE,3.248867988586426
+distributeur de savon,Good,AVERAGE,3.7906508445739746
+Interrupteur  double,Good,GOOD,3.7749710083007812
+poubelle de voirie,Good,GOOD,3.1855618953704834
+Prise RJ45,Good,AVERAGE,3.063055992126465
+Armoire Baie de brassage,Average,ERROR,
+Luminaire LED plafond,Good,ERROR,
+Robinet temporis锟斤拷 mural,Good,ERROR,
+coffre-fort,Good,ERROR,
+Cam锟斤拷ra de surveillance,Good,GOOD,2.765704870223999
+Table Pique-nique avec bancs int锟斤拷gr锟斤拷s,Good,AVERAGE,3.8052878379821777
+Armoire 锟斤拷lectrique,Good,GOOD,2.723174810409546
+cassette plafond,Good,AVERAGE,3.0548808574676514
+Armoire Baie de brassage,Good,AVERAGE,2.575687885284424
+plaque signal锟斤拷tique porte,Good,GOOD,3.760053873062134
+Vidoir,Good,AVERAGE,3.780817985534668
+Cloison d锟斤拷montable,Good,GOOD,2.2774930000305176
+Radiateur acier,Average,GOOD,2.4459152221679688
+barre d'appui coud锟斤拷e PMR,Good,GOOD,3.2727739810943604
+Robinet Presto,Average,GOOD,3.6496148109436035
+spot lumineux encastr锟斤拷 LED,Good,GOOD,2.205242156982422
+Panneau led,Good,GOOD,3.0418508052825928
+porte int锟斤拷rieure A,Good,AVERAGE,2.8792731761932373
+porte int锟斤拷rieure B,Good,AVERAGE,2.381749153137207
+armoire,Average,AVERAGE,3.905121088027954
+d锟斤拷gagement de chaleur,Good,ERROR,
+d锟斤拷gagement de chaleur,Average,ERROR,
+d锟斤拷gagement de chaleur,Average,ERROR,
+el锟斤拷ment dans le mur ext锟斤拷rieur,Good,ERROR,
+el锟斤拷ment dans le mur ext锟斤拷rieur,Average,GOOD,3.66339111328125
+mobiliar,Average,AVERAGE,4.209834814071655
+mobiliar,Average,AVERAGE,4.052918910980225
+mobiliar,Good,GOOD,4.14779806137085
+porte int锟斤拷rieure C,Average,AVERAGE,2.9592509269714355
+porte int锟斤拷rieure D,Average,AVERAGE,3.759550094604492
+ascenseur pour personnes,Average,GOOD,2.967677116394043
+cloison de s锟斤拷paration,Average,AVERAGE,3.9984042644500732
+production / traitement de la chaleur,Good,AVERAGE,3.9403879642486572
+porte exterieure,Good,GOOD,2.928557872772217
+couche de surface,Good,AVERAGE,3.025019884109497
+construction du mur ext锟斤拷rieur,Good,GOOD,3.8355541229248047
+cuisine encastr锟斤拷e,Average,AVERAGE,2.659980058670044
+Escalier int锟斤拷rieur,Good,GOOD,3.397686004638672
+rev锟斤拷tement de sol,Good,AVERAGE,3.617076873779297
+construction du mur ext锟斤拷rieur,Good,AVERAGE,2.6709280014038086
+,Good,ERROR,
+,Good,ERROR,
+,Good,GOOD,3.9205498695373535
+,Good,GOOD,2.6529550552368164
+,Good,GOOD,4.344978094100952
+,Good,GOOD,4.316478967666626
+,Good,AVERAGE,3.5114431381225586
+,Good,GOOD,3.593106746673584
+,Good,GOOD,3.312587022781372
+,Good,AVERAGE,4.210309982299805
+,Good,GOOD,3.4566800594329834
+,Good,GOOD,3.63775897026062
+,Average,GOOD,2.7810869216918945
+,Average,AVERAGE,4.1318230628967285
+,Average,GOOD,4.362843990325928
+,Average,AVERAGE,2.905493974685669
+,Good,GOOD,4.4991419315338135
+,Good,GOOD,3.6900081634521484
+,Good,GOOD,4.703812122344971
+,Good,GOOD,3.4809820652008057
+,Good,GOOD,2.763947010040283
+,Good,AVERAGE,3.6919150352478027
+,Good,GOOD,3.888580083847046
+,Good,GOOD,3.9929909706115723
+,Good,AVERAGE,3.981644868850708
+,Good,GOOD,2.763723134994507
+,Good,AVERAGE,4.30670690536499
+,Good,GOOD,2.6588590145111084
+,Good,AVERAGE,3.069617986679077
+,Average,AVERAGE,4.298856735229492
+,Average,AVERAGE,3.992156982421875
+,Average,AVERAGE,4.791011095046997
+,Average,AVERAGE,4.320758104324341
+,Average,AVERAGE,2.9676589965820312
+,Good,ERROR,
+,Good,GOOD,3.5117950439453125
+,Average,AVERAGE,4.336738109588623
+,Good,POOR,3.9010777473449707
+,Good,AVERAGE,3.390017032623291
+,Average,AVERAGE,4.082464933395386
+,Average,AVERAGE,3.2296597957611084
+,Good,AVERAGE,4.033045053482056
+,Average,AVERAGE,3.7962517738342285
+,Average,AVERAGE,4.495443105697632
+,Average,AVERAGE,3.177954912185669
+,Good,GOOD,4.814640045166016
+,Good,GOOD,4.531682014465332
+,Average,AVERAGE,3.138241767883301
+,Average,GOOD,4.10234808921814
+,Good,GOOD,3.171736001968384
+,Good,GOOD,4.489284038543701
+,Good,AVERAGE,4.151141166687012
+,Good,AVERAGE,3.4476630687713623
