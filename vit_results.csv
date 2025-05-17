@@ -1,0 +1,331 @@
+filename,true_label,prediction
+Radiateur acier ,Good,Average
+Cam锟斤拷ra de surveillance,Good,Good
+Pack WC (cuvette et r锟斤拷servoir),Good,Good
+Armoire 锟斤拷lectrique,Good,Good
+Armoire 锟斤拷lectrique,Good,Average
+Bloc porte,Good,Good
+Dalle de plafond,Poor,Poor
+Petite baie de brassage,Good,Good
+Distributeur de papier WC,Average,Average
+Distributeur de papier WC,Good,Good
+Distributeur de papier WC ,Good,Good
+Ferme-Porte,Good,Good
+porte coupe-feu,Good,Good
+Distributeur essuie-mains papier,Average,Good
+Cassette Plafond,Good,Good
+bloc porte coupe-feu,Good,Good
+Lavabo suspendu,Good,Average
+Fiche Mat锟斤拷riau,Good,Good
+Dalle vitr锟斤拷e encastr锟斤拷e,Good,Average
+Chemin de cable,Good,Good
+spot lumineux encastr锟斤拷,Good,Good
+Dalle vitr锟斤拷e encastr锟斤拷e,Good,Good
+Dalle de plafond,Good,Good
+but锟斤拷e de porte,Good,Good
+Chemin de c?ble,Good,Good
+Disjoncteur de branchement diff锟斤拷rentiel,Good,Good
+Luminaire LED plafond,Good,Good
+Prise de courant,Good,Good
+Bloc porte,Good,Average
+Echelle,Good,Good
+bloc porte coupe-feu,Good,Good
+Urinoir,Average,Average
+Cloison d锟斤拷montable,Good,Good
+Radiateur eau chaude acier,Good,Good
+Interrupteur,Good,Good
+bouton d'arr锟斤拷t d'urgence,Good,Good
+armoire Baie de brassage,Average,Average
+Urinoir,Good,Good
+锟斤拷cran d锟斤拷roulant,Good,Good
+bureaux amphis profondeur,Good,Good
+Distributeur essuie-mains papier,Good,Good
+Evier,Good,Good
+Dalle de plafond,Good,Good
+d锟斤拷tecteur de pr锟斤拷sence,Good,Good
+Lavabo collectif,Good,Good
+Dalle de plafond,Good,Good
+WC cuvette ind锟斤拷pendante,Good,Good
+Bloc porte vitr锟斤拷e,Good,Good
+Robinetterie,Good,Good
+distributeur de savon,Good,Good
+Interrupteur  double,Good,Good
+poubelle de voirie,Good,Average
+Prise RJ45,Good,Good
+Armoire Baie de brassage,Average,Good
+Luminaire LED plafond,Good,Good
+Robinet temporis锟斤拷 mural,Good,Average
+coffre-fort,Good,Good
+Cam锟斤拷ra de surveillance,Good,Good
+Table Pique-nique avec bancs int锟斤拷gr锟斤拷s,Good,Good
+Armoire 锟斤拷lectrique,Good,Good
+cassette plafond,Good,Good
+Armoire Baie de brassage,Good,Average
+plaque signal锟斤拷tique porte,Good,Good
+Vidoir,Good,Good
+Cloison d锟斤拷montable,Good,Good
+Radiateur acier,Average,Average
+barre d'appui coud锟斤拷e PMR,Good,Good
+Robinet Presto,Average,Good
+spot lumineux encastr锟斤拷 LED,Good,Good
+Panneau led,Good,Good
+porte int锟斤拷rieure A,Good,Average
+porte int锟斤拷rieure B,Good,Good
+armoire,Average,Average
+d锟斤拷gagement de chaleur,Good,Good
+d锟斤拷gagement de chaleur,Average,Average
+d锟斤拷gagement de chaleur,Average,Average
+el锟斤拷ment dans le mur ext锟斤拷rieur,Good,Good
+el锟斤拷ment dans le mur ext锟斤拷rieur,Average,Average
+mobiliar,Average,Average
+mobiliar,Average,Average
+mobiliar,Good,Good
+porte int锟斤拷rieure C,Average,Good
+porte int锟斤拷rieure D,Average,Good
+ascenseur pour personnes,Average,Average
+cloison de s锟斤拷paration,Average,Average
+production / traitement de la chaleur,Good,Good
+porte exterieure,Good,Good
+couche de surface,Good,Good
+construction du mur ext锟斤拷rieur,Good,Good
+cuisine encastr锟斤拷e,Average,Average
+Escalier int锟斤拷rieur,Good,Good
+rev锟斤拷tement de sol,Good,Good
+construction du mur ext锟斤拷rieur,Good,Good
+,Good,Good
+,Good,Good
+,Good,Good
+,Good,Good
+,Good,Good
+,Good,Good
+,Good,Average
+,Good,Good
+,Good,Good
+,Good,Good
+,Good,Good
+,Good,Good
+,Average,Average
+,Average,Average
+,Average,Average
+,Average,Average
+,Good,Good
+,Good,Good
+,Good,Good
+,Good,Good
+,Good,Average
+,Good,Good
+,Good,Average
+,Good,Good
+,Good,Average
+,Good,Good
+,Good,Good
+,Good,Good
+,Good,Good
+,Average,Average
+,Average,Average
+,Average,Average
+,Average,Average
+,Average,Good
+,Good,Good
+,Good,Good
+,Average,Average
+,Good,Good
+,Good,Good
+,Average,Good
+,Average,Average
+,Good,Average
+,Average,Average
+,Average,Average
+,Average,Average
+,Good,Average
+,Good,Good
+,Average,Average
+,Average,Average
+,Good,Good
+,Good,Good
+,Good,Good
+,Good,Good
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Good
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+Dalle de plafond,Poor,Poor
+,Average,Average
+,Average,Average
+,Average,Average
+,Average,Average
+,Average,Average
+,Average,Average
+,Average,Average
+,Average,Average
+,Average,Average
+,Average,Average
+Urinoir,Average,Average
+,Average,Average
+Radiateur acier,Average,Average
+Distributeur essuie-mains papier,Average,Poor
+,Average,Average
+,Average,Average
+cloison de s锟斤拷paration,Average,Average
+,Average,Average
+,Average,Average
+Urinoir,Average,Average
+cuisine encastr锟斤拷e,Average,Good
+,Average,Average
+,Average,Average
+,Average,Average
+,Average,Average
+Distributeur de papier WC,Average,Average
+,Average,Average
+armoire,Average,Average
+el锟斤拷ment dans le mur ext锟斤拷rieur,Average,Average
+,Average,Average
+d锟斤拷gagement de chaleur,Average,Average
+ascenseur pour personnes,Average,Average
+cuisine encastr锟斤拷e,Average,Average
+,Average,Average
+mobiliar,Average,Average
+d锟斤拷gagement de chaleur,Average,Average
+Armoire Baie de brassage,Average,Average
+armoire Baie de brassage,Average,Average
+,Average,Average
+,Average,Average
+,Average,Average
+Urinoir,Average,Average
+d锟斤拷gagement de chaleur,Average,Average
+,Average,Average
+Robinet Presto,Average,Good
+cuisine encastr锟斤拷e,Average,Average
+cloison de s锟斤拷paration,Average,Average
+,Average,Average
+mobiliar,Average,Average
+Distributeur de papier WC,Average,Poor
+,Average,Average
+el锟斤拷ment dans le mur ext锟斤拷rieur,Average,Poor
+d锟斤拷gagement de chaleur,Average,Average
+,Average,Average
+cuisine encastr锟斤拷e,Average,Average
+cloison de s锟斤拷paration,Average,Average
+,Average,Average
+,Average,Average
+ascenseur pour personnes,Average,Average
+,Average,Average
+Armoire Baie de brassage,Average,Average
+,Average,Average
+Urinoir,Average,Good
+d锟斤拷gagement de chaleur,Average,Average
+,Average,Average
+,Average,Average
+,Average,Average
+Robinet Presto,Average,Average
+d锟斤拷gagement de chaleur,Average,Average
+mobiliar,Average,Average
+armoire Baie de brassage,Average,Average
+armoire,Average,Average
+,Average,Average
+ascenseur pour personnes,Average,Average
+d锟斤拷gagement de chaleur,Average,Average
