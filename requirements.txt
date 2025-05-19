@@ -1,0 +1,10 @@
+rfdetr
+ultralytics
+numpy
+pandas
+matplotlib
+tqdm
+Pillow
+ipython
+opencv-python
+pyyaml
