@@ -6,7 +6,8 @@ from collections import defaultdict
 from rfdetr import RFDETRBase
 
 from smolvlm_ft import smolvlm_inference
-from gemini_inf import gemini_inference
+from gemini_inf import gemini_desmate_inference, gemini_condition_inference, gemini_condition_with_examples
+
 
 # Mapping class names with EBKP codes
 label_to_ebkp = {
@@ -32,7 +33,7 @@ CLASSES = [
 # Load RFDETR model once
 model = RFDETRBase(pretrain_weights="rf_detr_checkpoint_best_total/checkpoint_best_total.pth")
 
-def rfdetr_inference(uploaded_file, file_name, confidence_val):
+def rfdetr_inference(uploaded_file, file_name, confidence_val,  vlm_model, extracted_data=None):
     file_bytes = np.asarray(bytearray(uploaded_file), dtype=np.uint8)
     image = cv2.imdecode(file_bytes, cv2.IMREAD_COLOR)
     original_image = image.copy()
@@ -85,13 +86,22 @@ def rfdetr_inference(uploaded_file, file_name, confidence_val):
                     cv2.FONT_HERSHEY_SIMPLEX, 0.5, (255, 0, 0), 2)
 
         # Call VLM model for each cropped image
-        # SmolVLM inference for condition classification
-        #cond_pre = smolvlm_inference(crop_path)
-        cond_pre = "GOOD"
+        # Condition classification
+        error_info = None
+        if vlm_model == "SmolVLM":
+            cond_pre = smolvlm_inference(crop_path)
+        elif vlm_model == "GEMINI":
+            cond_pre, error = gemini_condition_inference(crop, crop_filename)
+        else:
+            cond_pre, error = gemini_condition_with_examples(crop, crop_filename, extracted_data)
+        #cond_pre = "GOOD"
+        
         # Gemini analysis for material and description
-        #material, description = gemini_inference(crop, label, crop_filename)
-        description = "N/A"
-        material = "N/A"
+        material, description, error = gemini_desmate_inference(crop, label, crop_filename)
+        #material, description = "N/A", "N/A"
+        
+        if material == "ERROR" or description == "ERROR" or cond_pre == "ERROR":
+            error_info = error
         
         table_data.append({
             "Cropped Image": crop_path,
@@ -105,4 +115,4 @@ def rfdetr_inference(uploaded_file, file_name, confidence_val):
         })
 
     df = pd.DataFrame(table_data)
-    return df, annotated_image
+    return df, annotated_image, error_info

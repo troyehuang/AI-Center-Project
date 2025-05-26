@@ -6,10 +6,11 @@ from collections import defaultdict
 from ultralytics import YOLO
 import matplotlib.pyplot as plt
 from IPython.display import display, HTML
+import torch
 
 
 from smolvlm_ft import smolvlm_inference
-from gemini_inf import gemini_inference
+from gemini_inf import gemini_desmate_inference, gemini_condition_inference, gemini_condition_with_examples
 
 # Load model 
 model = YOLO("best_checkpoint_yolov12m/best.pt")
@@ -56,7 +57,7 @@ label_to_ebkp = {
 }
 
 
-def yolov12_inference(uploaded_file, file_name, confidence_val):
+def yolov12_inference(uploaded_file, file_name, confidence_val, vlm_model, extracted_data=None):
 
     file_bytes = np.asarray(bytearray(uploaded_file), dtype=np.uint8)
     image = cv2.imdecode(file_bytes, cv2.IMREAD_COLOR)
@@ -111,13 +112,22 @@ def yolov12_inference(uploaded_file, file_name, confidence_val):
                         cv2.FONT_HERSHEY_SIMPLEX, 0.5, (255, 0, 0), 2)
 
             # Call VLM model for each cropped image
-            # SmolVLM inference for condition classification
-            # cond_pre = smolvlm_inference(crop_path)
-            cond_pre = "GOOD"
+            # Condition classification
+            error_info = None
+            if vlm_model == "SmolVLM":
+                cond_pre = smolvlm_inference(crop_path)
+            elif vlm_model == "GEMINI":
+                cond_pre, error = gemini_condition_inference(crop, crop_filename)
+            else:
+                cond_pre, error = gemini_condition_with_examples(crop, crop_filename, extracted_data)
+            #cond_pre = "GOOD"
+            
             # Gemini analysis for material and description
-            #material, description = gemini_inference(crop, label, crop_filename)
-            description = "N/A"
-            material = "N/A"
+            material, description, error = gemini_desmate_inference(crop, label, crop_filename)
+            #material, description = "N/A", "N/A"
+            
+            if material == "ERROR" or description == "ERROR" or cond_pre == "ERROR":
+                error_info = error
 
             table_data.append({
                 "Cropped Image": crop_path,
@@ -132,4 +142,4 @@ def yolov12_inference(uploaded_file, file_name, confidence_val):
 
 
     df = pd.DataFrame(table_data)
-    return df, annotated_image
+    return df, annotated_image, error_info
