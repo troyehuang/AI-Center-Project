@@ -65,8 +65,7 @@ This contains several Jupyter notebooks supporting the training, evaluation, and
 - **`test_demo.ipynb`**  
   Runs **inference on sample test images**, displays tables and predicted bounding boxes with label.
 
-- **`requirements.txt`**  
-  Lists all **Python dependencies** required to run the notebooks.
-
+  **`save_frames_from_video.ipynb`** 
+  This script will generate frames images from a video.
 
 ## VLM
