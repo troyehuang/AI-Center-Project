@@ -2,9 +2,9 @@ import streamlit as st
 import pandas as pd
 from io import BytesIO
 from PIL import Image
-from yolov12 import yolov12_inference
-from rf_detr import rfdetr_inference
-from extract_table import extract_images_and_conditions
+from utils.yolov12 import yolov12_inference
+from utils.rf_detr import rfdetr_inference
+from utils.extract_table import extract_images_and_conditions
 import cv2
 from openpyxl import Workbook
 from openpyxl.drawing.image import Image as XLImage
@@ -249,8 +249,6 @@ if (vlm_model_choice == "GEMINI" and use_demos == "Yes" and uploaded_file is not
                     # Save the frame as an image
                     video_name = os.path.splitext(uploaded_file.name)[0] 
                     img_name = f"{video_name}_{frame_count}.jpg"
-                    # extracted_frames.append(img_name)
-                    #st.image(frame, caption=f"Frame {frame_count}", channels="BGR")
                     cv2.imwrite(os.path.join(f"extracted_frames/", img_name), frame)
                     saved_count += 1
                 frame_count += 1
@@ -286,8 +284,6 @@ if (vlm_model_choice == "GEMINI" and use_demos == "Yes" and uploaded_file is not
     processingmodel_status_placeholder = st.empty()
     
     if uploaded_file is not None and (not uploadedfile_name.endswith(".mp4") or (uploadedfile_name.endswith(".mp4") and len(frame_images_bytes) > 1)):
-        # Extract images and conditions from the Excel file if vlm_model_choice == "GEMINI with demonstration"
-        #and  not st.session_state.form_submitted:
         if st.session_state.excel_output is None:
             extracted_data = None
             geminiusedemos = vlm_model_choice == "GEMINI" and use_demos == "Yes"
@@ -337,9 +333,6 @@ if (vlm_model_choice == "GEMINI" and use_demos == "Yes" and uploaded_file is not
                 
                 if all_results_df:
                     combined_results_df = pd.concat(all_results_df, ignore_index=True)
-                    
-                # Call VLM model for each cropped image
-                #result_df = smolvlm_inference(result_df, uploaded_file.name)
                 
                 st.session_state.result_df = result_df
                 st.session_state.result_img = result_img
@@ -363,8 +356,7 @@ if (vlm_model_choice == "GEMINI" and use_demos == "Yes" and uploaded_file is not
                 st.session_state.enable_editing = st.toggle("Enable/Disable edit mode for correcting the results", value=False)
                 edit_result = st.session_state.enable_editing
                 enable_editing = True
-                #print("Edit result: ", edit_result)
-            #st.text("Here is the output of the first few rows of the uploaded file:")
+
             header_cols = st.columns([2, 2, 2, 2, 2, 2, 2, 2])
             header_cols[0].write("**Cropped Image**")
             header_cols[1].write("**Class Label**")
@@ -380,18 +372,12 @@ if (vlm_model_choice == "GEMINI" and use_demos == "Yes" and uploaded_file is not
                 with st.form("edit_form"):
                     for idx, row in result_df.iterrows():
                         cols = st.columns([2, 2, 2, 2, 2, 2, 2, 2])
-                        #cols[1].write(row['Class Label'])
                         new_class_label = cols[1].text_area(f"Class_Label_{idx}", value=row["Class Label"], height=70, label_visibility="collapsed")
-                        #cols[2].write(row['EBKP Code'])
                         new_ebkp_code = cols[2].text_area(f"EBKP_Code_{idx}", value=row["EBKP Code"], height=70, label_visibility="collapsed")
                         cols[3].write(row['Confidence'])
-                        #cols[4].write(f"{int(row['Count of this Class in Image'])}")
                         new_count = cols[4].text_area(f"Count_{idx}", value=int(row["Count of this Class in Image"]), height=70, label_visibility="collapsed")
-                        #cols[5].write(row['Description'])
                         new_description = cols[5].text_area(f"Description_{idx}", value=row["Description"], height=70, label_visibility="collapsed")
-                        #cols[6].write(row['Material'])
                         new_material = cols[6].text_area(f"Material_{idx}", value=row["Material"], height=70, label_visibility="collapsed")
-                        #cols[7].write(row['Condition'])
                         new_condition = cols[7].text_area(f"Condition_{idx}", value=row["Condition"], height=70, label_visibility="collapsed")
                         try:
                             img = Image.open(row['Cropped Image'])
@@ -439,17 +425,6 @@ if (vlm_model_choice == "GEMINI" and use_demos == "Yes" and uploaded_file is not
                         "Material": row["Material"],
                         "Condition": row["Condition"]
                     })
-        # result_df["Image"] = result_df["Image"].apply(lambda url: f'<img src="{url}" width="80"/>')
-        # html_table = result_df.to_html(escape=False, index=False)
-        # st.markdown(html_table, unsafe_allow_html=True)
-        # st.dataframe(result_df)
-
-        # Convert dataFrame to excel in-memory
-        # output = BytesIO()
-        # result_df.to_excel(output, index=False)
-        # output.seek(0)
-        #edited_df = pd.DataFrame(editable_rows)
-        # --------------------------------------------------------
 
         # --------------------------------------------------------
         if uploadedfile_name.endswith(".mp4"):
