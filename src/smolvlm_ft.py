@@ -62,5 +62,4 @@ def smolvlm_inference(crop_path):
     trimmed_generated_ids = [out_ids[len(in_ids) :] for in_ids, out_ids in zip(batch.input_ids, generated_ids)]
     pred = processor.batch_decode(trimmed_generated_ids, skip_special_tokens=True, clean_up_tokenization_spaces=False)[0].strip().upper()
     
-    print(pred)
     return pred

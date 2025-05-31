@@ -41,23 +41,3 @@ def extract_images_and_conditions(uploaded_file):
 
     os.unlink(tmp_path)
     return results
-
-
-# # Streamlit part
-# st.title("Excel Image and Condition Reader")
-
-# uploaded_file = st.file_uploader("Upload Excel file with embedded images", type=["xlsx"])
-
-# if uploaded_file:
-#     try:
-#         extracted_data = extract_images_and_conditions(uploaded_file)
-#         print(f"Extracted {len(extracted_data)} images and conditions.")
-
-#         for idx, (img, condition) in enumerate(extracted_data):
-#             st.image(img, caption=f"Condition: {condition}", use_column_width=True)
-
-#             # You can call your processing function here
-#             # process_image_and_condition(img, condition)
-
-#     except Exception as e:
-#         st.error(f"Error reading file: {e}")

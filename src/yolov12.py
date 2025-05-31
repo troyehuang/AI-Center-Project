@@ -11,54 +11,15 @@ import torch
 
 from smolvlm_ft import smolvlm_inference
 from gemini_inf import gemini_desmate_inference, gemini_condition_inference, gemini_condition_with_examples
+from label_map import label_to_ebkp
 
 # Load model 
 model = YOLO("best_checkpoint_yolov12m/best.pt")
 
-# Mapping class names with EBKP codes
-label_to_ebkp = {
-    "PC": "J02.03",
-    "bathtub": "D08.05",
-    "bench": "I06.02",
-    "bike stand": "I06.02",
-    "bin": "I06.04",
-    "cabinet": "G05.01",
-    "ceiling light": "D01.05",
-    "column": "C03.02",
-    "couch": "J01.01",
-    "dishwasher": "H03.05",
-    "display": "J01.01",
-    "drier": "H04.05",
-    "elevator": "D12.01",
-    "fire extinguisher": "D04.05",
-    "grating": "I02.07",
-    "hanger": "G05.01",
-    "heating": "D05.05",
-    "inner door": "G01.05",
-    "inner window": "G01.04",
-    "kitchen": "G05.02",
-    "ladder": "I02.04",
-    "lamp": "D01.05",
-    "letterbox": "I06.02",
-    "mirror": "G03.02",
-    "outer door": "E03.02",
-    "outer wall": "C02.01",
-    "outlet": "D01.04",
-    "paper dispenser": "H04.05",
-    "partition": "G01.01",
-    "shelf": "G05.01",
-    "sign": "J01.04",
-    "sink": "D08.05",
-    "stairs": "C04.02",
-    "switch": "D02.06",
-    "urinal": "D09.05",
-    "whiteboard": "J01.01",
-    "window": "E03.01",
-}
-
-
 def yolov12_inference(uploaded_file, file_name, confidence_val, vlm_model, extracted_data=None):
 
+    error = None
+    error_info = None
     file_bytes = np.asarray(bytearray(uploaded_file), dtype=np.uint8)
     image = cv2.imdecode(file_bytes, cv2.IMREAD_COLOR)
     original_image = image.copy()
@@ -76,17 +37,18 @@ def yolov12_inference(uploaded_file, file_name, confidence_val, vlm_model, extra
     r = results[0]
     annotated_image = original_image.copy()
     boxes = r.boxes
-
-    print("Number of object detected: ", len(boxes))
     
     # Count total instances per class
     table_data = []
     class_totals = defaultdict(int)
     if boxes is not None:
-        # clses = boxes.cls.cpu().numpy()
-        # for cls in clses:
-        #     label = r.names[int(cls)]
-        #     class_totals[label] += 1
+        for _ , (conf, cls) in enumerate(zip(boxes.conf.cpu().numpy(),
+                                                boxes.cls.cpu().numpy())):
+            confidence = float(conf)
+            if confidence < confidence_val / 100:
+                continue  # Skip low-confidence detections
+            label = r.names[int(cls)]
+            class_totals[label] += 1
             
         for idx, (xyxy, conf, cls) in enumerate(zip(boxes.xyxy.cpu().numpy(),
                                                     boxes.conf.cpu().numpy(),
@@ -95,10 +57,8 @@ def yolov12_inference(uploaded_file, file_name, confidence_val, vlm_model, extra
             if confidence < confidence_val / 100:
                 continue  # Skip low-confidence detections
 
-            label = r.names[int(cls)]
-            class_totals[label] += 1  # Count only confident detections
-
             x1, y1, x2, y2 = map(int, xyxy)
+            label = r.names[int(cls)]
 
             # Crop from original image
             crop = original_image[y1:y2, x1:x2]
@@ -110,10 +70,9 @@ def yolov12_inference(uploaded_file, file_name, confidence_val, vlm_model, extra
             cv2.rectangle(annotated_image, (x1, y1), (x2, y2), (0, 255, 0), 2)
             cv2.putText(annotated_image, f"{label} {confidence:.2f}", (x1, y1 - 10),
                         cv2.FONT_HERSHEY_SIMPLEX, 0.5, (255, 0, 0), 2)
-
+            
             # Call VLM model for each cropped image
             # Condition classification
-            error_info = None
             if vlm_model == "SmolVLM":
                 cond_pre = smolvlm_inference(crop_path)
             elif vlm_model == "GEMINI":

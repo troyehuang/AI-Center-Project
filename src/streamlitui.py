@@ -4,7 +4,6 @@ from io import BytesIO
 from PIL import Image
 from yolov12 import yolov12_inference
 from rf_detr import rfdetr_inference
-from smolvlm_ft import smolvlm_inference
 from extract_table import extract_images_and_conditions
 import cv2
 from openpyxl import Workbook
@@ -16,26 +15,25 @@ import os
 import shutil
 import torch
 import time
+import streamlit as st
+import qrcode
+import socket
+import os
 
 MAX_WIDTH = 100
 MAX_HEIGHT = 100
 
 
+# Function to fill the form with editable rows
 def filling_form(result_df, editable_rows):
     for idx, row in result_df.iterrows():
         cols = st.columns([2, 2, 2, 2, 2, 2, 2, 2])
-        #cols[1].write(row['Class Label'])
         new_class_label = cols[1].text_area(f"Class_Label_{idx}", value=row["Class Label"], height=70, label_visibility="collapsed")
-        #cols[2].write(row['EBKP Code'])
         new_ebkp_code = cols[2].text_area(f"EBKP_Code_{idx}", value=row["EBKP Code"], height=70, label_visibility="collapsed")
         cols[3].write(row['Confidence'])
-        #cols[4].write(f"{int(row['Count of this Class in Image'])}")
         new_count = cols[4].text_area(f"Count_{idx}", value=int(row["Count of this Class in Image"]), height=70, label_visibility="collapsed")
-        #cols[5].write(row['Description'])
         new_description = cols[5].text_area(f"Description_{idx}", value=row["Description"], height=70, label_visibility="collapsed")
-        #cols[6].write(row['Material'])
         new_material = cols[6].text_area(f"Material_{idx}", value=row["Material"], height=70, label_visibility="collapsed")
-        #cols[7].write(row['Condition'])
         new_condition = cols[7].text_area(f"Condition_{idx}", value=row["Condition"], height=70, label_visibility="collapsed")
         try:
             img = Image.open(row['Cropped Image'])
@@ -54,10 +52,62 @@ def filling_form(result_df, editable_rows):
             "Material": new_material,
             "Condition": new_condition
         })
-    
+        
+
+# --------------------------------------------------------
+
+
+# Get your real local IP
+def get_local_ip():
+    s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    try:
+        # connect to an external host but don't send data
+        s.connect(("8.8.8.8", 80))
+        return s.getsockname()[0]
+    except Exception:
+        return "127.0.0.1"
+    finally:
+        s.close()
+
+
+# --------------------------------------------------------
+
 
 torch.cuda.empty_cache()
 torch.cuda.ipc_collect()
+
+if "form_submitted" not in st.session_state:
+    st.session_state.form_submitted = False
+if "excel_output" not in st.session_state:
+    st.session_state.excel_output = None
+if "uploaded_file" not in st.session_state:
+    st.session_state.uploaded_file = None
+if "last_uploaded_file" not in st.session_state:
+    st.session_state.last_uploaded_file = None
+if "enable_editing" not in st.session_state:
+    st.session_state.enable_editing = False
+if "last_enabled_editing" not in st.session_state:
+    st.session_state.last_enabled_editing = False
+if "result_df" not in st.session_state:
+    st.session_state.result_df = None
+if "result_img" not in st.session_state:
+    st.session_state.result_img = None
+if "confidence_val" not in st.session_state:
+    st.session_state.confidence_val = 80
+if "object_detection_model" not in st.session_state:
+    st.session_state.object_detection_model = "YOLOv12"
+if "vlm_model" not in st.session_state:
+    st.session_state.vlm_model = "GEMINI"
+if "gemini_usedemos" not in st.session_state:
+    st.session_state.gemini_usedemos = "No"
+if "extracting_frames_rate" not in st.session_state:
+    st.session_state.extracting_frames_rate = 10
+if "last_extracting_frames_rate" not in st.session_state:
+    st.session_state.last_extracting_frames_rate = 10
+if "demostration_file" not in st.session_state:
+    st.session_state.demostration_file = None
+if "last_enabled_editing" not in st.session_state:
+    st.session_state.last_enabled_editing = False
   
 st.set_page_config(layout="wide")
             
@@ -65,6 +115,32 @@ st.title("Reused material detector")
 
 st.text("This project aims to recognize materials, conditions, and joint types of existing building components for their reuse evaluation.")
 
+
+# -------------------------
+
+# Get your real local IP and port
+ip = get_local_ip()
+port = int(os.environ.get("PORT", 8501))
+link = f"http://{ip}:{port}"
+
+# Generate QR code
+qr = qrcode.QRCode(box_size=10, border=4)
+qr.add_data(link)
+qr.make(fit=True)
+img = qr.make_image(fill="black", back_color="white")
+
+# Convert to byte stream for Streamlit display
+buf = BytesIO()
+img.save(buf)
+buf.seek(0)
+
+# Display in Streamlit
+st.text("You can access from other devices:")
+show_qr = st.toggle("Show QR Code", value=False)
+if show_qr:
+    st.image(Image.open(buf), caption=link)
+
+# -------------------------
 
 objdet_model_choice = st.selectbox(
     "Please select the object detection model you want to use:",
@@ -85,15 +161,56 @@ if vlm_model_choice == "GEMINI":
 
 confidence_val = st.slider("You can filter low-quality detected objects by adjusting this value", min_value=0, max_value=100, value=80)
 
-
 uploaded_file = st.file_uploader("You can upload the image or video here:", type=["jpg", "png", "mp4"])
 
+demostration_file = None
 if vlm_model_choice == "GEMINI" and use_demos == "Yes":
     demostration_file = st.file_uploader("Please upload the Excel file for the demonstration. The first column contains an image of the object and the second column contains information about its condition: GOOD, AVERAGE or POOR)", type=["xlsx", "xls"])
 
-if (vlm_model_choice == "GEMINI with demonstration" and uploaded_file is not None and demostration_file is not None) or (vlm_model_choice != "GEMINI with demonstration" and uploaded_file is not None):
+if (vlm_model_choice == "GEMINI" and use_demos == "Yes" and uploaded_file is not None and demostration_file is not None) or (vlm_model_choice == "GEMINI" and use_demos == "No" and uploaded_file is not None) or (vlm_model_choice != "GEMINI" and uploaded_file is not None):
     
     st.success(f"File uploaded: {uploaded_file.name}")
+    st.session_state.uploaded_file = uploaded_file.name.lower()
+    enable_editing_transition = False
+    if st.session_state.uploaded_file != st.session_state.last_uploaded_file:
+        st.session_state.last_uploaded_file = st.session_state.uploaded_file
+        st.session_state.form_submitted = False
+        st.session_state.excel_output = None
+    if confidence_val != st.session_state.confidence_val:
+        st.session_state.last_uploaded_file = st.session_state.uploaded_file
+        st.session_state.form_submitted = False
+        st.session_state.excel_output = None
+        st.session_state.confidence_val = confidence_val
+    if objdet_model_choice != st.session_state.object_detection_model:
+        st.session_state.last_uploaded_file = st.session_state.uploaded_file
+        st.session_state.form_submitted = False
+        st.session_state.excel_output = None  
+        st.session_state.object_detection_model = objdet_model_choice
+    if vlm_model_choice != st.session_state.vlm_model:
+        st.session_state.last_uploaded_file = st.session_state.uploaded_file
+        st.session_state.form_submitted = False
+        st.session_state.excel_output = None  
+        st.session_state.vlm_model = vlm_model_choice
+    if vlm_model_choice == "GEMINI" and use_demos != st.session_state.gemini_usedemos:
+        st.session_state.last_uploaded_file = st.session_state.uploaded_file
+        st.session_state.form_submitted = False
+        st.session_state.excel_output = None  
+        st.session_state.gemini_usedemos = use_demos
+    if st.session_state.enable_editing != st.session_state.last_enabled_editing:
+        st.session_state.last_enabled_editing = st.session_state.enable_editing
+        enable_editing_transition = True
+    if st.session_state.extracting_frames_rate != st.session_state.last_extracting_frames_rate:
+        st.session_state.last_uploaded_file = st.session_state.uploaded_file
+        st.session_state.form_submitted = False
+        st.session_state.excel_output = None  
+        st.session_state.extracting_frames_rate = st.session_state.last_extracting_frames_rate
+    if st.session_state.demostration_file != demostration_file:
+        st.session_state.last_uploaded_file = st.session_state.uploaded_file
+        st.session_state.form_submitted = False
+        st.session_state.excel_output = None  
+        st.session_state.demostration_file = demostration_file
+        
+
     uploadedfile_name = uploaded_file.name.lower()
     frame_images_bytes = []
     
@@ -113,7 +230,8 @@ if (vlm_model_choice == "GEMINI with demonstration" and uploaded_file is not Non
         st.write(f"Video duration: {duration:.2f} seconds, {total_frames} frames at {fps:.2f} FPS")
 
         # Let user choose the frequency of frame extraction
-        video_interval = st.slider("Choose how frequently to extract frames (e.g., every 10th frame)", min_value=0, max_value=int(total_frames/10), value=int(total_frames/100))
+        st.session_state.extracting_frames_rate = st.slider("Choose how frequently to extract frames (e.g., every 10th frame)", min_value=0, max_value=int(total_frames/10), value=10)
+        video_interval = st.session_state.extracting_frames_rate
         extractframes_status_placeholder = st.empty()
         
         if st.button("Proceed to extract frames"):
@@ -169,60 +287,68 @@ if (vlm_model_choice == "GEMINI with demonstration" and uploaded_file is not Non
     
     if uploaded_file is not None and (not uploadedfile_name.endswith(".mp4") or (uploadedfile_name.endswith(".mp4") and len(frame_images_bytes) > 1)):
         # Extract images and conditions from the Excel file if vlm_model_choice == "GEMINI with demonstration"
-        extracted_data = None
-        geminiusedemos = vlm_model_choice == "GEMINI" and use_demos == "Yes"
-        if vlm_model_choice == "GEMINI" and use_demos == "Yes":
-            try:
-                extracted_data = extract_images_and_conditions(demostration_file)
-            except Exception as e:
-                st.error(f"You need to upload the Excel file with demonstration examples. Error: {e}")
-                
-        if vlm_model_choice == "SmolVLM" or (vlm_model_choice == "GEMINI" and use_demos
-        == "No") or (geminiusedemos and extracted_data is not None):
-            all_results_df = []
-            all_annotated_images = []
-            result_df = None
-            result_img = None
-            
-            print("Number of frames to process: ", len(frame_images_bytes))
-            processingmodel_status_placeholder.success("Running the models...")
-            error_inf = None
-            for file_name, file_bytes in frame_images_bytes:
-                # Pass it to your detection function TODO
-                if objdet_model_choice == "YOLOv12" and vlm_model_choice == "GEMINI":  
-                    result_df, result_img, error_inf = yolov12_inference(file_bytes, uploaded_file.name, confidence_val, "GEMINI")
-                elif objdet_model_choice == "YOLOv12" and vlm_model_choice == "GEMINI" and use_demos == "Yes":
-                    result_df, result_img, error_inf = yolov12_inference(file_bytes, uploaded_file.name, confidence_val, "GEMINI with demonstration", extracted_data)
-                elif objdet_model_choice == "YOLOv12" and vlm_model_choice == "SmolVLM":
-                    result_df, result_img, error_inf = yolov12_inference(file_bytes, uploaded_file.name, confidence_val, "SmolVLM")
-                elif objdet_model_choice == "RF-DETR" and vlm_model_choice == "GEMINI":
-                    result_df, result_img, error_inf = rfdetr_inference(file_bytes, uploaded_file.name, confidence_val, "GEMINI")
-                elif objdet_model_choice == "RF-DETR" and vlm_model_choice == "GEMINI" and use_demos == "Yes":
-                    result_df, result_img, error_inf = rfdetr_inference(file_bytes, uploaded_file.name, confidence_val, "GEMINI with demonstration", extracted_data)
-                elif objdet_model_choice == "RF-DETR" and vlm_model_choice == "SmolVLM":
-                    result_df, result_img, error_inf = rfdetr_inference(file_bytes, uploaded_file.name, confidence_val, "SmolVLM")
-
-                if error_inf is not None:
-                    st.error(f"Error during inference on {file_name}: {error_inf}")
-                    uploaded_file = None
-                    time.sleep(5)
-                    st.rerun()
+        #and  not st.session_state.form_submitted:
+        if st.session_state.excel_output is None:
+            extracted_data = None
+            geminiusedemos = vlm_model_choice == "GEMINI" and use_demos == "Yes"
+            if vlm_model_choice == "GEMINI" and use_demos == "Yes":
+                try:
+                    extracted_data = extract_images_and_conditions(demostration_file)
+                except Exception as e:
+                    st.error(f"You need to upload the Excel file with demonstration examples. Error: {e}")
                     
-                all_results_df.append(result_df)
-                all_annotated_images.append(result_img)
+            if vlm_model_choice == "SmolVLM" or (vlm_model_choice == "GEMINI" and use_demos
+            == "No") or (geminiusedemos and extracted_data is not None):
+                all_results_df = []
+                all_annotated_images = []
+                result_df = None
+                result_img = None
                 
-                print(f"Processed {file_name} with {len(result_df)} detections")
-            
-            processingmodel_status_placeholder.empty()
-            
-            if all_results_df:
-                combined_results_df = pd.concat(all_results_df, ignore_index=True)
-                
-            # Call VLM model for each cropped image
-            #result_df = smolvlm_inference(result_df, uploaded_file.name)
+                print("Number of frames to process: ", len(frame_images_bytes))
+                processingmodel_status_placeholder.success("Running the models...")
+                error_inf = None
+                for file_name, file_bytes in frame_images_bytes:
+                    # Pass it to your detection function TODO
+                    if objdet_model_choice == "YOLOv12" and vlm_model_choice == "GEMINI":  
+                        result_df, result_img, error_inf = yolov12_inference(file_bytes, uploaded_file.name, confidence_val, "GEMINI")
+                    elif objdet_model_choice == "YOLOv12" and vlm_model_choice == "GEMINI" and use_demos == "Yes":
+                        result_df, result_img, error_inf = yolov12_inference(file_bytes, uploaded_file.name, confidence_val, "GEMINI with demonstration", extracted_data)
+                    elif objdet_model_choice == "YOLOv12" and vlm_model_choice == "SmolVLM":
+                        result_df, result_img, error_inf = yolov12_inference(file_bytes, uploaded_file.name, confidence_val, "SmolVLM")
+                    elif objdet_model_choice == "RF-DETR" and vlm_model_choice == "GEMINI":
+                        result_df, result_img, error_inf = rfdetr_inference(file_bytes, uploaded_file.name, confidence_val, "GEMINI")
+                    elif objdet_model_choice == "RF-DETR" and vlm_model_choice == "GEMINI" and use_demos == "Yes":
+                        result_df, result_img, error_inf = rfdetr_inference(file_bytes, uploaded_file.name, confidence_val, "GEMINI with demonstration", extracted_data)
+                    elif objdet_model_choice == "RF-DETR" and vlm_model_choice == "SmolVLM":
+                        result_df, result_img, error_inf = rfdetr_inference(file_bytes, uploaded_file.name, confidence_val, "SmolVLM")
 
+                    if error_inf is not None:
+                        st.error(f"Error during inference on {file_name}: {error_inf}")
+                        uploaded_file = None
+                        time.sleep(5)
+                        st.rerun()
+                        
+                    all_results_df.append(result_df)
+                    all_annotated_images.append(result_img)
+                    
+                    print(f"Processed {file_name} with {len(result_df)} detections")
+                
+                processingmodel_status_placeholder.empty()
+                
+                if all_results_df:
+                    combined_results_df = pd.concat(all_results_df, ignore_index=True)
+                    
+                # Call VLM model for each cropped image
+                #result_df = smolvlm_inference(result_df, uploaded_file.name)
+                
+                st.session_state.result_df = result_df
+                st.session_state.result_img = result_img
+
+        if st.session_state.result_df is not None and st.session_state.result_img is not None:
+            result_df = st.session_state.result_df
+            result_img = st.session_state.result_img
             # Show result image
-            if len(all_annotated_images) > 1:
+            if uploadedfile_name.endswith(".mp4"):
                 st.subheader("Example Annotated Image Frame")
             else:
                 st.subheader("Annotated Image")
@@ -233,8 +359,9 @@ if (vlm_model_choice == "GEMINI with demonstration" and uploaded_file is not Non
             edit_result = st.empty()
             submitted = st.empty()
             enable_editing = False
-            if len(all_results_df) == 1:
-                edit_result = st.toggle("Enable/Disable edit mode for correcting the results", value=False)
+            if not uploadedfile_name.endswith(".mp4"):
+                st.session_state.enable_editing = st.toggle("Enable/Disable edit mode for correcting the results", value=False)
+                edit_result = st.session_state.enable_editing
                 enable_editing = True
                 #print("Edit result: ", edit_result)
             #st.text("Here is the output of the first few rows of the uploaded file:")
@@ -283,7 +410,8 @@ if (vlm_model_choice == "GEMINI with demonstration" and uploaded_file is not Non
                             "Material": new_material,
                             "Condition": new_condition
                         })
-                    submitted = st.form_submit_button("Submit Edits")
+                    st.session_state.form_submitted = st.form_submit_button("Submit Edits")
+                
             else:
                 for idx, row in result_df.iterrows():
                     cols = st.columns([2, 2, 2, 2, 2, 2, 2, 2])
@@ -311,29 +439,32 @@ if (vlm_model_choice == "GEMINI with demonstration" and uploaded_file is not Non
                         "Material": row["Material"],
                         "Condition": row["Condition"]
                     })
-            # result_df["Image"] = result_df["Image"].apply(lambda url: f'<img src="{url}" width="80"/>')
-            # html_table = result_df.to_html(escape=False, index=False)
-            # st.markdown(html_table, unsafe_allow_html=True)
-            # st.dataframe(result_df)
+        # result_df["Image"] = result_df["Image"].apply(lambda url: f'<img src="{url}" width="80"/>')
+        # html_table = result_df.to_html(escape=False, index=False)
+        # st.markdown(html_table, unsafe_allow_html=True)
+        # st.dataframe(result_df)
 
-            # Convert dataFrame to excel in-memory
-            # output = BytesIO()
-            # result_df.to_excel(output, index=False)
-            # output.seek(0)
-            #edited_df = pd.DataFrame(editable_rows)
-            # --------------------------------------------------------
+        # Convert dataFrame to excel in-memory
+        # output = BytesIO()
+        # result_df.to_excel(output, index=False)
+        # output.seek(0)
+        #edited_df = pd.DataFrame(editable_rows)
+        # --------------------------------------------------------
 
-            # --------------------------------------------------------
-            if uploadedfile_name.endswith(".mp4"):
-                cap.release()  # for OpenCV
-                os.remove(tfile.name)  # delete the file
-                shutil.rmtree("extracted_frames") # Clean up the folder
+        # --------------------------------------------------------
+        if uploadedfile_name.endswith(".mp4"):
+            cap.release()  # for OpenCV
+            os.remove(tfile.name)  # delete the file
+            shutil.rmtree("extracted_frames") # Clean up the folder
 
-            should_export = not edit_result or submitted
+        if (st.session_state.excel_output is None or st.session_state.form_submitted or not st.session_state.enable_editing):
+            should_export = not edit_result or st.session_state.form_submitted
+            should_export = True
             # Set excel file for downloading
             if uploaded_file is not None and should_export:
+                st.session_state.form_submitted = False  # Reset the form submission state
                 # Build DataFrame from session state
-                if len(all_results_df) > 1:
+                if uploadedfile_name.endswith(".mp4"):
                     final_df = combined_results_df
                 else:
                     final_df = pd.DataFrame(editable_rows)
@@ -374,23 +505,39 @@ if (vlm_model_choice == "GEMINI with demonstration" and uploaded_file is not Non
                             ws.column_dimensions[col_letter].width = img.width * 0.25
                         except Exception as e:
                             print(f"Could not embed image for row {r_idx}: {e}")
-                
+            
                 # Finalize and serve the Excel file
                 output = BytesIO()
                 wb.save(output)
                 output.seek(0)
+                st.session_state.excel_output = output
                 if uploadedfile_name.endswith(".mp4"):
                     st.download_button(
                         label="Click here to download your Excel from all selected frames",
-                        data=output,
+                        data=st.session_state.excel_output,
                         file_name="result.xlsx",
                         mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
                     )
                 else:
                     st.download_button(
                         label="Click here to download your Excel",
-                        data=output,
+                        data=st.session_state.excel_output,
                         file_name="result.xlsx",
                         mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
                     )
+        else:
+            if uploadedfile_name.endswith(".mp4"):
+                st.download_button(
+                    label="Click here to download your Excel from all selected frames",
+                    data=st.session_state.excel_output,
+                    file_name="result.xlsx",
+                    mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+                )
+            else:
+                st.download_button(
+                    label="Click here to download your Excel",
+                    data=st.session_state.excel_output,
+                    file_name="result.xlsx",
+                    mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+                )
                 

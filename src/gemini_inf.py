@@ -11,8 +11,8 @@ from google import genai
 
 # Secure connection
 os.environ['SSL_CERT_FILE'] = certifi.where()
-#client = genai.Client(api_key="AIzaSyBNKg0I1SJ1PiJwF83L_P77yxGjg6by6-U")
-client = genai.Client(api_key="AIzaSyDEuCAdJcd4b-tKkX9PJX72vYcVXHcoMr4")
+apikey = os.environ.get("GEMINI_API_KEY")
+client = genai.Client(api_key=apikey)
 
 def try_parse_json_response(text):
     try:

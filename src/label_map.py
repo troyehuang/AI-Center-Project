@@ -1,0 +1,50 @@
+# Label map for converting labels to EBKP codes
+label_to_ebkp = {
+    "PC": "J02.03",
+    "bathtub": "D08.05",
+    "bench": "I06.02",
+    "bike stand": "I06.02",
+    "bin": "I06.04",
+    "cabinet": "G05.01",
+    "ceiling light": "D01.05",
+    "column": "C03.02",
+    "couch": "J01.01",
+    "dishwasher": "H03.05",
+    "display": "J01.01",
+    "drier": "H04.05",
+    "elevator": "D12.01",
+    "fire extinguisher": "D04.05",
+    "grating": "I02.07",
+    "hanger": "G05.01",
+    "heating": "D05.05",
+    "inner door": "G01.05",
+    "inner window": "G01.04",
+    "kitchen": "G05.02",
+    "ladder": "I02.04",
+    "lamp": "D01.05",
+    "letterbox": "I06.02",
+    "mirror": "G03.02",
+    "outer door": "E03.02",
+    "outer wall": "C02.01",
+    "outlet": "D01.04",
+    "paper dispenser": "H04.05",
+    "partition": "G01.01",
+    "shelf": "G05.01",
+    "sign": "J01.04",
+    "sink": "D08.05",
+    "stairs": "C04.02",
+    "switch": "D02.06",
+    "urinal": "D09.05",
+    "whiteboard": "J01.01",
+    "window": "E03.01",
+}
+
+
+# Label classes
+CLASSES = [
+    'objects', 'PC', 'bathtub', 'bench', 'bike stand', 'bin', 'cabinet', 'ceiling light', 'column', 'couch',
+    'dishwasher', 'display', 'drier', 'elevator', 'fire extinguisher', 'grating', 'hanger', 'heating',
+    'inner door', 'inner window', 'kitchen', 'ladder', 'lamp', 'letterbox', 'mirror', 'outer door',
+    'outer wall', 'outlet', 'paper dispenser', 'partition', 'shelf', 'sign', 'sink', 'stairs', 'switch',
+    'urinal', 'whiteboard', 'window'
+]
