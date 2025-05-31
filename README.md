@@ -1,4 +1,42 @@
-# AI-Center-Project
+# AI-Center-Project: Automated Assessment of Building Component Reusability via Large Vision-Language Models
+
+This project aims to automate building component reuse evaluation by combining object detection and vision-language mode (VLM) techniques to recognize materials, conditions, and joint types of building components.
+
+## Features & Functionality
+
+The application is developed using the Streamlit framework that allows users to upload images or videos for processing. Once uploaded, the system displays the annotated image with detected objects, and generates a table summarizing key attributes such as class label, detection confidence, material, description, and condition. Users can edit the prediction results in the table and export them as an Excel file. In addition, a QR code is also displayed on the interface, enabling users to open the application on mobile devices connected to the same local network.
+
+- Object Detection with:
+  - **YOLOv12**
+  - **RF-DETR**
+- VLM-based understanding with:
+  - **SmolVLM**
+  - **gemini-2.0-flash**
+
+In the case of Gemini, users can also upload a demonstration Excel file to help guide the model's condition prediction using few-shot learning.
+
+
+## How to run
+
+After install all requirements using command:
+```bash
+pip install -r requirements.txt
+```
+To run the interface:
+```bash
+./run_streamlit.sh
+```
+There are several environment variables defined in the `run_streamlit.sh` script. These variables control:
+
+- **PORT**: The port on which the Streamlit UI will run (default is `8501`).
+- **GEMINI_API_KEY**: Your API key for accessing Google Gemini services.
+- **CROPPED_IMAGE_DIR**: The directory where cropped detection images will be saved (default is `cropped_detections`).
+
+You can override the defaults by exporting variables or setting them inline when running the script. Example:
+
+```bash
+PORT=8502 GEMINI_API_KEY=your-api-key CROPPED_IMAGE_DIR=output ./run_streamlit.sh
+```
 
 ## Dataset
 
@@ -14,7 +52,7 @@ After applying data augmentations, the final dataset contains a total of **2,340
 - **90 test samples**
 
 
-## Part 1: Object Detection
+## Object Detection
 
 This contains several Jupyter notebooks supporting the training, evaluation, and testing of object detection models:
 
@@ -29,3 +67,6 @@ This contains several Jupyter notebooks supporting the training, evaluation, and
 
 - **`requirements.txt`**  
   Lists all **Python dependencies** required to run the notebooks.
+
+
+## VLM
