@@ -1,0 +1,3054 @@
+{
+  "HIL_E_floor_2_mp4-0045_jpg.rf.f32e7a0d7d06c249f2254212d6ca01e1.jpg": [
+    {
+      "bbox": [
+        3,
+        434,
+        125,
+        614
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        272,
+        596,
+        740,
+        933
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        429,
+        200,
+        697,
+        338
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        380,
+        382,
+        697,
+        562
+      ],
+      "label": "outer door"
+    }
+  ],
+  "HIL__f_floor_kitchen_meeting_room_mp4-0032_jpg.rf.ed635dbf841503f4110a8fe8d7b99924.jpg": [
+    {
+      "bbox": [
+        114,
+        0,
+        703,
+        450
+      ],
+      "label": "whiteboard"
+    },
+    {
+      "bbox": [
+        419,
+        485,
+        645,
+        901
+      ],
+      "label": "couch"
+    }
+  ],
+  "HIL_stairwell_mp4-0009_jpg.rf.06581ebc073a994222044035c5186b81.jpg": [
+    {
+      "bbox": [
+        553,
+        250,
+        995,
+        985
+      ],
+      "label": "stairs"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0063_jpg.rf.e6e59341d37328785eb1c97b48631fb8.jpg": [],
+  "HIL_stairwell_mp4-0062_jpg.rf.6041a243e1209d6bd95533b4394a727e.jpg": [
+    {
+      "bbox": [
+        308,
+        166,
+        721,
+        640
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        378,
+        617,
+        510,
+        711
+      ],
+      "label": "inner window"
+    },
+    {
+      "bbox": [
+        389,
+        729,
+        506,
+        785
+      ],
+      "label": "inner door"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0091_jpg.rf.657eaf8a1020c131b144263c2f4cfc27.jpg": [
+    {
+      "bbox": [
+        427,
+        345,
+        504,
+        440
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        540,
+        653,
+        577,
+        701
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        374,
+        785,
+        454,
+        896
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        478,
+        19,
+        534,
+        100
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        554,
+        785,
+        583,
+        823
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        535,
+        835,
+        711,
+        973
+      ],
+      "label": "display"
+    },
+    {
+      "bbox": [
+        599,
+        701,
+        707,
+        741
+      ],
+      "label": "inner door"
+    },
+    {
+      "bbox": [
+        496,
+        272,
+        613,
+        613
+      ],
+      "label": "grating"
+    }
+  ],
+  "HIL_stairwell_mp4-0048_jpg.rf.3baadf8f030745d8186194744289118f.jpg": [
+    {
+      "bbox": [
+        38,
+        0,
+        536,
+        500
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        404,
+        22,
+        998,
+        692
+      ],
+      "label": "stairs"
+    }
+  ],
+  "HIL__f_floor_kitchen_meeting_room_mp4-0016_jpg.rf.f233cc180b2b771cbbb445f5d169761b.jpg": [
+    {
+      "bbox": [
+        674,
+        102,
+        786,
+        219
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        527,
+        78,
+        674,
+        230
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        296,
+        159,
+        456,
+        295
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        271,
+        295,
+        430,
+        428
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        314,
+        0,
+        510,
+        130
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        228,
+        438,
+        408,
+        634
+      ],
+      "label": "objects"
+    }
+  ],
+  "HXE_B1_241205_mp4-0031_jpg.rf.a3cd72a4843a1aa35e6b0a4a3d0e5e35.jpg": [],
+  "HIL_E_floor_glass_2_vrs_mp4-0138_jpg.rf.6c8f689b7127df106d7d468f0881bc3e.jpg": [
+    {
+      "bbox": [
+        98,
+        714,
+        277,
+        874
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        473,
+        786,
+        630,
+        962
+      ],
+      "label": "sign"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0009_jpg.rf.e1a5b838ce7b0bdd94d08f20587e5874.jpg": [
+    {
+      "bbox": [
+        627,
+        0,
+        853,
+        217
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        527,
+        267,
+        796,
+        628
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        457,
+        612,
+        620,
+        833
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        431,
+        799,
+        525,
+        896
+      ],
+      "label": "objects"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0040_jpg.rf.aa797f19e78c196626fad9cfd0451fab.jpg": [
+    {
+      "bbox": [
+        130,
+        89,
+        613,
+        917
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        478,
+        398,
+        635,
+        567
+      ],
+      "label": "inner window"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0144_jpg.rf.9aa6f04d036815c7c8251a0490b5e207.jpg": [
+    {
+      "bbox": [
+        333,
+        597,
+        928,
+        972
+      ],
+      "label": "sign"
+    },
+    {
+      "bbox": [
+        434,
+        385,
+        480,
+        435
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        494,
+        450,
+        523,
+        482
+      ],
+      "label": "ceiling light"
+    }
+  ],
+  "HIL_stairwell_mp4-0003_jpg.rf.90c3c73e11026f67b32c7ff11db4411e.jpg": [],
+  "HIL_E_floor_2_mp4-0106_jpg.rf.7dc533cd22f57e86eb15af3a0fe060e7.jpg": [
+    {
+      "bbox": [
+        546,
+        381,
+        998,
+        499
+      ],
+      "label": "inner door"
+    },
+    {
+      "bbox": [
+        407,
+        629,
+        485,
+        730
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        578,
+        521,
+        853,
+        581
+      ],
+      "label": "inner door"
+    },
+    {
+      "bbox": [
+        579,
+        826,
+        723,
+        932
+      ],
+      "label": "inner door"
+    },
+    {
+      "bbox": [
+        539,
+        0,
+        747,
+        85
+      ],
+      "label": "objects"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0019_jpg.rf.ca059e9872078d3adf2a772795b68739.jpg": [
+    {
+      "bbox": [
+        422,
+        449,
+        533,
+        557
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        604,
+        450,
+        658,
+        501
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        563,
+        852,
+        616,
+        897
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        418,
+        852,
+        499,
+        931
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        576,
+        679,
+        627,
+        734
+      ],
+      "label": "ceiling light"
+    }
+  ],
+  "HXE_B2_241205_mp4-0033_jpg.rf.49eadb33ee990fc0213440ac64d5101d.jpg": [
+    {
+      "bbox": [
+        55,
+        326,
+        504,
+        567
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        47,
+        554,
+        497,
+        768
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        281,
+        574,
+        487,
+        781
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        422,
+        620,
+        636,
+        753
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        478,
+        36,
+        840,
+        466
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        485,
+        447,
+        772,
+        653
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        62,
+        87,
+        377,
+        285
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_stairwell_mp4-0037_jpg.rf.66d3d4e8a62acbee5d2c99faf8cc7659.jpg": [
+    {
+      "bbox": [
+        498,
+        238,
+        825,
+        789
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        722,
+        0,
+        999,
+        484
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        650,
+        736,
+        886,
+        908
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        508,
+        776,
+        555,
+        841
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        84,
+        81,
+        251,
+        214
+      ],
+      "label": "ceiling light"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0055_jpg.rf.43c35f4e13617170df635f510751e37f.jpg": [
+    {
+      "bbox": [
+        478,
+        532,
+        871,
+        993
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        469,
+        0,
+        740,
+        98
+      ],
+      "label": "inner door"
+    },
+    {
+      "bbox": [
+        542,
+        179,
+        652,
+        204
+      ],
+      "label": "cabinet"
+    },
+    {
+      "bbox": [
+        356,
+        731,
+        454,
+        784
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        370,
+        111,
+        432,
+        193
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        521,
+        117,
+        686,
+        168
+      ],
+      "label": "cabinet"
+    },
+    {
+      "bbox": [
+        351,
+        579,
+        675,
+        1000
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        340,
+        959,
+        443,
+        1000
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        536,
+        154,
+        669,
+        187
+      ],
+      "label": "cabinet"
+    }
+  ],
+  "HXE_C1_no_columns_241205_mp4-0000_jpg.rf.867cedfb309e56f84232a19c50581e27.jpg": [
+    {
+      "bbox": [
+        101,
+        519,
+        537,
+        785
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        91,
+        0,
+        255,
+        171
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        155,
+        644,
+        209,
+        703
+      ],
+      "label": "sign"
+    },
+    {
+      "bbox": [
+        381,
+        0,
+        595,
+        231
+      ],
+      "label": "heating"
+    }
+  ],
+  "HIL_E_Fllor_library_mp4-0030_jpg.rf.b972cef648548a964aabe25bb7154ceb.jpg": [
+    {
+      "bbox": [
+        337,
+        327,
+        473,
+        489
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        584,
+        91,
+        638,
+        175
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        645,
+        47,
+        676,
+        91
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        643,
+        152,
+        968,
+        852
+      ],
+      "label": "objects"
+    }
+  ],
+  "HIL_E_Fllor_library_mp4-0048_jpg.rf.ea23571e14defa503fc9a44b0d8dffb5.jpg": [
+    {
+      "bbox": [
+        423,
+        304,
+        923,
+        1000
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        283,
+        271,
+        370,
+        370
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        453,
+        129,
+        683,
+        193
+      ],
+      "label": "column"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0030_jpg.rf.603ecb178998a2e9f84bbcd55de2d52f.jpg": [
+    {
+      "bbox": [
+        98,
+        695,
+        294,
+        894
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        551,
+        251,
+        680,
+        349
+      ],
+      "label": "sign"
+    },
+    {
+      "bbox": [
+        630,
+        893,
+        711,
+        929
+      ],
+      "label": "sign"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0001_jpg.rf.dc8f252ca49934255ab5817646a910eb.jpg": [
+    {
+      "bbox": [
+        372,
+        215,
+        527,
+        308
+      ],
+      "label": "shelf"
+    },
+    {
+      "bbox": [
+        296,
+        215,
+        370,
+        299
+      ],
+      "label": "display"
+    },
+    {
+      "bbox": [
+        164,
+        677,
+        231,
+        773
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        227,
+        325,
+        282,
+        392
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        354,
+        768,
+        486,
+        790
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        382,
+        63,
+        494,
+        136
+      ],
+      "label": "outer door"
+    }
+  ],
+  "HXE_B1_241205_mp4-0000_jpg.rf.0ebc567567f3b7b6ffc6ff316bda0666.jpg": [
+    {
+      "bbox": [
+        222,
+        159,
+        498,
+        342
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        341,
+        154,
+        404,
+        185
+      ],
+      "label": "fire extinguisher"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0030_jpg.rf.533542bcf97ed751ab8c1f2242a87a65.jpg": [],
+  "HXE_C1_no_columns_241205_mp4-0138_jpg.rf.6810e2814adc567e415b404acdf9db4a.jpg": [
+    {
+      "bbox": [
+        276,
+        551,
+        471,
+        625
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        252,
+        930,
+        331,
+        994
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        199,
+        200,
+        267,
+        270
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0050_jpg.rf.4341587f41713061da0a8e84e5d23817.jpg": [
+    {
+      "bbox": [
+        237,
+        309,
+        941,
+        744
+      ],
+      "label": "inner door"
+    },
+    {
+      "bbox": [
+        230,
+        810,
+        356,
+        939
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        67,
+        0,
+        233,
+        133
+      ],
+      "label": "ceiling light"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0120_jpg.rf.963ff649045dde507b9568b69e4f8133.jpg": [
+    {
+      "bbox": [
+        116,
+        598,
+        182,
+        681
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        212,
+        581,
+        263,
+        621
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        435,
+        603,
+        495,
+        664
+      ],
+      "label": "fire extinguisher"
+    },
+    {
+      "bbox": [
+        0,
+        161,
+        685,
+        409
+      ],
+      "label": "column"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0069_jpg.rf.16e82d02fb3e004e2f5e1e32e411c93d.jpg": [
+    {
+      "bbox": [
+        103,
+        870,
+        175,
+        932
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        210,
+        545,
+        253,
+        593
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        365,
+        368,
+        388,
+        407
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        278,
+        478,
+        321,
+        540
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        232,
+        401,
+        510,
+        743
+      ],
+      "label": "inner window"
+    },
+    {
+      "bbox": [
+        287,
+        777,
+        514,
+        1000
+      ],
+      "label": "sign"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0064_jpg.rf.9d66232f234c17bce74016e8ca2eaf9f.jpg": [
+    {
+      "bbox": [
+        235,
+        233,
+        999,
+        929
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0103_jpg.rf.a7376aeb77fa314f23e1a2f7e269498c.jpg": [
+    {
+      "bbox": [
+        365,
+        36,
+        485,
+        224
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        234,
+        852,
+        353,
+        953
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        709,
+        372,
+        788,
+        476
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        805,
+        455,
+        841,
+        514
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        631,
+        715,
+        704,
+        824
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        743,
+        681,
+        790,
+        753
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        827,
+        201,
+        867,
+        264
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        808,
+        88,
+        848,
+        127
+      ],
+      "label": "ceiling light"
+    }
+  ],
+  "HIL_stairwell_mp4-0023_jpg.rf.10493424274293309aeee4fb82567c1d.jpg": [
+    {
+      "bbox": [
+        587,
+        510,
+        865,
+        832
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        349,
+        0,
+        731,
+        328
+      ],
+      "label": "window"
+    }
+  ],
+  "HXE_B2_241205_mp4-0055_jpg.rf.2b8f649c85a5fc642ce5f69eb60d1b9b.jpg": [
+    {
+      "bbox": [
+        338,
+        0,
+        578,
+        137
+      ],
+      "label": "bench"
+    },
+    {
+      "bbox": [
+        669,
+        145,
+        1000,
+        476
+      ],
+      "label": "cabinet"
+    },
+    {
+      "bbox": [
+        282,
+        394,
+        666,
+        696
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        310,
+        120,
+        652,
+        366
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        334,
+        0,
+        649,
+        134
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0063_jpg.rf.478ae5929898a28687222154b2a9db0c.jpg": [
+    {
+      "bbox": [
+        0,
+        402,
+        999,
+        999
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        0,
+        0,
+        999,
+        402
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0002_jpg.rf.a9113ecf73d7d24029f9a6c37ac637b2.jpg": [
+    {
+      "bbox": [
+        418,
+        753,
+        545,
+        863
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        626,
+        390,
+        685,
+        469
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        658,
+        574,
+        705,
+        688
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        521,
+        0,
+        589,
+        40
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        454,
+        204,
+        998,
+        413
+      ],
+      "label": "column"
+    },
+    {
+      "bbox": [
+        669,
+        200,
+        706,
+        236
+      ],
+      "label": "ceiling light"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0050_jpg.rf.35ca7ccca2f6e701b77a84f68c08061d.jpg": [
+    {
+      "bbox": [
+        317,
+        212,
+        523,
+        495
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        474,
+        215,
+        616,
+        614
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        275,
+        870,
+        328,
+        944
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        50,
+        810,
+        164,
+        933
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        0,
+        7,
+        898,
+        278
+      ],
+      "label": "column"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0017_jpg.rf.83b5302638c2064c1530b9101953f866.jpg": [
+    {
+      "bbox": [
+        278,
+        252,
+        678,
+        619
+      ],
+      "label": "inner door"
+    },
+    {
+      "bbox": [
+        276,
+        436,
+        682,
+        629
+      ],
+      "label": "inner door"
+    },
+    {
+      "bbox": [
+        131,
+        0,
+        772,
+        267
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0027_jpg.rf.0d9c6c9ad373d1dead0bd41bcb913d2a.jpg": [
+    {
+      "bbox": [
+        2,
+        311,
+        555,
+        431
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        3,
+        433,
+        545,
+        488
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        5,
+        487,
+        543,
+        542
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        8,
+        541,
+        545,
+        593
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        12,
+        589,
+        546,
+        638
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        16,
+        641,
+        547,
+        680
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        16,
+        677,
+        546,
+        715
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        22,
+        715,
+        546,
+        756
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        24,
+        753,
+        543,
+        792
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        30,
+        790,
+        538,
+        835
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        47,
+        887,
+        247,
+        917
+      ],
+      "label": "outer wall"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0108_jpg.rf.6bcb7745b74a90807939dbea5a23b523.jpg": [
+    {
+      "bbox": [
+        451,
+        380,
+        494,
+        449
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        233,
+        832,
+        312,
+        941
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        588,
+        217,
+        703,
+        239
+      ],
+      "label": "inner door"
+    },
+    {
+      "bbox": [
+        572,
+        428,
+        679,
+        501
+      ],
+      "label": "inner door"
+    },
+    {
+      "bbox": [
+        371,
+        815,
+        430,
+        886
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        415,
+        217,
+        685,
+        880
+      ],
+      "label": "outer wall"
+    },
+    {
+      "bbox": [
+        384,
+        0,
+        456,
+        57
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        498,
+        137,
+        534,
+        189
+      ],
+      "label": "sign"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0052_jpg.rf.bbf25d8181dec0ae153f5983f00547df.jpg": [
+    {
+      "bbox": [
+        43,
+        651,
+        509,
+        716
+      ],
+      "label": "column"
+    },
+    {
+      "bbox": [
+        21,
+        723,
+        597,
+        836
+      ],
+      "label": "column"
+    },
+    {
+      "bbox": [
+        0,
+        139,
+        563,
+        256
+      ],
+      "label": "column"
+    },
+    {
+      "bbox": [
+        173,
+        228,
+        460,
+        512
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        22,
+        351,
+        450,
+        653
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        121,
+        690,
+        493,
+        767
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        77,
+        794,
+        438,
+        874
+      ],
+      "label": "window"
+    }
+  ],
+  "STF_mp4-0018_jpg.rf.5da10336f6592c0369b0c231aa7d38ed.jpg": [
+    {
+      "bbox": [
+        482,
+        404,
+        569,
+        514
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        624,
+        606,
+        980,
+        982
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        920,
+        374,
+        989,
+        458
+      ],
+      "label": "objects"
+    }
+  ],
+  "HXE_B2_241205_mp4-0039_jpg.rf.d3ff32d46eb7a8ac0e1b52fe195972d7.jpg": [
+    {
+      "bbox": [
+        185,
+        47,
+        741,
+        186
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        123,
+        638,
+        301,
+        697
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        0,
+        297,
+        363,
+        543
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0097_jpg.rf.c06ef13d6d7d763549c0b8f77d4dc9b3.jpg": [
+    {
+      "bbox": [
+        200,
+        16,
+        350,
+        177
+      ],
+      "label": "sign"
+    },
+    {
+      "bbox": [
+        500,
+        478,
+        686,
+        624
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        518,
+        602,
+        713,
+        744
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        466,
+        261,
+        612,
+        376
+      ],
+      "label": "switch"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0061_jpg.rf.0e9a7dc83fa0cf1126af87c56736cb47.jpg": [
+    {
+      "bbox": [
+        551,
+        254,
+        756,
+        530
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        339,
+        467,
+        762,
+        998
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        0,
+        0,
+        311,
+        999
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        528,
+        598,
+        636,
+        629
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        535,
+        631,
+        638,
+        654
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        536,
+        656,
+        640,
+        678
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        534,
+        676,
+        636,
+        699
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        529,
+        465,
+        639,
+        535
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        527,
+        491,
+        633,
+        511
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        522,
+        511,
+        628,
+        535
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        536,
+        543,
+        639,
+        570
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        539,
+        571,
+        641,
+        599
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        532,
+        596,
+        635,
+        626
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        650,
+        465,
+        748,
+        535
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        651,
+        491,
+        745,
+        514
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        650,
+        507,
+        744,
+        538
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        653,
+        543,
+        741,
+        567
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        654,
+        565,
+        737,
+        592
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        655,
+        596,
+        736,
+        627
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        658,
+        629,
+        734,
+        654
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        656,
+        653,
+        732,
+        678
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        657,
+        678,
+        733,
+        703
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        649,
+        594,
+        731,
+        627
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0021_jpg.rf.b6f0f177935fd66a33c525096ac4b98c.jpg": [
+    {
+      "bbox": [
+        282,
+        0,
+        747,
+        166
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        574,
+        416,
+        740,
+        579
+      ],
+      "label": "sink"
+    },
+    {
+      "bbox": [
+        303,
+        736,
+        863,
+        1000
+      ],
+      "label": "shelf"
+    },
+    {
+      "bbox": [
+        88,
+        822,
+        359,
+        991
+      ],
+      "label": "display"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0040_jpg.rf.072a01f0e9796aed2f5da561d78b0516.jpg": [
+    {
+      "bbox": [
+        896,
+        629,
+        983,
+        689
+      ],
+      "label": "objects"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0068_jpg.rf.a23d4c7cf48ff942411b9e87d44557a0.jpg": [
+    {
+      "bbox": [
+        289,
+        0,
+        521,
+        231
+      ],
+      "label": "sign"
+    },
+    {
+      "bbox": [
+        314,
+        640,
+        411,
+        764
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        484,
+        612,
+        520,
+        664
+      ],
+      "label": "ceiling light"
+    }
+  ],
+  "HXE_B1_241205_mp4-0002_jpg.rf.693e1e353faa95692711d518b353f886.jpg": [
+    {
+      "bbox": [
+        762,
+        282,
+        1000,
+        513
+      ],
+      "label": "inner door"
+    },
+    {
+      "bbox": [
+        470,
+        0,
+        697,
+        189
+      ],
+      "label": "inner window"
+    },
+    {
+      "bbox": [
+        408,
+        34,
+        580,
+        294
+      ],
+      "label": "ceiling light"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0000_jpg.rf.c1c74c496ba6837cded8ee19d11d8b70.jpg": [
+    {
+      "bbox": [
+        0,
+        0,
+        812,
+        917
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0003_jpg.rf.98353383ea1232b92349887e49ce3fa5.jpg": [],
+  "HXE_B1_241205_mp4-0009_jpg.rf.a769c67728e6971f7f8e1198fd250eeb.jpg": [
+    {
+      "bbox": [
+        254,
+        122,
+        406,
+        285
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        301,
+        0,
+        536,
+        178
+      ],
+      "label": "objects"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0020_jpg.rf.a3d1351b83e7750114f84e2ce5942592.jpg": [
+    {
+      "bbox": [
+        168,
+        591,
+        425,
+        823
+      ],
+      "label": "display"
+    },
+    {
+      "bbox": [
+        377,
+        540,
+        947,
+        830
+      ],
+      "label": "shelf"
+    },
+    {
+      "bbox": [
+        397,
+        789,
+        752,
+        957
+      ],
+      "label": "shelf"
+    },
+    {
+      "bbox": [
+        573,
+        190,
+        820,
+        371
+      ],
+      "label": "sink"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0058_jpg.rf.5947598d3c9cb0e2d5bcbb1dc9a883cd.jpg": [
+    {
+      "bbox": [
+        192,
+        559,
+        614,
+        835
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0071_jpg.rf.2e273eef4b2b6545fbb39857b23121d7.jpg": [
+    {
+      "bbox": [
+        708,
+        474,
+        747,
+        488
+      ],
+      "label": "sign"
+    },
+    {
+      "bbox": [
+        667,
+        538,
+        680,
+        548
+      ],
+      "label": "fire extinguisher"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0084_jpg.rf.4bc86bacf084c6ad682c1a0b39c9e135.jpg": [
+    {
+      "bbox": [
+        851,
+        643,
+        953,
+        704
+      ],
+      "label": "PC"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0123_jpg.rf.5809c62b64bae5bddcd17ba22cf2f4f0.jpg": [
+    {
+      "bbox": [
+        447,
+        70,
+        682,
+        519
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        532,
+        0,
+        1000,
+        1000
+      ],
+      "label": "stairs"
+    }
+  ],
+  "HXE_B1_241205_mp4-0072_jpg.rf.4becd9f3b43a150d5c4d783dd660d010.jpg": [
+    {
+      "bbox": [
+        163,
+        94,
+        265,
+        278
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        530,
+        408,
+        952,
+        992
+      ],
+      "label": "objects"
+    }
+  ],
+  "HXE_C1_no_columns_241205_mp4-0123_jpg.rf.cd9a037f2ad503bfd3f905c213e120e7.jpg": [
+    {
+      "bbox": [
+        37,
+        618,
+        298,
+        745
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        411,
+        235,
+        771,
+        787
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0169_jpg.rf.7132342834c4ddcb82f425502a1aa4b7.jpg": [
+    {
+      "bbox": [
+        214,
+        774,
+        648,
+        999
+      ],
+      "label": "window"
+    }
+  ],
+  "STF_mp4-0014_jpg.rf.d9cdf69df3ef721577507fcde787e91f.jpg": [
+    {
+      "bbox": [
+        355,
+        889,
+        582,
+        942
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        354,
+        746,
+        583,
+        897
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        386,
+        628,
+        504,
+        741
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        397,
+        536,
+        474,
+        627
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_stairwell_mp4-0016_jpg.rf.ba538e7fa01f5bca2bd8c179e3f69b59.jpg": [
+    {
+      "bbox": [
+        0,
+        0,
+        999,
+        999
+      ],
+      "label": "stairs"
+    }
+  ],
+  "HIL_stairwell_mp4-0020_jpg.rf.5b10fbaf67dc1c0b4902dae15d568212.jpg": [
+    {
+      "bbox": [
+        553,
+        0,
+        996,
+        567
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        645,
+        670,
+        812,
+        757
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        642,
+        745,
+        795,
+        875
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        630,
+        868,
+        783,
+        946
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        242,
+        53,
+        303,
+        120
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        296,
+        200,
+        359,
+        278
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        439,
+        178,
+        472,
+        216
+      ],
+      "label": "ceiling light"
+    }
+  ],
+  "HXE_B1_241205_mp4-0015_jpg.rf.244db9284c53bbdf6b66274b009f3bde.jpg": [
+    {
+      "bbox": [
+        635,
+        466,
+        855,
+        646
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        757,
+        439,
+        807,
+        458
+      ],
+      "label": "fire extinguisher"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0085_jpg.rf.37472cd11f2797ed12a54bb68446af33.jpg": [],
+  "HIL_E_floor_2_mp4-0026_jpg.rf.28797c0707720ac669500ecda611e742.jpg": [
+    {
+      "bbox": [
+        659,
+        458,
+        857,
+        954
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        532,
+        0,
+        999,
+        554
+      ],
+      "label": "display"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0134_jpg.rf.398989e34745190e076c750d5654fb69.jpg": [
+    {
+      "bbox": [
+        60,
+        12,
+        999,
+        794
+      ],
+      "label": "outer wall"
+    },
+    {
+      "bbox": [
+        286,
+        825,
+        367,
+        933
+      ],
+      "label": "sign"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0026_jpg.rf.172ae24fe7fccfc69156dac850a18b7b.jpg": [
+    {
+      "bbox": [
+        20,
+        140,
+        218,
+        367
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        294,
+        759,
+        401,
+        894
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        434,
+        187,
+        520,
+        311
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        533,
+        226,
+        583,
+        289
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        561,
+        526,
+        609,
+        564
+      ],
+      "label": "ceiling light"
+    }
+  ],
+  "HXE_B1_241205_mp4-0043_jpg.rf.1e4cd758f31b62e6d605d224fec98369.jpg": [
+    {
+      "bbox": [
+        691,
+        595,
+        1000,
+        905
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        591,
+        68,
+        683,
+        151
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        652,
+        691,
+        715,
+        775
+      ],
+      "label": "sign"
+    },
+    {
+      "bbox": [
+        433,
+        551,
+        569,
+        789
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        555,
+        221,
+        637,
+        336
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0092_jpg.rf.73ff8756620d4c41987aacbef858c9e5.jpg": [
+    {
+      "bbox": [
+        419,
+        63,
+        727,
+        324
+      ],
+      "label": "inner door"
+    },
+    {
+      "bbox": [
+        368,
+        275,
+        751,
+        482
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        528,
+        199,
+        550,
+        223
+      ],
+      "label": "PC"
+    }
+  ],
+  "HIL_stairwell_mp4-0018_jpg.rf.7c9991379b8bbcd3bd7689df0418a35a.jpg": [
+    {
+      "bbox": [
+        51,
+        191,
+        295,
+        405
+      ],
+      "label": "stairs"
+    },
+    {
+      "bbox": [
+        229,
+        31,
+        775,
+        997
+      ],
+      "label": "stairs"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0016_jpg.rf.eaa60bbca4f30f9f987853690f100e4d.jpg": [
+    {
+      "bbox": [
+        514,
+        189,
+        865,
+        509
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        553,
+        44,
+        898,
+        372
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0078_jpg.rf.89cd057eaad452c10be735a64220c4d9.jpg": [
+    {
+      "bbox": [
+        515,
+        733,
+        605,
+        782
+      ],
+      "label": "sign"
+    },
+    {
+      "bbox": [
+        548,
+        0,
+        607,
+        309
+      ],
+      "label": "sign"
+    },
+    {
+      "bbox": [
+        578,
+        410,
+        607,
+        632
+      ],
+      "label": "sign"
+    },
+    {
+      "bbox": [
+        586,
+        632,
+        603,
+        648
+      ],
+      "label": "sign"
+    },
+    {
+      "bbox": [
+        584,
+        386,
+        605,
+        410
+      ],
+      "label": "sign"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0094_jpg.rf.3edddc0f49e127cd9b8707d0688cce7c.jpg": [
+    {
+      "bbox": [
+        480,
+        352,
+        773,
+        675
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        411,
+        0,
+        498,
+        60
+      ],
+      "label": "display"
+    },
+    {
+      "bbox": [
+        194,
+        761,
+        333,
+        917
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        294,
+        0,
+        354,
+        70
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        442,
+        391,
+        494,
+        464
+      ],
+      "label": "ceiling light"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0115_jpg.rf.ea8b90a824e4169ff5e6c010173d8f5c.jpg": [
+    {
+      "bbox": [
+        253,
+        345,
+        676,
+        630
+      ],
+      "label": "inner door"
+    },
+    {
+      "bbox": [
+        255,
+        703,
+        627,
+        825
+      ],
+      "label": "inner door"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0058_jpg.rf.6e55c56f5215bb495f782c1e9abf3a0f.jpg": [],
+  "HIL_E_floor_4_mp4-0086_jpg.rf.75b8319fba108643f0d3264924e7548c.jpg": [
+    {
+      "bbox": [
+        14,
+        414,
+        161,
+        585
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        504,
+        460,
+        565,
+        525
+      ],
+      "label": "clock"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0044_jpg.rf.5a73b43bfd2639fe185e91278fdee36f.jpg": [
+    {
+      "bbox": [
+        115,
+        547,
+        293,
+        731
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        388,
+        813,
+        475,
+        928
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        490,
+        906,
+        535,
+        953
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        385,
+        0,
+        1000,
+        921
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        531,
+        0,
+        1000,
+        460
+      ],
+      "label": "inner door"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0003_jpg.rf.13953d07ed38a50f0d2810ec9e8ee56d.jpg": [
+    {
+      "bbox": [
+        592,
+        96,
+        672,
+        200
+      ],
+      "label": "display"
+    },
+    {
+      "bbox": [
+        498,
+        685,
+        560,
+        785
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        538,
+        268,
+        586,
+        348
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        486,
+        934,
+        589,
+        1000
+      ],
+      "label": "sign"
+    },
+    {
+      "bbox": [
+        681,
+        47,
+        851,
+        133
+      ],
+      "label": "shelf"
+    },
+    {
+      "bbox": [
+        704,
+        732,
+        859,
+        769
+      ],
+      "label": "inner door"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0095_jpg.rf.d67fdf850be79391d8df4f811908eeaf.jpg": [
+    {
+      "bbox": [
+        379,
+        123,
+        502,
+        265
+      ],
+      "label": "sign"
+    },
+    {
+      "bbox": [
+        158,
+        203,
+        293,
+        347
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        383,
+        50,
+        422,
+        106
+      ],
+      "label": "ceiling light"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0077_jpg.rf.66646622ba5163fd2242fc0ab09aafa0.jpg": [
+    {
+      "bbox": [
+        278,
+        354,
+        659,
+        997
+      ],
+      "label": "objects"
+    },
+    {
+      "bbox": [
+        265,
+        0,
+        630,
+        304
+      ],
+      "label": "window"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0056_jpg.rf.9ce29a76a54693b1ca9091e27b027fdc.jpg": [],
+  "HIL_E_Fllor_library_mp4-0028_jpg.rf.4e7b0df3a582d85c5598a523489234f6.jpg": [
+    {
+      "bbox": [
+        65,
+        120,
+        782,
+        1000
+      ],
+      "label": "objects"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0132_jpg.rf.81075aa390bbf5e84744b5802408086b.jpg": [
+    {
+      "bbox": [
+        174,
+        506,
+        232,
+        571
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        184,
+        731,
+        598,
+        961
+      ],
+      "label": "display"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0032_jpg.rf.2576976c4aa55e9157d6799e61ab6bb6.jpg": [
+    {
+      "bbox": [
+        493,
+        0,
+        968,
+        302
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        497,
+        244,
+        968,
+        529
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        536,
+        529,
+        951,
+        953
+      ],
+      "label": "window"
+    },
+    {
+      "bbox": [
+        400,
+        283,
+        1000,
+        491
+      ],
+      "label": "column"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0033_jpg.rf.fd2f524862ebcb356b72c76ad7650cc0.jpg": [
+    {
+      "bbox": [
+        324,
+        200,
+        441,
+        340
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        501,
+        81,
+        548,
+        138
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        469,
+        703,
+        940,
+        993
+      ],
+      "label": "partition"
+    },
+    {
+      "bbox": [
+        533,
+        556,
+        992,
+        744
+      ],
+      "label": "partition"
+    },
+    {
+      "bbox": [
+        570,
+        386,
+        992,
+        563
+      ],
+      "label": "partition"
+    },
+    {
+      "bbox": [
+        614,
+        212,
+        910,
+        327
+      ],
+      "label": "partition"
+    }
+  ],
+  "HIL_E_floor_glass_2_vrs_mp4-0017_jpg.rf.cbf768a806e85ffdc30a60cf2c518f12.jpg": [
+    {
+      "bbox": [
+        194,
+        462,
+        238,
+        523
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        247,
+        813,
+        283,
+        866
+      ],
+      "label": "ceiling light"
+    }
+  ],
+  "HIL_E_floor_2_mp4-0005_jpg.rf.89ff4d42463e6c1ba741ddca1f89839c.jpg": [
+    {
+      "bbox": [
+        183,
+        327,
+        264,
+        445
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        425,
+        86,
+        690,
+        264
+      ],
+      "label": "shelf"
+    },
+    {
+      "bbox": [
+        314,
+        117,
+        435,
+        251
+      ],
+      "label": "display"
+    },
+    {
+      "bbox": [
+        171,
+        895,
+        236,
+        963
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        320,
+        28,
+        372,
+        92
+      ],
+      "label": "ceiling light"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0081_jpg.rf.4a0cfb6d98138e22c14c701ec4e58f88.jpg": [
+    {
+      "bbox": [
+        367,
+        513,
+        452,
+        627
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        521,
+        592,
+        554,
+        642
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        512,
+        916,
+        539,
+        964
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        469,
+        851,
+        506,
+        917
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        542,
+        766,
+        569,
+        808
+      ],
+      "label": "ceiling light"
+    },
+    {
+      "bbox": [
+        556,
+        0,
+        960,
+        438
+      ],
+      "label": "objects"
+    }
+  ],
+  "HIL_E_floor_4_mp4-0133_jpg.rf.ae2803fecb85dcaa60b618b51c8178db.jpg": [
+    {
+      "bbox": [
+        69,
+        209,
+        399,
+        501
+      ],
+      "label": "outer door"
+    },
+    {
+      "bbox": [
+        177,
+        0,
+        615,
+        278
+      ],
+      "label": "elevator"
+    },
+    {
+      "bbox": [
+        0,
+        500,
+        317,
+        604
+      ],
+      "label": "column"
+    }
+  ]
+}
