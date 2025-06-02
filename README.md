@@ -74,4 +74,7 @@ This contains several Jupyter notebooks supporting the training, evaluation, and
   **`save_frames_from_video.ipynb`** 
   This script will generate frames images from a video.
 
+## Condition Classification
+- **`condition_classification.ipynb`**
+  Trains CNN model (ResNet) and Vision Transformer model (ViT) by 3-fold on augmented customized dataset.
 ## VLM
