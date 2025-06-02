@@ -65,6 +65,12 @@ This contains several Jupyter notebooks supporting the training, evaluation, and
 - **`test_demo.ipynb`**  
   Runs **inference on sample test images**, displays tables and predicted bounding boxes with label.
 
+- **`gemini_detection.ipynb`**  
+  Get Gemini-2.0-Flash result for object detection task on validation set.
+
+- **`gemini_detection_reeval.ipynb`**  
+  Re-evaluate Gemini-2.0-Flash result after correcting prompt format and unnormalize. Recalculate metrics of Gemini-2.0-Flash for object detection task on validation set.
+  
   **`save_frames_from_video.ipynb`** 
   This script will generate frames images from a video.
 
