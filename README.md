@@ -40,7 +40,7 @@ PORT=8502 GEMINI_API_KEY=your-api-key CROPPED_IMAGE_DIR=output ./run_streamlit.s
 
 ## Dataset
 
-Dataset used in this project can be downloaded from the Hugging Face Hub:
+Detection dataset used in this project can be downloaded from the Hugging Face Hub:
 
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-Dataset-orange?logo=huggingface)](https://huggingface.co/datasets/shutingmi/aic_project4_building_elements)
 
@@ -50,6 +50,8 @@ After applying data augmentations, the final dataset contains a total of **2,340
 - **2,160 augmented training samples**
 - **90 validation samples**
 - **90 test samples**
+
+Condition dataset can be found in `data/condition_data.csv`.
 
 
 ## Object Detection
@@ -75,6 +77,10 @@ This contains several Jupyter notebooks supporting the training, evaluation, and
   This script will generate frames images from a video.
 
 ## Condition Classification
-- **`condition_classification.ipynb`**
-  Trains CNN model (ResNet) and Vision Transformer model (ViT) by 3-fold on augmented customized dataset.
-## VLM
+- **`condition_classification_small.ipynb`**
+  Train and test CNN model (ResNet) and Vision Transformer (ViT) on our condition dataset.
+- **`condition_classification_gemini.ipynb`**
+  Test Gemini (w/ few-shot demonstrations) on our condition dataset.
+- **`condition_classification_smolvlm.ipynb`**
+  Fine-tune and test SmolVLM on our condition dataset.
+
