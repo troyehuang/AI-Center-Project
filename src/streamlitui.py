@@ -79,8 +79,12 @@ def get_local_ip():
 # --------------------------------------------------------
 
 
-torch.cuda.empty_cache()
-torch.cuda.ipc_collect()
+if torch.cuda.is_available():
+    try:
+        torch.cuda.empty_cache()
+        torch.cuda.ipc_collect()
+    except Exception:
+        pass  
 
 if "form_submitted" not in st.session_state:
     st.session_state.form_submitted = False
