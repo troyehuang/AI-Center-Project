@@ -18,7 +18,15 @@ In the case of Gemini, users can also upload a demonstration Excel file to help 
 
 ## How to run
 
-After install all requirements using command:
+You can create a new conda environment using:
+```bash
+conda create --name environment_name
+```
+And activate the environment:
+```bash
+conda activate environment_name
+```
+Then install all requirements using command:
 ```bash
 pip install -r requirements.txt
 ```
