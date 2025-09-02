@@ -1,4 +1,5 @@
 #!/bin/bash
+export PATH=$PATH:~/.local/bin
 
 # Default port if none provided
 export PORT=${PORT:-8501}

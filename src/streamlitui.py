@@ -23,6 +23,12 @@ import os
 MAX_WIDTH = 100
 MAX_HEIGHT = 100
 
+# Patch cv2 to avoid imshow-related errors in headless environments
+if not hasattr(cv2, 'imshow'):
+    cv2.imshow = lambda *args, **kwargs: None
+    cv2.waitKey = lambda *args, **kwargs: 0
+    cv2.destroyAllWindows = lambda *args, **kwargs: None
+
 
 # Function to fill the form with editable rows
 def filling_form(result_df, editable_rows):

@@ -9,10 +9,17 @@ DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 # Load model and processor
 model_id = "Shunchang/SmolVLM-Instruct-condition"
 processor = AutoProcessor.from_pretrained("HuggingFaceTB/SmolVLM-Instruct")
+# Load config and force attention type
+from transformers import AutoConfig
+
+config = AutoConfig.from_pretrained("HuggingFaceTB/SmolVLM-Instruct")
+config.attn_implementation = "eager"
+
+# Load model with modified config
 model = Idefics3ForConditionalGeneration.from_pretrained(
-    model_id,
+    "HuggingFaceTB/SmolVLM-Instruct",
+    config=config,
     torch_dtype=torch.bfloat16,
-    _attn_implementation="flash_attention_2",
 ).to(DEVICE)
 
 # Freeze vision encoder if desired
