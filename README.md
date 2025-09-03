@@ -20,11 +20,15 @@ In the case of Gemini, users can also upload a demonstration Excel file to help 
 
 You can create a new conda environment using:
 ```bash
-conda create --name environment_name
+conda create --name environment_name python=3.11
 ```
 And activate the environment:
 ```bash
 conda activate environment_name
+```
+We use pyTorch cu124, you can install using:
+```bash
+pip install --index-url https://download.pytorch.org/whl/cu124 torch torchvision torchaudio
 ```
 Then install all requirements using command:
 ```bash
