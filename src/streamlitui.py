@@ -118,7 +118,10 @@ if "demostration_file" not in st.session_state:
     st.session_state.demostration_file = None
 if "last_enabled_editing" not in st.session_state:
     st.session_state.last_enabled_editing = False
-  
+
+st.session_state.setdefault("num_new_rows", 0)  # to track number of new rows added
+st.session_state.setdefault("all_rows", None)  # to store all rows including new ones
+
 st.set_page_config(layout="wide")
             
 st.title("Reused material detector")
@@ -186,25 +189,30 @@ if (vlm_model_choice == "GEMINI" and use_demos == "Yes" and uploaded_file is not
         st.session_state.last_uploaded_file = st.session_state.uploaded_file
         st.session_state.form_submitted = False
         st.session_state.excel_output = None
+        st.session_state.num_new_rows = 0 
     if confidence_val != st.session_state.confidence_val:
         st.session_state.last_uploaded_file = st.session_state.uploaded_file
         st.session_state.form_submitted = False
         st.session_state.excel_output = None
+        st.session_state.num_new_rows = 0 
         st.session_state.confidence_val = confidence_val
     if objdet_model_choice != st.session_state.object_detection_model:
         st.session_state.last_uploaded_file = st.session_state.uploaded_file
         st.session_state.form_submitted = False
         st.session_state.excel_output = None  
+        st.session_state.num_new_rows = 0 
         st.session_state.object_detection_model = objdet_model_choice
     if vlm_model_choice != st.session_state.vlm_model:
         st.session_state.last_uploaded_file = st.session_state.uploaded_file
         st.session_state.form_submitted = False
         st.session_state.excel_output = None  
+        st.session_state.num_new_rows = 0 
         st.session_state.vlm_model = vlm_model_choice
     if vlm_model_choice == "GEMINI" and use_demos != st.session_state.gemini_usedemos:
         st.session_state.last_uploaded_file = st.session_state.uploaded_file
         st.session_state.form_submitted = False
-        st.session_state.excel_output = None  
+        st.session_state.excel_output = None 
+        st.session_state.num_new_rows = 0  
         st.session_state.gemini_usedemos = use_demos
     if st.session_state.enable_editing != st.session_state.last_enabled_editing:
         st.session_state.last_enabled_editing = st.session_state.enable_editing
@@ -213,11 +221,13 @@ if (vlm_model_choice == "GEMINI" and use_demos == "Yes" and uploaded_file is not
         st.session_state.last_uploaded_file = st.session_state.uploaded_file
         st.session_state.form_submitted = False
         st.session_state.excel_output = None  
+        st.session_state.num_new_rows = 0 
         st.session_state.extracting_frames_rate = st.session_state.last_extracting_frames_rate
     if st.session_state.demostration_file != demostration_file:
         st.session_state.last_uploaded_file = st.session_state.uploaded_file
         st.session_state.form_submitted = False
-        st.session_state.excel_output = None  
+        st.session_state.excel_output = None 
+        st.session_state.num_new_rows = 0 
         st.session_state.demostration_file = demostration_file
         
 
@@ -346,6 +356,7 @@ if (vlm_model_choice == "GEMINI" and use_demos == "Yes" and uploaded_file is not
                 
                 st.session_state.result_df = result_df
                 st.session_state.result_img = result_img
+                st.session_state.all_rows = result_df.to_dict('records')
 
         if st.session_state.result_df is not None and st.session_state.result_img is not None:
             result_df = st.session_state.result_df
@@ -377,15 +388,24 @@ if (vlm_model_choice == "GEMINI" and use_demos == "Yes" and uploaded_file is not
             header_cols[6].write("**Material**")
             header_cols[7].write("**Condition**")
 
+            # Add new line button
+            if st.session_state.enable_editing:
+                add_cols = st.columns([1, 6])
+                if add_cols[0].button("Add New Line", key="add_new_line_btn"):
+                    st.session_state.num_new_rows += 1
+                    st.rerun()  # show the new blank row immediately
+                    
+
             editable_rows = []
+            
             if enable_editing and edit_result:
                 with st.form("edit_form"):
-                    for idx, row in result_df.iterrows():
+                    for idx, row in enumerate(st.session_state.all_rows):
                         cols = st.columns([2, 2, 2, 2, 2, 2, 2, 2])
                         new_class_label = cols[1].text_area(f"Class_Label_{idx}", value=row["Class Label"], height=70, label_visibility="collapsed")
                         new_ebkp_code = cols[2].text_area(f"EBKP_Code_{idx}", value=row["EBKP Code"], height=70, label_visibility="collapsed")
-                        cols[3].write(row['Confidence'])
-                        new_count = cols[4].text_area(f"Count_{idx}", value=int(row["Count of this Class in Image"]), height=70, label_visibility="collapsed")
+                        new_confidence = cols[3].text_area(f"Confidence_{idx}", value=row["Confidence"], height=70, label_visibility="collapsed")
+                        new_count = cols[4].text_area(f"Count_{idx}", value=row["Count of this Class in Image"], height=70, label_visibility="collapsed")
                         new_description = cols[5].text_area(f"Description_{idx}", value=row["Description"], height=70, label_visibility="collapsed")
                         new_material = cols[6].text_area(f"Material_{idx}", value=row["Material"], height=70, label_visibility="collapsed")
                         new_condition = cols[7].text_area(f"Condition_{idx}", value=row["Condition"], height=70, label_visibility="collapsed")
@@ -393,36 +413,98 @@ if (vlm_model_choice == "GEMINI" and use_demos == "Yes" and uploaded_file is not
                             img = Image.open(row['Cropped Image'])
                             cols[0].image(img, width=80)
                         except Exception:
-                            cols[0].write("Image not found")
+                            cols[0].write("No image")
                         
                         # Store the modified row
                         editable_rows.append({
                             "Cropped Image": row["Cropped Image"],
                             "Class Label": new_class_label,
                             "EBKP Code": new_ebkp_code,
-                            "Confidence": row["Confidence"],
+                            "Confidence": new_confidence,
                             "Count of this Class in Image": new_count,
                             "Description": new_description,
                             "Material": new_material,
                             "Condition": new_condition
                         })
-                    st.session_state.form_submitted = st.form_submit_button("Submit Edits")
-                
+                    
+                    
+                    # Now add blank rows for new entries
+                    for i in range(st.session_state.num_new_rows):
+                        cols = st.columns([2, 2, 2, 2, 2, 2, 2, 2])
+                        # cols[0].write("No Image")
+
+                        # Image upload for this row
+                        uploaded_img = cols[0].file_uploader(
+                            f"Upload Image {i+1}",
+                            type=["jpg", "jpeg", "png"],
+                            key=f"img_upload_{i}",
+                            label_visibility="collapsed"
+                        )
+                        
+                        img_path = ""
+                        if uploaded_img is not None:
+                            # Save uploaded file to a temporary folder so we can reuse path later
+                            temp_dir = os.environ.get("CROPPED_IMAGE_DIR")
+                            os.makedirs(temp_dir, exist_ok=True)
+                            img_path = os.path.join(temp_dir, f"new_row_{i}_{uploaded_img.name}")
+                            with open(img_path, "wb") as f:
+                                f.write(uploaded_img.getbuffer())
+
+                            # Show preview
+                            cols[0].image(img_path, width=80)                        
+                        
+                        m_class = cols[1].text_area(f"m_class_{i}", "", height=70, label_visibility="collapsed")
+                        m_ebkp  = cols[2].text_area(f"m_ebkp_{i}",  "", height=70, label_visibility="collapsed")
+                        m_conf  = cols[3].text_area(f"m_conf_{i}",  "", height=70, label_visibility="collapsed")
+                        m_cnt   = cols[4].text_area(f"m_cnt_{i}",   "", height=70, label_visibility="collapsed")
+                        m_desc  = cols[5].text_area(f"m_desc_{i}",  "", height=70, label_visibility="collapsed")
+                        m_mat   = cols[6].text_area(f"m_mat_{i}",   "", height=70, label_visibility="collapsed")
+                        m_cond  = cols[7].text_area(f"m_cond_{i}",  "", height=70, label_visibility="collapsed")
+
+                        editable_rows.append({
+                            "Cropped Image": img_path,
+                            "Class Label": m_class,
+                            "EBKP Code": m_ebkp,
+                            "Confidence": m_conf,
+                            "Count of this Class in Image": m_cnt,
+                            "Description": m_desc,
+                            "Material": m_mat,
+                            "Condition": m_cond
+                        })
+                    if st.form_submit_button("Submit Edits"):
+                        st.session_state.all_rows = editable_rows.copy()   # save full table   
+                        st.session_state.form_submitted = True
+                        st.session_state.num_new_rows = 0  # reset new rows count
+                        st.rerun()     
+                    
             else:
-                for idx, row in result_df.iterrows():
+                for idx, row in enumerate(st.session_state.all_rows):
                     cols = st.columns([2, 2, 2, 2, 2, 2, 2, 2])
                     cols[1].write(row['Class Label'])
                     cols[2].write(row['EBKP Code'])
                     cols[3].write(row['Confidence'])
-                    cols[4].write(f"{int(row['Count of this Class in Image'])}")
+                    if isinstance(row['Count of this Class in Image'], float):
+                        count_image = int(row['Count of this Class in Image'])
+                    else:
+                        count_image = row['Count of this Class in Image']
+                    cols[4].write(count_image)
                     cols[5].write(row['Description'])
                     cols[6].write(row['Material'])
                     cols[7].write(row['Condition'])
-                    try:
-                        img = Image.open(row['Cropped Image'])
-                        cols[0].image(img, width=80)
-                    except Exception:
-                        cols[0].write("Image not found")
+                    img_path = row.get("Cropped Image", "")
+                    if img_path:
+                        try:
+                            img = Image.open(img_path)
+                            cols[0].image(img, width=80)
+                        except Exception:
+                            cols[0].write("Image not found")
+                    else:
+                        cols[0].write("No Image")
+                    # try:
+                    #     img = Image.open(row['Cropped Image'])
+                    #     cols[0].image(img, width=80)
+                    # except Exception:
+                    #     cols[0].write("Image not found")
                     
                     # Store the modified row
                     editable_rows.append({
@@ -435,6 +517,7 @@ if (vlm_model_choice == "GEMINI" and use_demos == "Yes" and uploaded_file is not
                         "Material": row["Material"],
                         "Condition": row["Condition"]
                     })
+
 
         # --------------------------------------------------------
         if uploadedfile_name.endswith(".mp4"):
@@ -464,30 +547,33 @@ if (vlm_model_choice == "GEMINI" and use_demos == "Yes" and uploaded_file is not
                     if r_idx > 1:  # Skip header row
                         try:
                             img_path = row[0]  # Assumes 'Cropped Image' is the first column
-                            img = XLImage(img_path)
-                            # Open image with PIL to get original size
-                            with Image.open(img_path) as pil_img:
-                                orig_width, orig_height = pil_img.size
+                            if img_path:
+                                img = XLImage(img_path)
+                                # Open image with PIL to get original size
+                                with Image.open(img_path) as pil_img:
+                                    orig_width, orig_height = pil_img.size
 
-                            scale_w = MAX_WIDTH / orig_width
-                            scale_h = MAX_HEIGHT / orig_height
-                            scale = min(1.0, scale_w, scale_h)  # prevent upscaling
+                                scale_w = MAX_WIDTH / orig_width
+                                scale_h = MAX_HEIGHT / orig_height
+                                scale = min(1.0, scale_w, scale_h)  # prevent upscaling
 
-                            # Optionally scale
-                            img.width = int(orig_width * scale)
-                            img.height = int(orig_height * scale)
+                                # Optionally scale
+                                img.width = int(orig_width * scale)
+                                img.height = int(orig_height * scale)
 
-                            row_index = ws.max_row
-                            img_cell = f"A{row_index}"
-                            ws[img_cell].value = None
-                            ws.add_image(img, img_cell)
+                                row_index = ws.max_row
+                                img_cell = f"A{row_index}"
+                                ws[img_cell].value = None
+                                ws.add_image(img, img_cell)
 
-                            # Set row height
-                            ws.row_dimensions[row_index].height = img.height * 0.75  # Excel uses points
+                                # Set row height
+                                ws.row_dimensions[row_index].height = img.height * 0.75  # Excel uses points
 
-                            # Set column width
-                            col_letter = get_column_letter(1)  # Column A
-                            ws.column_dimensions[col_letter].width = img.width * 0.25
+                                # Set column width
+                                col_letter = get_column_letter(1)  # Column A
+                                ws.column_dimensions[col_letter].width = img.width * 0.25
+                            else:
+                                ws.cell(row=r_idx, column=1).value = "No Image"
                         except Exception as e:
                             print(f"Could not embed image for row {r_idx}: {e}")
             
