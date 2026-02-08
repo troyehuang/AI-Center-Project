@@ -1,0 +1,327 @@
+{
+  "single_iou_0.5": {
+    "iou_thresh": 0.5,
+    "TP": 103,
+    "FP": 354,
+    "FN": 263,
+    "precision": 0.22538293216630198,
+    "recall": 0.2814207650273224,
+    "f1": 0.25030376670716886,
+    "per_class": {
+      "bench": {
+        "TP": 0,
+        "FP": 4,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "bin": {
+        "TP": 0,
+        "FP": 9,
+        "FN": 1,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "cabinet": {
+        "TP": 7,
+        "FP": 11,
+        "FN": 8,
+        "precision": 0.3888888888888889,
+        "recall": 0.4666666666666667
+      },
+      "ceiling light": {
+        "TP": 44,
+        "FP": 92,
+        "FN": 81,
+        "precision": 0.3235294117647059,
+        "recall": 0.352
+      },
+      "ceiling_light": {
+        "TP": 0,
+        "FP": 1,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "column": {
+        "TP": 8,
+        "FP": 22,
+        "FN": 15,
+        "precision": 0.26666666666666666,
+        "recall": 0.34782608695652173
+      },
+      "couch": {
+        "TP": 1,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "display": {
+        "TP": 3,
+        "FP": 22,
+        "FN": 2,
+        "precision": 0.12,
+        "recall": 0.6
+      },
+      "fire extinguisher": {
+        "TP": 0,
+        "FP": 6,
+        "FN": 3,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "fire_extinguisher": {
+        "TP": 0,
+        "FP": 1,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "grating": {
+        "TP": 0,
+        "FP": 15,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "hanger": {
+        "TP": 0,
+        "FP": 1,
+        "FN": 1,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "heating": {
+        "TP": 1,
+        "FP": 0,
+        "FN": 14,
+        "precision": 1.0,
+        "recall": 0.06666666666666667
+      },
+      "inner door": {
+        "TP": 8,
+        "FP": 38,
+        "FN": 18,
+        "precision": 0.17391304347826086,
+        "recall": 0.3076923076923077
+      },
+      "inner wall": {
+        "TP": 0,
+        "FP": 1,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "inner window": {
+        "TP": 0,
+        "FP": 13,
+        "FN": 3,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "kitchen": {
+        "TP": 0,
+        "FP": 2,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "ladder": {
+        "TP": 0,
+        "FP": 1,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "lamp": {
+        "TP": 0,
+        "FP": 1,
+        "FN": 2,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "mirror": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 3,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "outer door": {
+        "TP": 0,
+        "FP": 5,
+        "FN": 2,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "outer wall": {
+        "TP": 0,
+        "FP": 21,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "outer window": {
+        "TP": 0,
+        "FP": 1,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "outer_door": {
+        "TP": 0,
+        "FP": 4,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "outlet": {
+        "TP": 0,
+        "FP": 4,
+        "FN": 4,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "paper dispenser": {
+        "TP": 0,
+        "FP": 1,
+        "FN": 1,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "paper_dispenser": {
+        "TP": 0,
+        "FP": 1,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "partition": {
+        "TP": 0,
+        "FP": 5,
+        "FN": 2,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "shelf": {
+        "TP": 3,
+        "FP": 8,
+        "FN": 2,
+        "precision": 0.2727272727272727,
+        "recall": 0.6
+      },
+      "sign": {
+        "TP": 5,
+        "FP": 36,
+        "FN": 11,
+        "precision": 0.12195121951219512,
+        "recall": 0.3125
+      },
+      "sink": {
+        "TP": 1,
+        "FP": 1,
+        "FN": 1,
+        "precision": 0.5,
+        "recall": 0.5
+      },
+      "stairs": {
+        "TP": 9,
+        "FP": 8,
+        "FN": 12,
+        "precision": 0.5294117647058824,
+        "recall": 0.42857142857142855
+      },
+      "switch": {
+        "TP": 0,
+        "FP": 4,
+        "FN": 2,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "whiteboard": {
+        "TP": 2,
+        "FP": 0,
+        "FN": 6,
+        "precision": 1.0,
+        "recall": 0.25
+      },
+      "window": {
+        "TP": 11,
+        "FP": 14,
+        "FN": 69,
+        "precision": 0.44,
+        "recall": 0.1375
+      },
+      "window.": {
+        "TP": 0,
+        "FP": 1,
+        "FN": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "sweep": [
+    {
+      "iou": 0.5,
+      "precision": 0.22538293216630198,
+      "recall": 0.2814207650273224,
+      "f1": 0.25030376670716886
+    },
+    {
+      "iou": 0.55,
+      "precision": 0.2100656455142232,
+      "recall": 0.26229508196721313,
+      "f1": 0.23329283110571084
+    },
+    {
+      "iou": 0.6,
+      "precision": 0.18161925601750548,
+      "recall": 0.226775956284153,
+      "f1": 0.20170109356014582
+    },
+    {
+      "iou": 0.65,
+      "precision": 0.15098468271334792,
+      "recall": 0.1885245901639344,
+      "f1": 0.16767922235722965
+    },
+    {
+      "iou": 0.7,
+      "precision": 0.1137855579868709,
+      "recall": 0.14207650273224043,
+      "f1": 0.12636695018226002
+    },
+    {
+      "iou": 0.75,
+      "precision": 0.087527352297593,
+      "recall": 0.1092896174863388,
+      "f1": 0.09720534629404617
+    },
+    {
+      "iou": 0.8,
+      "precision": 0.05032822757111598,
+      "recall": 0.06284153005464481,
+      "f1": 0.055893074119076555
+    },
+    {
+      "iou": 0.85,
+      "precision": 0.030634573304157548,
+      "recall": 0.03825136612021858,
+      "f1": 0.034021871202916165
+    },
+    {
+      "iou": 0.8999999999999999,
+      "precision": 0.015317286652078774,
+      "recall": 0.01912568306010929,
+      "f1": 0.017010935601458083
+    },
+    {
+      "iou": 0.95,
+      "precision": 0.00437636761487965,
+      "recall": 0.00546448087431694,
+      "f1": 0.004860267314702309
+    }
+  ]
+}

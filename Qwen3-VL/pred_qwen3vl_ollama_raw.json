@@ -1,0 +1,588 @@
+{
+  "meta": {
+    "model": "qwen3-vl:latest",
+    "created_unix": 1770432118,
+    "total_images": 90
+  },
+  "raw_outputs": {
+    "HIL__f_floor_kitchen_meeting_room_mp4-0016_jpg.rf.f233cc180b2b771cbbb445f5d169761b.jpg": {
+      "raw_text": "[{\"bbox\":[0,0,998,830],\"label\":\"shelf\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770406257.0149908
+    },
+    "HIL__f_floor_kitchen_meeting_room_mp4-0032_jpg.rf.ed635dbf841503f4110a8fe8d7b99924.jpg": {
+      "raw_text": "[{\"bbox\": [0, 102, 458, 695], \"label\": \"whiteboard\"}, {\"bbox\": [146, 159, 188, 232], \"label\": \"outlet\"}, {\"bbox\": [493, 426, 896, 657], \"label\": \"couch\"}, {\"bbox\": [867, 404, 967, 573], \"label\": \"shelf\"}, {\"bbox\": [569, 172, 817, 352], \"label\": \"display\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770406304.009892
+    },
+    "HIL_E_Fllor_library_mp4-0028_jpg.rf.4e7b0df3a582d85c5598a523489234f6.jpg": {
+      "raw_text": "[{\"bbox\":[116,60,995,760],\"label\":\"cabinet\"},{\"bbox\":[0,0,998,750],\"label\":\"grating\"},{\"bbox\":[0,0,110,350],\"label\":\"sign\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770406353.1808913
+    },
+    "HIL_E_Fllor_library_mp4-0030_jpg.rf.b972cef648548a964aabe25bb7154ceb.jpg": {
+      "raw_text": "[\n  {\"bbox\": [0, 0, 998, 600], \"label\": \"grating\"},\n  {\"bbox\": [93, 566, 173, 626], \"label\": \"ceiling light\"},\n  {\"bbox\": [325, 323, 487, 469], \"label\": \"ceiling light\"},\n  {\"bbox\": [200, 554, 997, 998], \"label\": \"cabinet\"},\n  {\"bbox\": [75, 500, 175, 800], \"label\": \"sign\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770406489.0445375
+    },
+    "HIL_E_Fllor_library_mp4-0048_jpg.rf.ea23571e14defa503fc9a44b0d8dffb5.jpg": {
+      "raw_text": "[[0, 550, 760, 900], [140, 450, 200, 690], [275, 300, 365, 365], [283, 420, 325, 455], [350, 350, 820, 840], [300, 550, 330, 610], [520, 470, 545, 500], [75, 520, 110, 550]]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770406755.8572698
+    },
+    "HIL_E_floor_2_mp4-0001_jpg.rf.dc8f252ca49934255ab5817646a910eb.jpg": {
+      "raw_text": "[\n  {\"category\": \"ceiling light\", \"bbox\": [21, 337, 58, 364]},\n  {\"category\": \"ceiling light\", \"bbox\": [136, 305, 176, 327]},\n  {\"category\": \"ceiling light\", \"bbox\": [325, 235, 375, 275]},\n  {\"category\": \"ceiling light\", \"bbox\": [672, 268, 710, 295]},\n  {\"category\": \"ceiling light\", \"bbox\": [710, 310, 735, 325]},\n  {\"category\": \"ceiling light\", \"bbox\": [681, 160, 770, 208]},\n  {\"category\": \"display\", \"bbox\": [289, 242, 591, 497]},\n  {\"category\": \"display\", \"bbox\": [213, 295, 286, 352]},\n  {\"category\": \"inner door\", \"bbox\": [70, 400, 116, 497]},\n  {\"category\": \"inner door\", \"bbox\": [126, 393, 168, 497]},\n  {\"category\": \"inner door\", \"bbox\": [685, 390, 730, 449]},\n  {\"category\": \"shelf\", \"bbox\": [200, 417, 281, 509]},\n  {\"category\": \"sign\", \"bbox\": [925, 207, 970, 280]},\n  {\"category\": \"outer wall\", \"bbox\": [798, 224, 998, 556]}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770407131.4830594
+    },
+    "HIL_E_floor_2_mp4-0003_jpg.rf.13953d07ed38a50f0d2810ec9e8ee56d.jpg": {
+      "raw_text": "[\n  {\"ceiling light\": \"[28, 581, 102, 623]\"},\n  {\"ceiling light\": \"[262, 542, 341, 584]\"},\n  {\"ceiling light\": \"[668, 515, 771, 558]\"},\n  {\"ceiling light\": \"[629, 639, 688, 674]\"},\n  {\"shelf\": \"[34, 671, 120, 824]\"},\n  {\"display\": \"[99, 591, 199, 661]\"},\n  {\"sign\": \"[917, 488, 985, 592]\"},\n  {\"outer wall\": \"[11, 595, 217, 950]\"},\n  {\"outer wall\": \"[754, 508, 975, 806]\"},\n  {\"inner door\": \"[695, 670, 750, 847]\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770407589.4227428
+    },
+    "HIL_E_floor_2_mp4-0005_jpg.rf.89ff4d42463e6c1ba741ddca1f89839c.jpg": {
+      "raw_text": "\"ceiling light\": [18, 320, 125, 360]\n\"ceiling light\": [327, 170, 442, 248]\n\"ceiling light\": [889, 157, 965, 220]\n\"shelf\": [102, 442, 215, 670]\n\"sign\": [702, 227, 757, 618]\n\"display\": [114, 302, 240, 402]\n\"inner door\": [19, 480, 67, 597]\n\"inner door\": [52, 450, 82, 597]\n\"inner door\": [786, 418, 844, 535]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770407944.8347037,
+      "processing_errors": {
+        "json_parse": "JSONDecodeError('Extra data: line 2 column 1 (char 20)')"
+      }
+    },
+    "HIL_E_floor_2_mp4-0020_jpg.rf.a3d1351b83e7750114f84e2ce5942592.jpg": {
+      "raw_text": "[\n  {\n    \"label\": \"sink\",\n    \"bbox\": [\n      180,\n      580,\n      350,\n      700\n    ]\n  },\n  {\n    \"label\": \"shelf\",\n    \"bbox\": [\n      530,\n      370,\n      780,\n      900\n    ]\n  },\n  {\n    \"label\": \"display\",\n    \"bbox\": [\n      590,\n      175,\n      780,\n      370\n    ]\n  },\n  {\n    \"label\": \"paper dispenser\",\n    \"bbox\": [\n      385,\n      410,\n      425,\n      475\n    ]\n  },\n  {\n    \"label\": \"ceiling light\",\n    \"bbox\": [\n      550,\n      5,\n      750,\n      150\n    ]\n  },\n  {\n    \"label\": \"bin\",\n    \"bbox\": [\n      150,\n      700,\n      250,\n      800\n    ]\n  },\n  {\n    \"label\": \"sign\",\n    \"bbox\": [\n      220,\n      350,\n      270,\n      450\n    ]\n  }\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770408339.8332133
+    },
+    "HIL_E_floor_2_mp4-0021_jpg.rf.b6f0f177935fd66a33c525096ac4b98c.jpg": {
+      "raw_text": "[{\"bbox샛\n\n[{\"bbox\": [0, 270, 195, 745], \"label\": \"inner door\"}, {\"bbox\": [120, 0, 750, 110], \"label\": \"ceiling light\"}, {\"bbox\": [175, 430, 305, 620], \"label\": \"sign\"}, {\"bbox\": [325, 540, 390, 630], \"label\": \"bin\"}, {\"bbox\": [390, 535, 565, 625], \"label\": \"sink\"}, {\"bbox\": [590, 325, 685, 415], \"label\": \"paper dispenser\"}, {\"bbox\": [740, 280, 980, 860], \"label\": \"shelf\"}, {\"bbox\": [815, 75, 985, 290], \"label\": \"display\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770408613.6691146,
+      "processing_errors": {
+        "json_parse": "JSONDecodeError('Invalid control character at: line 1 column 9 (char 8)')"
+      }
+    },
+    "HIL_E_floor_2_mp4-0026_jpg.rf.28797c0707720ac669500ecda611e742.jpg": {
+      "raw_text": "[{\"bbox\": [827,17,908,108],\"label\":\"ceiling light\"},{\"bbox\": [519,524,994,847],\"label\":\"stairs\"},{\"bbox\": [7,530,563,995],\"label\":\"sign\"},{\"bbox\": [626,524,994,738],\"label\":\"window\"},{\"bbox\": [7,347,266,720],\"label\":\"column\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770408778.0038419
+    },
+    "HIL_E_floor_2_mp4-0030_jpg.rf.533542bcf97ed751ab8c1f2242a87a65.jpg": {
+      "raw_text": "[\n  {\"bbox\": [15, 330, 100, 370], \"label\": \"ceiling light\"},\n  {\"bbox\": [10, 400, 95, 440], \"label\": \"ceiling light\"},\n  {\"bbox\": [870, 200, 925, 240], \"label\": \"ceiling light\"},\n  {\"bbox\": [870, 330, 925, 370], \"label\": \"ceiling light\"},\n  {\"bbox\": [10, 440, 375, 630], \"label\": \"inner window\"},\n  {\"bbox\": [125, 380, 650, 780], \"label\": \"stairs\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770409096.4942203
+    },
+    "HIL_E_floor_2_mp4-0033_jpg.rf.fd2f524862ebcb356b72c76ad7650cc0.jpg": {
+      "raw_text": "{\"result\": \"[{\\\"category\\\": \\\"ceiling light\\\", \\\"bbox\\\": [185, 315, 338, 450]}, {\\\"category\\\": \\\"ceiling light\\\", \\\"bbox\\\": [70, 495, 155, 573.Drawable]}, {\\\"category\\\": \\\"ceiling light\\\", \\\"bbox\\\": [35, 560, 85, 613]}, {\\\"category\\\": \\\"cabinet\\\", \\\"bbox\\\": [366, 555, 529, 998]}, {\\\"category\\\": \\\"cabinet\\\", \\\"bbox\\\": [523, 520, 729, 998]}, {\\\"category\\\": \\\"cabinet\\\", \\\"bbox\\\": [272, 600, 382, 998]}, {\\\"category\\\": \\\"cabinet\\\", \\\"bbox\\\": [149, 593, 293, 998]}, {\\\"category\\\": \\\"inner door\\\", \\\"bbox\\\": [22, 610, 84, 998]}, {\\\"category\\\": \\\"inner door\\\", \\\"bbox\\\": [46, 593, 114, 998]}, {\\\"category\\\": \\\"inner door\\\", \\\"bbox\\\": [67, 575, 149, 998]}, {\\\"category\\\": \\\"outer wall\\\", \\\"bbox\\\": [0, 0, 115, 998]}]\"}",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770409550.0510006,
+      "processing_errors": {
+        "normalize": "ValueError(\"Detections must be a list, got <class 'dict'>\")"
+      }
+    },
+    "HIL_E_floor_2_mp4-0040_jpg.rf.aa797f19e78c196626fad9cfd0451fab.jpg": {
+      "raw_text": "{\"stages\": [{\"stage_number\": 1, \"stage_title\": \"Problem Identification\", \"stage_content\": \"Identify objects in the provided image based on the allowed list of categories.\", \"stage_details\": \"The task is to detect and list all visible objects in the image that match the specified categories. The image shows a large interior space with a staircase, glass walls, ceiling lights, and a grating-patterned floor.\"}, {\"stage_number\": 2, \"stage_title\": \"Object Detection\", \"stage_content\": \"Analyze the image to detect all objects matching the allowed categories.\", \"stage_details\": \"The following objects were detected:\\n\\n- **Stairs**: A large staircase structure with multiple steps.\\n- **Ceiling Light**: A visible light fixture on the ceiling.\\n- **Inner Window**: Glass walls inside the building, which qualify as inner windows.\\n- **Grating**: The floor features a grid-like pattern, consistent with a grating.\"}, {\"stage_number\": 3, \"stage_title\": \"Bounding Box Calculation\", \"stage_content\": \"Determine precise bounding boxes for each detected object.\", \"stage_details\": \"Using the image dimensions (assumed to be 1000x1000 pixels), the following bounding boxes were determined:\\n\\n- **Stairs**: [20, 200, 900, 650]\\n- **Ceiling Light**: [380, 100, 520, 150]\\n- **Inner Window**: [100, 150, 400, 350]\\n- **Grating**: [0, 400, 998, 998]\"}, {\"stage_number\": 4, \"stage_title\": \"Validation\", \"stage_content\": \"Verify that all detected objects are valid and fit the allowed categories.\", \"stage_details\": \"All detected objects match the allowed categories and are clearly visible in the image. No additional categories were detected.\"}, {\"stage_number\": 5, \"stage_title\": \"Output Preparation\", \"stage_content\": \"Format the results into a structured output.\", \"stage_details\": \"The final output includes a list of detected objects with their corresponding bounding boxes, formatted as required by the problem statement.\"}]}",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770409902.6144056,
+      "processing_errors": {
+        "normalize": "ValueError(\"Detections must be a list, got <class 'dict'>\")"
+      }
+    },
+    "HIL_E_floor_2_mp4-0045_jpg.rf.f32e7a0d7d06c249f2254212d6ca01e1.jpg": {
+      "raw_text": "[{\"category\": \"ceiling_light\", \"bbox\": [444, 34, 606, 146]}, {\"category\": \"fire_extinguisher\", \"bbox\": [350, 523, 388, 577]}, {\"category\": \"paper_dispenser\", \"bbox\": [348, 544, 394, 603]}, {\"category\": \"outer_door\", \"bbox\": [162, 440, 337, 703]}, {\"category\": \"outer_door\", \"bbox\": [356, 386, 547, 700]}, {\"category\": \"outer_door\", \"bbox\": [569, 278, 832, 726]}, {\"category\": \"outer_door\", \"bbox\": [820, 294, 995, 728]}, {\"category\": \"sign\", \"bbox\": [190, 460, 280, 550]}, {\"category\": \"sign\", \"bbox\": [443, 448, 495, 503]}, {\"category\": \"sign\", \"bbox\": [642, 375, 695, 450]}, {\"category\": \"sign\", \"bbox\": [750, 330, 825, 545]}, {\"category\": \"cabinet\", \"bbox\": [30, 485, 167, 700]}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770410281.9609542
+    },
+    "HIL_E_floor_2_mp4-0050_jpg.rf.35ca7ccca2f6e701b77a84f68c08061d.jpg": {
+      "raw_text": "[{\"bbox\": [0, 0, 295, 895], \"label\": \"column\"}, {\"bbox\": [146, 264, 508, 636], \"label\": \"stairs\"}, {\"bbox\": [811, 52, 921, 160], \"label\": \"ceiling light\"}, {\"bbox\": [871, 208, 927, 261], \"label\": \"ceiling light\"}, {\"bbox\": [58, 316, 187, 501], \"label\": \"sign\"}, {\"bbox\": [106, 790, 136, 835], \"label\": \"switch\"}, {\"bbox\": [173, 787, 201, 828], \"label\": \"switch\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770410479.0400114
+    },
+    "HIL_E_floor_2_mp4-0055_jpg.rf.43c35f4e13617170df635f510751e37f.jpg": {
+      "raw_text": "[{\"bbox\": [336, 207, 541, 998], \"label\": \"column\"}, {\"bbox\": [532, 462, 998, 875], \"label\": \"stairs\"}, {\"bbox\": [110, 367, 181, 407], \"label\": \"ceiling light\"}, {\"bbox\": [217, 477, 254, 498], \"label\": \"ceiling light\"}, {\"bbox\": [0, 466, 72, 747], \"label\": \"cabinet\"}, {\"bbox\": [63, 462, 96, 685], \"label\": \"cabinet\"}, {\"bbox\": [105, 506, 131, 667], \"label\": \"cabinet\"}, {\"bbox\": [131, 500, 155, 672], \"label\": \"cabinet\"}, {\"bbox\": [699, 329, 998, 532], \"label\": \"window\"}, {\"bbox\": [425, 508, 503, 678], \"label\": \"sign\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770410761.5068924
+    },
+    "HIL_E_floor_2_mp4-0058_jpg.rf.6e55c56f5215bb495f782c1e9abf3a0f.jpg": {
+      "raw_text": "[\n  {\"bbox_2d\": [170, 518, 640, 998], \"label\": \"stairs\"},\n  {\"bbox_2d\": [115, 421, 185, 451], \"label\": \"ceiling light\"},\n  {\"bbox_2d\": [0, 475, 257, 625], \"label\": \"inner window\"},\n  {\"bbox_2d\": [775, 738, 830, 811], \"label\": \"inner door\"},\n  {\"bbox_2d\": [725, 668, 765, 700], \"label\": \"display\"},\n  {\"bbox_2d\": [800, 710, 850, 780], \"label\": \"cabinet\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770411048.5365043
+    },
+    "HIL_E_floor_2_mp4-0061_jpg.rf.0e9a7dc83fa0cf1126af87c56736cb47.jpg": {
+      "raw_text": "[{\"bbox\":[250,400,998,850],\"label\":\"stairs\"},{\"bbox\":[50,300,250,800],\"label\":\"column\"},{\"bbox\":[110,550,180,680],\"label\":\"sign\"},{\"bbox\":[650,400,720,450],\"label\":\"ceiling light\"},{\"bbox\":[300,350,998,700],\"label\":\"window\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770411237.4904146
+    },
+    "HIL_E_floor_2_mp4-0068_jpg.rf.a23d4c7cf48ff942411b9e87d44557a0.jpg": {
+      "raw_text": "[{\"bbox\":[0,241,99,372],\"label\":\"sign\"},{\"bbox\":[81,337,221,489],\"label\":\"sign\"},{\"bbox\":[537,504,598,538],\"label\":\"ceiling light\"},{\"bbox\":[625,298,753,402],\"label\":\"ceiling light\"},{\"bbox\":[702,440,998,820],\"label\":\"outer wall\"},{\"bbox\":[712,574,764,793],\"label\":\"inner door\"},{\"bbox\":[762,572,812,793],\"label\":\"inner door\"},{\"bbox\":[809,568,865,793],\"label\":\"inner door\"},{\"bbox\":[508,542,615,878],\"label\":\"column\"},{\"bbox\":[168,485,442,863],\"label\":\"display\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770411473.8833268
+    },
+    "HIL_E_floor_2_mp4-0091_jpg.rf.657eaf8a1020c131b144263c2f4cfc27.jpg": {
+      "raw_text": "[\n  {\"bbox_2d\": [25, 475, 106, 528], \"label\": \"ceiling light\"},\n  {\"bbox_2d\": [333, 435, 431, 507], \"label\": \"ceiling light\"},\n  {\"bbox_2d\": [779, 380, 874, 448], \"label\": \"ceiling light\"},\n  {\"bbox_2d\": [618, 543, 676, 573], \"label\": \"ceiling light\"},\n  {\"bbox_2d\": [317, 615, 387, 682], \"label\": \"display\"},\n  {\"bbox_2d\": [405, 607, 576, 679], \"label\": \"display\"},\n  {\"bbox_2d\": [17, 517, 277, 760], \"label\": \"grating\"},\n  {\"bbox_2d\": [613, 578, 711, 706], \"label\": \"shelf\"},\n  {\"bbox_2d\": [837, 547, 979, 672], \"label\": \"whiteboard\"},\n  {\"bbox_2d\": [876, 298, 979, 670], \"label\": \"column\"},\n  {\"bbox_2d\": [152, 523, 629, 822], \"label\": \"inner wall\"},\n  {\"bbox_2d\": [706, 594, 751, 675], \"label\": \"inner door\"},\n  {\"bbox_2d\": [750, 592, 795, 675], \"label\": \"inner door\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770411820.6565526
+    },
+    "HIL_E_floor_2_mp4-0094_jpg.rf.3edddc0f49e127cd9b8707d0688cce7c.jpg": {
+      "raw_text": "[{\"bbox\": [0, 284, 86, 374], \"label\": \"ceiling light\"}, {\"bbox\": [381, 445, 461, 499], \"label\": \"ceiling light\"}, {\"bbox\": [753, 180, 912, 348], \"label\": \"ceiling light\"}, {\"bbox\": [0, 436, 324, 742], \"label\": \"cabinet\"}, {\"bbox\": [0, 407, 68, 511], \"label\": \"display\"}, {\"bbox\": [360, 384, 703, 755], \"label\": \"shelf\"}, {\"bbox\": [876, 554, 992, 704], \"label\": \"sign\"}, {\"bbox\": [761, 823, 794, 853], \"label\": \"outlet\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770412030.206141
+    },
+    "HIL_E_floor_2_mp4-0106_jpg.rf.7dc533cd22f57e86eb15af3a0fe060e7.jpg": {
+      "raw_text": "[{\"bbox\":[623,416,723,484],\"label\":\"ceiling light\"},{\"bbox\":[651,517,701,554],\"label\":\"ceiling light\"},{\"bbox\":[384,554,497,985],\"label\":\"inner door\"},{\"bbox\":[620,568,848,736],\"label\":\"display\"},{\"bbox\":[358,610,386,657],\"label\":\"outlet\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770412249.133287
+    },
+    "HIL_E_floor_2_mp4-0132_jpg.rf.81075aa390bbf5e84744b5802408086b.jpg": {
+      "raw_text": "[\n  {\"label\": \"ceiling light\", \"bbox\": [447, 185, 576, 240]},\n  {\"label\": \"display\", \"bbox\": [734, 170, 955, 505]},\n  {\"label\": \"inner door\", \"bbox\": [103, 253, 309, 667]},\n  {\"label\": \"inner door\", \"bbox\": [309, 285, 472, 530]},\n  {\"label\": \"sign\", \"bbox\": [165, 290, 265, 425]},\n  {\"label\": \"column\", \"bbox\": [595, 200, 677, 450]},\n  {\"label\": \"grating\", \"bbox\": [200, 650, 700, 800]}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770412573.805877
+    },
+    "HIL_E_floor_2_mp4-0144_jpg.rf.9aa6f04d036815c7c8251a0490b5e207.jpg": {
+      "raw_text": "[{\"bbox\": [0, 538, 60, 600], \"label\": \"fire extinguisher\"}, {\"bbox\": [366, 466, 436, 512], \"label\": \"ceiling light\"}, {\"bbox\": [436, 498, 496, 533], \"label\": \"ceiling light\"}, {\"bbox\": [590, 328, 998, 845], \"label\": \"display\"}, {\"bbox\": [578, 180, 803, 850], \"label\": \"column\"}, {\"bbox\": [0, 363, 385, 952], \"label\": \"outer wall\"}, {\"bbox\": [360, 560, 525, 655], \"label\": \"inner door\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770412823.9901993
+    },
+    "HIL_E_floor_4_mp4-0002_jpg.rf.a9113ecf73d7d24029f9a6c37ac637b2.jpg": {
+      "raw_text": "[{\"bbox\":[398,624,467,665],\"label\":\"ceiling light\"},{\"bbox\":[736,442,862,545],\"label\":\"ceiling light\"},{\"bbox\":[34,443,420,997],\"label\":\"column\"},{\"bbox\":[127,727,145,752],\"label\":\"fire extinguisher\"},{\"bbox\":[136,726,160,753],\"label\":\"fire extinguisher\"},{\"bbox\":[0,607,255,916],\"label\":\"outer wall\"},{\"bbox\":[382,653,675,907],\"label\":\"partition\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770412986.8698742
+    },
+    "HIL_E_floor_4_mp4-0009_jpg.rf.e1a5b838ce7b0bdd94d08f20587e5874.jpg": {
+      "raw_text": "[\n  {\"bbox\": [877, 120, 961, 170], \"label\": \"ceiling light\"},\n  {\"bbox\": [0, 0, 998, 500], \"label\": \"window\"},\n  {\"bbox\": [0, 250, 998, 998], \"label\": \"grating\"},\n  {\"bbox\": [0, 150, 900, 800], \"label\": \"display\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770413241.5234518
+    },
+    "HIL_E_floor_4_mp4-0017_jpg.rf.83b5302638c2064c1530b9101953f866.jpg": {
+      "raw_text": "[\n  [0, 96, 273, 731, \"window\"],\n  [242, 278, 599, 660, \"inner door\"],\n  [320, 308, 347, 660, \"column\"],\n  [273, 599, 318, 638, \"bin\"],\n  [465, 352, 502, 374, \"ceiling light\"]\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770413565.464885
+    },
+    "HIL_E_floor_4_mp4-0019_jpg.rf.ca059e9872078d3adf2a772795b68739.jpg": {
+      "raw_text": "[{\"category\": \"outer wall\", \"bbox\": \"[0, 146, 416, 998]\"}, {\"category\": \"ceiling light\", \"bbox\": \"[443, 456, 545, 530]\"}, {\"category\": \"ceiling light\", \"bbox\": \"[370, 636, 426, 684]\"}, {\"category\": \"ceiling light\", \"bbox\": \"[340, 680, 390, 724]\"}, {\"category\": \"ceiling light\", \"bbox\": \"[300, 730, 350, 770]\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770413945.7388034
+    },
+    "HIL_E_floor_4_mp4-0026_jpg.rf.172ae24fe7fccfc69156dac850a18b7b.jpg": {
+      "raw_text": "<category>ceiling light</category><bbox>149 42 361 222</bbox>\n<category>ceiling light</category><bbox>221 436 288 491</bbox>\n<category>ceiling light</category><bbox>480 477 558 517</bbox>\n<category>ceiling light</category><bbox>771 303 875 389</bbox>\n<category>outer wall</category><bbox>0 364 272 998</bbox>\n<category>column</category><bbox>683 515 718 630</bbox>",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770414307.6166596,
+      "processing_errors": {
+        "json_parse": "ValueError('No JSON array found in model output.')"
+      }
+    },
+    "HIL_E_floor_4_mp4-0030_jpg.rf.603ecb178998a2e9f84bbcd55de2d52f.jpg": {
+      "raw_text": "The image depicts a tunnel with distinct structural and functional elements that align with the provided label list. Below is the analysis of detectable objects based on the allowed labels:\n\n---\n\n### **1. Ceiling Light**  \n- **Description**: A bright, circular light fixture mounted on the curved ceiling.  \n- **Bounding Box**: `[704, 110, 895, 302]`  \n- **Justification**: The light is clearly visible at the top-center portion of the image, fitting the definition of a \"ceiling light.\"  \n\n---\n\n### **2. Sign**  \n- **Description**: A small white rectangular sign affixed to the wooden wall.  \n- **Bounding Box**: `[260, 560, 340, 650]`  \n- **Justification**: The sign is clearly visible on the left side of the wall, matching the label \"sign.\"  \n\n---\n\n### **3. Switch**  \n- **Description**: A small white square control panel on the wall.  \n- **Bounding Box**: `[870, 630, 905, 672]`  \n- **Justification**: The white square matches the appearance of a \"switch\" and is positioned on the wall to the right of the sign.  \n\n---\n\n### **4. Inner Door**  \n- **Description**: A dark rectangular opening on the right side of the tunnel.  \n- **Bounding Box**: `[900, 550, 998, 998]`  \n- **Justification**: The opening is consistent with an \"inner door\" (a non-external, interior access point).  \n\n---\n\n### **Why Not \"Outer Wall\"?**  \nWhile the wooden structure of the tunnel could be interpreted as an \"outer wall,\" the label \"outer wall\" is typically reserved for exterior structural components (e.g., building facades). In this context, the tunnel appears to be an interior space, so the wooden walls are more accurately described as part of the tunnel’s internal structure rather than a standalone \"outer wall.\" Thus, it is excluded to maintain accuracy.\n\n---\n\n### **Final List of Detected Objects**  \n```json\n[\n  {\"bbox\": [704, 110, 895, 302], \"label\": \"ceiling light\"},\n  {\"bbox\": [260, 560, 340, 650], \"label\": \"sign\"},\n  {\"bbox\": [870, 630, 905, 672], \"label\": \"switch\"},\n  {\"bbox\": [900, 550, 998, 998], \"label\": \"inner door\"}\n]\n```",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770414614.8025408,
+      "processing_errors": {
+        "json_parse": "JSONDecodeError('Extra data: line 1 column 21 (char 20)')"
+      }
+    },
+    "HIL_E_floor_4_mp4-0044_jpg.rf.5a73b43bfd2639fe185e91278fdee36f.jpg": {
+      "raw_text": "[{\"bbox_2d\": [532, 104, 728, 304], \"label\": \"ceiling light\"}, {\"bbox_2d\": [815, 402, 928, 488], \"label\": \"ceiling light\"}, {\"bbox_2d\": [900, 500, 965, 560], \"label\": \"ceiling light\"}, {\"bbox_2d\": [5, 533, 450, 997], \"label\": \"inner door\"}, {\"bbox_2d\": [1, 325, 900, 997], \"label\": \"partition\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770414925.1285486
+    },
+    "HIL_E_floor_4_mp4-0050_jpg.rf.4341587f41713061da0a8e84e5d23817.jpg": {
+      "raw_text": "[{\"bbox\":[0,386,998,998],\"label\":\"cabinet\"},{\"bbox\":[0,54,125,245],\"label\":\"ceiling light\"},{\"bbox\":[820,236,955,352],\"label\":\"ceiling light\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770415028.9085464
+    },
+    "HIL_E_floor_4_mp4-0063_jpg.rf.e6e59341d37328785eb1c97b48631fb8.jpg": {
+      "raw_text": "[{\"bbox\": [0, 340, 850, 998], \"label\": \"cabinet\"}, {\"bbox\": [500, 40, 720, 240], \"label\": \"ceiling light\"}, {\"bbox\": [900, 400, 998, 500], \"label\": \"ceiling light\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770415230.3830144
+    },
+    "HIL_E_floor_4_mp4-0069_jpg.rf.16e82d02fb3e004e2f5e1e32e411c93d.jpg": {
+      "raw_text": "[\n  {\"bbox\": [0, 0, 426, 975], \"label\": \"column\"},\n  {\"bbox\": [317, 385, 345, 409], \"label\": \"ceiling light\"},\n  {\"bbox\": [373, 437, 395, 456], \"label\": \"ceiling light\"},\n  {\"bbox\": [428, 278, 476, 321], \"label\": \"ceiling light\"},\n  {\"bbox\": [850, 101, 943, 177], \"label\": \"ceiling light\"},\n  {\"bbox\": [550, 236, 761, 488], \"label\": \"inner door\"},\n  {\"bbox\": [806, 273, 998, 493], \"label\": \"sign\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770415520.2227013
+    },
+    "HIL_E_floor_4_mp4-0071_jpg.rf.2e273eef4b2b6545fbb39857b23121d7.jpg": {
+      "raw_text": "[\n  {\"bbox_2d\": [580, 650, 650, 710], \"label\": \"ceiling light\"},\n  {\"bbox_2d\": [650, 610, 720, 670], \"label\": \"ceiling light\"},\n  {\"bbox_2d\": [770, 425, 850, 495], \"label\": \"ceiling light\"},\n  {\"bbox_2d\": [0, 285, 440, 998], \"label\": \"cabinet\"},\n  {\"bbox_2d\": [530, 660, 560, 700], \"label\": \"sign\"},\n  {\"bbox_2d\": [620, 500, 890, 780], \"label\": \"partition\"},\n  {\"bbox_2d\": [745, 550, 820, 800], \"label\": \"inner door\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770415824.4408817
+    },
+    "HIL_E_floor_4_mp4-0077_jpg.rf.66646622ba5163fd2242fc0ab09aafa0.jpg": {
+      "raw_text": "[{\"bbox\":[20,20,350,250],\"label\":\"ceiling light\"},{\"bbox\":[180,90,350,720],\"label\":\"column\"},{\"bbox\":[0,200,150,600],\"label\":\"inner door\"},{\"bbox\":[350,270,980,650],\"label\":\"display\"},{\"bbox\":[110,350,250,630],\"label\":\"sign\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770416049.8413966
+    },
+    "HIL_E_floor_4_mp4-0078_jpg.rf.89cd057eaad452c10be735a64220c4d9.jpg": {
+      "raw_text": "[\n  {\"bbox\": [377, 0, 615, 114], \"label\": \"ceiling light\"},\n  {\"bbox\": [851, 340, 921, 412], \"label\": \"ceiling light\"},\n  {\"bbox\": [929, 408, 979, 457], \"label\": \"ceiling light\"},\n  {\"bbox\": [0, 538, 837, 998], \"label\": \"display\"},\n  {\"bbox\": [0, 555, 303, 594], \"label\": \"sign\"},\n  {\"bbox\": [387, 560, 618, 590], \"label\": \"sign\"},\n  {\"bbox\": [0, 441, 837, 998], \"label\": \"outer wall\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770416361.6453195
+    },
+    "HIL_E_floor_4_mp4-0081_jpg.rf.4a0cfb6d98138e22c14c701ec4e58f88.jpg": {
+      "raw_text": "[\n  {\"label\": \"ceiling light\", \"bbox\": [503, 356, 620, 464]},\n  {\"label\": \"ceiling light\", \"bbox\": [630, 445, 683, 502]},\n  {\"label\": \"ceiling light\", \"bbox\": [711, 511, 747, 540]},\n  {\"label\": \"bench\", \"bbox\": [552, 660, 998, 746]},\n  {\"label\": \"bin\", \"bbox\": [490, 700, 578, 876]},\n  {\"label\": \"bin\", \"bbox\": [355, 775, 508, 985]},\n  {\"label\": \"display\", \"bbox\": [12, 548, 379, 940]},\n  {\"label\": \"sign\", \"bbox\": [0, 530, 168, 612]},\n  {\"label\": \"outer wall\", \"bbox\": [0, 330, 367, 955]}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770416679.9027042
+    },
+    "HIL_E_floor_4_mp4-0086_jpg.rf.75b8319fba108643f0d3264924e7548c.jpg": {
+      "raw_text": "The objects present in the image that match the specified categories are:\n\n- **ceiling light**: The circular light fixture mounted on the ceiling.  \n  Bounding box: `[380, 0, 620, 150]`\n\n- **grating**: The horizontal metal panels forming the ceiling structure.  \n  Bounding box: `[0, 0, 998, 480]`\n\n- **sign**: The wall covered with posters and printed text.  \n  Bounding box: `[0, 480, 998, 990]`\n\n- **display**: The yellow rectangular panel on the turnstile.  \n  Bounding box: `[430, 880, 530, 920]`  \n\nThese objects align with the provided category list and are visible in the described scene.",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770417060.5193508,
+      "processing_errors": {
+        "json_parse": "JSONDecodeError('Extra data: line 1 column 19 (char 18)')"
+      }
+    },
+    "HIL_E_floor_4_mp4-0092_jpg.rf.73ff8756620d4c41987aacbef858c9e5.jpg": {
+      "raw_text": "Based on the analysis of the provided image (an interior lobby space), the following objects are present and detected:\n\n---\n\n### **1. Bench**  \n- **Description**: A long seating area on the right side of the image.  \n- **Bounding Box**: `[700, 640, 990, 760]`  \n- **Reason**: The bench is clearly visible as a horizontal seating structure toward the bottom-right of the image.\n\n---\n\n### **2. Sign**  \n- **Description**: A wall-mounted text sign on the left side of the image.  \n- **Bounding Box**: `[0, 220, 240, 350]`  \n- **Reason**: The sign displays the text \"ment Architektur stration\" above the entrance area.\n\n---\n\n### **3. Ceiling Light**  \n- **Description**: A hanging light fixture in the ceiling.  \n- **Bounding Box**: `[620, 260, 680, 300]`  \n- **Reason**: One of the visible ceiling lights is positioned near the center of the ceiling.\n\n---\n\n### **4. Inner Door**  \n- **Description**: Glass doors leading to an internal office area on the left side of the image.  \n- **Bounding Box**: `[100, 350, 350, 700]`  \n- **Reason**: These glass doors are part of the internal structure between the lobby and the office space.\n\n---\n\n### **5. Partition**  \n- **Description**: A horizontal counter or barrier separating the reception area from the main lobby.  \n- **Bounding Box**: `[450, 500, 990, 600]`  \n- **Reason**: This partition runs across the image and divides the space between the reception area and the lobby.\n\n---\n\n### **6. Display**  \n- **Description**: A wall-mounted display (e.g., board or screen) behind the counter.  \n- **Bounding Box**: `[450, 400, 550, 550]`  \n- **Reason**: A rectangular display with visual content is visible on the wall behind the partition.\n\n---\n\n### **Summary**  \nAll detected objects are consistent with the allowed labels and are clearly visible in the image. No additional objects (e.g., outer door, wall, or office equipment) meet the criteria for detection within the provided constraints.\n\n---\n\n### **Final Answer**  \n```json\n[\n  {\"label\": \"Bench\", \"bbox\": [700, 640, 990, 760]},\n  {\"label\": \"Sign\", \"bbox\": [0, 220, 240, 350]},\n  {\"label\": \"Ceiling light\", \"bbox\": [620, 260, 680, 300]},\n  {\"label\": \"Inner door\", \"bbox\": [100, 350, 350, 700]},\n  {\"label\": \"Partition\", \"bbox\": [450, 500, 990, 600]},\n  {\"label\": \"Display\", \"bbox\": [450, 400, 550, 550]}\n]\n```",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770417403.9707246,
+      "processing_errors": {
+        "json_parse": "JSONDecodeError('Extra data: line 1 column 21 (char 20)')"
+      }
+    },
+    "HIL_E_floor_4_mp4-0103_jpg.rf.a7376aeb77fa314f23e1a2f7e269498c.jpg": {
+      "raw_text": "[\n  {\"bbox\": [78, 372, 253, 553], \"label\": \"ceiling light\"},\n  {\"bbox\": [885, 243, 976, 372], \"label\": \"ceiling light\"},\n  {\"bbox\": [375, 727, 455, 793], \"label\": \"ceiling light\"},\n  {\"bbox\": [217, 815, 269, 859], \"label\": \"ceiling light\"},\n  {\"bbox\": [714, 627, 785, 687], \"label\": \"ceiling light\"},\n  {\"bbox\": [665, 742, 694, 776], \"label\": \"ceiling light\"},\n  {\"bbox\": [936, 519, 992, 604], \"label\": \"ceiling light\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770417703.129729
+    },
+    "HIL_E_floor_4_mp4-0108_jpg.rf.6bcb7745b74a90807939dbea5a23b523.jpg": {
+      "raw_text": "[{\"bbox\":[67,395,100,445],\"label\":\"ceiling light\"},{\"bbox\":[375,457,442,507],\"label\":\"ceiling light\"},{\"bbox\":[832,222,936,307],\"label\":\"ceiling light\"},{\"bbox\":[140,490,178,527],\"label\":\"sign\"},{\"bbox\":[198,408,995,673],\"label\":\"outer wall\"},{\"bbox\":[433,592,487,692],\"label\":\"inner door\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770417958.0641818
+    },
+    "HIL_E_floor_4_mp4-0120_jpg.rf.963ff649045dde507b9568b69e4f8133.jpg": {
+      "raw_text": "$$\n\\boxed{[{\"column\": \"[157, 2, 372, 688]\"}, {\"ceiling light\": \"[24, 301, 72, 322]\"}, {\"ceiling light\": \"[377, 293, 403, 312]\"}, {\"ceiling light\": \"[578, 226, 615, 255]\"}, {\"ceiling light\": \"[597, 131, 680, 181]\"}, {\"stairs\": \"[420, 533, 750, 636]\"}, {\"display\": \"[380, 307, 485, 422]\"}, {\"inner door\": \"[12, 372, 83, 445]\"}, {\"inner door\": \"[82, 370, 142, 433]\"}, {\"inner door\": \"[144, 356, 191, 410]\"}, {\"sign\": \"[205, 300, 235, 330]\"}, {\"outer wall\": \"[703, 244, 828, 524]\"}, {\"grating\": \"[0, 364, 998, 998]\"}]}\n$$",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770418356.5416596
+    },
+    "HIL_E_floor_4_mp4-0123_jpg.rf.5809c62b64bae5bddcd17ba22cf2f4f0.jpg": {
+      "raw_text": "[{\"bbox\":[55,159,114,203],\"label\":\"ceiling light\"},{\"bbox\":[265,185,302,214],\"label\":\"ceiling light\"},{\"bbox\":[447,138,493,173],\"label\":\"ceiling light\"},{\"bbox\":[591,161,624,185],\"label\":\"ceiling light\"},{\"bbox\":[494,0,565,43],\"label\":\"ceiling light\"},{\"bbox\":[0,500,998,998],\"label\":\"grating\"},{\"bbox\":[180,470,875,800],\"label\":\"stairs\"},{\"bbox\":[572,237,683,329],\"label\":\"display\"},{\"bbox\":[728,0,998,700],\"label\":\"outer wall\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770418600.1083288
+    },
+    "HIL_E_floor_4_mp4-0133_jpg.rf.ae2803fecb85dcaa60b618b51c8178db.jpg": {
+      "raw_text": "[{\"bbox\":[337,34,364,59],\"label\":\"ceiling light\"},{\"bbox\":[0,456,278,790],\"label\":\"column\"},{\"bbox\":[564,0,630,33],\"label\":\"sign\"},{\"bbox\":[386,555,674,792],\"label\":\"grating\"},{\"bbox\":[124,104,397,389],\"label\":\"inner door\"},{\"bbox\":[580,0,998,373],\"label\":\"outer wall\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770418784.3740127
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0000_jpg.rf.c1c74c496ba6837cded8ee19d11d8b70.jpg": {
+      "raw_text": "The image contains the following objects from the specified categories, each with their bounding boxes:\n\n1. **outer door**  \n   - Bounding box: `[0, 0, 384, 625]` (left door)  \n   - Bounding box: `[400, 0, 998, 625]` (right door)  \n   *The entrance features a pair of glass doors, which are part of the building's exterior facade.*\n\n2. **window**  \n   - Bounding box: `[500, 0, 998, 500]`  \n   *Windows are visible on the building's facade beyond the entrance, extending from the top of the structure to the mid-section.*\n\n3. **grating**  \n   - Bounding box: `[100, 500, 800, 625]`  \n   *The floor has a grated or patterned surface, consistent with a walkway or patio area in front of the building.*\n\n4. **outer wall**  \n   - Bounding box: `[0, 0, 998, 625]`  \n   *The building's exterior wall spans the entire visible area, encompassing the doors, windows, and surrounding structure.*\n\n### Summary of Detected Objects:\n| Category      | Bounding Box(es)       |\n|---------------|-------------------------|\n| outer door    | `[0, 0, 384, 625]`, `[400, 0, 998, 625]` |\n| window        | `[500, 0, 998, 500]`   |\n| grating       | `[100, 500, 800, 625]`  |\n| outer wall    | `[0, 0, 998, 625]`      |\n\nThese objects collectively represent a typical building entrance with glass doors, windows, and a grated floor pattern. The bounding boxes are derived from standard object detection conventions for the given context.",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770419355.2902029,
+      "processing_errors": {
+        "json_parse": "JSONDecodeError('Extra data: line 1 column 17 (char 16)')"
+      }
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0003_jpg.rf.98353383ea1232b92349887e49ce3fa5.jpg": {
+      "raw_text": "[{\"bbox\": [120, 0, 680, 680], \"label\": \"inner door\"}, {\"bbox\": [450, 500, 550, 600], \"label\": \"grating\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770419648.231362
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0016_jpg.rf.eaa60bbca4f30f9f987853690f100e4d.jpg": {
+      "raw_text": "The image provided is a fisheye view of a single window, where the window structure (including the frame and glass) is visible. After analyzing the image:\n\n- The fisheye distortion causes the top portion to curve, but the window glass and frame are centered in the image.\n- The window starts vertically at approximately 200 pixels from the top (where the curved roof ends) and extends to the bottom of the image.\n- Horizontally, the window spans the entire width of the image (from 0 to 998 pixels).\n\nGiven the standard image size assumption of 1000 × 1000 pixels (common in such contexts for absolute pixel coordinates), the bounding box for the window is:\n- **x_min = 0** (left edge of the image)\n- **y_min = 200** (top of the window glass/frame)\n- **x_max = 998** (right edge of the image)\n- **y_max = 998** (bottom of the image)\n\nThis rectangle encompasses the entire window structure (frame and glass) in the image, as required by the task to detect \"the window.\"\n\n**Output:**  \n`[0, 200, 998, 998]`",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770420261.1407893
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0017_jpg.rf.cbf768a806e85ffdc30a60cf2c518f12.jpg": {
+      "raw_text": "[{\"bench\": \"[100, 480, 350, 600]\"}, {\"ceiling light\": \"[450, 200, 500, 250]\"}, {\"inner door\": \"[400, 350, 450, 450]\"}, {\"outer wall\": \"[500, 250, 800, 500]\"}, {\"inner window\": \"[0, 0, 998, 998]\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770420651.501633
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0027_jpg.rf.0d9c6c9ad373d1dead0bd41bcb913d2a.jpg": {
+      "raw_text": "[\n  {\"bbox_2d\": [0, 0, 400, 500], \"label\": \"window\"},\n  {\"bbox_2d\": [450, 0, 500, 550], \"label\": \"column\"},\n  {\"bbox_2d\": [700, 0, 750, 50], \"label\": \"ceiling light\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770420969.1241112
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0032_jpg.rf.2576976c4aa55e9157d6799e61ab6bb6.jpg": {
+      "raw_text": "[{\"bbox\": [0, 400, 998, 998], \"label\": \"inner window\"}, {\"bbox\": [350, 400, 450, 998], \"label\": \"column\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770421352.8384154
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0040_jpg.rf.072a01f0e9796aed2f5da561d78b0516.jpg": {
+      "raw_text": "[\n  {\"bbox\": [0, 0, 200, 750], \"label\": \"window\"},\n  {\"bbox\": [700, 100, 900, 200], \"label\": \"ceiling light\"},\n  {\"bbox\": [0, 300, 999, 999], \"label\": \"grating\"},\n  {\"bbox\": [750, 150, 800, 400], \"label\": \"inner door\"},\n  {\"bbox\": [850, 150, 900, 400], \"label\": \"inner door\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770421714.4255102
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0052_jpg.rf.bbf25d8181dec0ae153f5983f00547df.jpg": {
+      "raw_text": "[{\"bbox\": [50, 0, 850, 550], \"label\": \"window\"}, {\"bbox\": [0, 450, 999, 999], \"label\": \"grating\"}, {\"bbox\": [100, 0, 350, 600], \"label\": \"column\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770421958.2170877
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0056_jpg.rf.9ce29a76a54693b1ca9091e27b027fdc.jpg": {
+      "raw_text": "[{\"bbox\":[350,380,500,980],\"label\":\"column\"},{\"bbox\":[600,400,800,700],\"label\":\"window\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770422115.9765828
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0058_jpg.rf.5947598d3c9cb0e2d5bcbb1dc9a883cd.jpg": {
+      "raw_text": "[\n  {\"bbox_2d\": [0, 0, 350, 550], \"label\": \"window\"},\n  {\"bbox_2d\": [150, 300, 850, 950], \"label\": \"grating\"},\n  {\"bbox_2d\": [750, 100, 850, 150], \"label\": \"ceiling light\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770422473.3030238
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0063_jpg.rf.478ae5929898a28687222154b2a9db0c.jpg": {
+      "raw_text": "[\n  {\"bbox\": [2, 2, 996, 996], \"label\": \"outer window\"},\n  {\"bbox\": [300, 140, 310, 150], \"label\": \"ceiling light\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770422824.5998142
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0064_jpg.rf.9d66232f234c17bce74016e8ca2eaf9f.jpg": {
+      "raw_text": "[{\"bbox\": [0, 145, 998, 998], \"label\": \"window\"}, {\"bbox\": [154, 336, 336, 998], \"label\": \"column\"}, {\"bbox\": [947, 304, 998, 413], \"label\": \"lamp\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770423092.2852714
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0084_jpg.rf.4bc86bacf084c6ad682c1a0b39c9e135.jpg": {
+      "raw_text": "[\n  {\"bbox\": [0, 0, 450, 650], \"label\": \"window\"},\n  {\"bbox\": [0, 400, 998, 998], \"label\": \"grating\"},\n  {\"bbox\": [650, 30, 750, 100], \"label\": \"ceiling light\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770423390.4827504
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0085_jpg.rf.37472cd11f2797ed12a54bb68446af33.jpg": {
+      "raw_text": "[\n  {\"category\": \"ceiling light\", \"bbox\": [70, 100, 120, 150]},\n  {\"category\": \"outer door\", \"bbox\": [175, 0, 765, 500]},\n  {\"category\": \"grating\", \"bbox\": [120, 150, 850, 800]}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770423740.179716
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0095_jpg.rf.d67fdf850be79391d8df4f811908eeaf.jpg": {
+      "raw_text": "[{\"bbox\":[190,150,350,290],\"label\":\"ceiling light\"},{\"bbox\":[40,350,120,410],\"label\":\"ceiling light\"},{\"bbox\":[115,375,245,475],\"label\":\"sign\"},{\"bbox\":[230,490,330,770],\"label\":\"inner door\"},{\"bbox\":[400,580,500,680],\"label\":\"display\"},{\"bbox\":[470,580,540,650],\"label\":\"display\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770423993.8000038
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0097_jpg.rf.c06ef13d6d7d763549c0b8f77d4dc9b3.jpg": {
+      "raw_text": "[\n  {\"bbox\": [11, 170, 175, 325], \"label\": \"sign\"},\n  {\"bbox\": [489, 494, 736, 708], \"label\": \"display\"},\n  {\"bbox\": [151, 407, 345, 779], \"label\": \"inner door\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770424266.3612273
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0115_jpg.rf.ea8b90a824e4169ff5e6c010173d8f5c.jpg": {
+      "raw_text": "The detected objects in the image, along with their corresponding bounding boxes, are as follows:\n\n1. **outer door**:  \n   - Bounding Box: `[340, 195, 935, 655]`  \n   - Description: The main entrance door is positioned centrally on the right side of the image. Its coordinates are derived from visual alignment with the surrounding walls and spatial context.\n\n2. **sign**:  \n   - Bounding Box: `[720, 230, 775, 280]`  \n   - Description: A red \"EXIT\" sign located on the upper portion of the door. Its rectangular shape and position align with standard emergency signage conventions.\n\n3. **fire extinguisher**:  \n   - Bounding Box: `[695, 190, 730, 225]`  \n   - Description: A circular white sign above the exit sign, indicating a fire extinguisher. This is a common design for fire safety equipment indicators.\n\n4. **outer wall**:  \n   - Bounding Box: `[0, 10, 525, 990]`  \n   - Description: The large curved wall on the left side of the image forms the outer boundary of the space. It spans vertically from near the top to the bottom of the image, defining the left edge of the room.\n\nThese bounding boxes accurately reflect the presence of the specified objects based on spatial relationships and typical real-world design patterns. No other objects from the provided label list are clearly identifiable in the image. \n\n---\n\n**Final Answer:**  \n```json\n[\n  {\"bbox_2d\": [340, 195, 935, 655], \"label\": \"outer door\"},\n  {\"bbox_2d\": [720, 230, 775, 280], \"label\": \"sign\"},\n  {\"bbox_2d\": [695, 190, 730, 225], \"label\": \"fire extinguisher\"},\n  {\"bbox_2d\": [0, 10, 525, 990], \"label\": \"outer wall\"}\n]\n```",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770424657.2551544,
+      "processing_errors": {
+        "json_parse": "JSONDecodeError('Extra data: line 1 column 21 (char 20)')"
+      }
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0134_jpg.rf.398989e34745190e076c750d5654fb69.jpg": {
+      "raw_text": "[{\"bbox\": [0, 0, 795, 998], \"label\": \"outer wall\"}, {\"bbox\": [800, 300, 998, 700], \"label\": \"outer wall\"}, {\"bbox\": [875, 135, 960, 205], \"label\": \"ceiling light\"}, {\"bbox\": [830, 295, 940, 370], \"label\": \"sign\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770424903.4677138
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0138_jpg.rf.6c8f689b7127df106d7d468f0881bc3e.jpg": {
+      "raw_text": "[{\"bbox\": [700, 90, 880, 280], \"label\": \"ceiling light\"}, {\"bbox\": [800, 470, 970, 600], \"label\": \"sign\"}, {\"bbox\": [0, 300, 650, 998], \"label\": \"column\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770425162.2435844
+    },
+    "HIL_E_floor_glass_2_vrs_mp4-0169_jpg.rf.7132342834c4ddcb82f425502a1aa4b7.jpg": {
+      "raw_text": "[\n  {\"bbox\": [650, 370, 756, 424], \"label\": \"ceiling light\"},\n  {\"bbox\": [690, 492, 760, 524], \"label\": \"ceiling light\"},\n  {\"bbox\": [760, 220, 998, 644], \"label\": \"window\"},\n  {\"bbox\": [430, 512, 554, 852], \"label\": \"display\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770425477.8813546
+    },
+    "HIL_stairwell_mp4-0003_jpg.rf.90c3c73e11026f67b32c7ff11db4411e.jpg": {
+      "raw_text": "[{\"bbox\":[0,230,138,363],\"label\":\"ceiling light\"},{\"bbox\":[179,0,404,127],\"label\":\"ceiling light\"},{\"bbox\":[547,385,606,427],\"label\":\"ceiling light\"},{\"bbox\":[645,323,700,374],\"label\":\"ceiling light\"},{\"bbox\":[751,292,800,340],\"label\":\"ceiling light\"},{\"bbox\":[251,494,993,996],\"label\":\"stairs\"},{\"bbox\":[0,449,416,877],\"label\":\"window\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770425721.3794124
+    },
+    "HIL_stairwell_mp4-0009_jpg.rf.06581ebc073a994222044035c5186b81.jpg": {
+      "raw_text": "[\n  {\"bbox\": [135, 400, 200, 450], \"label\": \"bench\"},\n  {\"bbox\": [570, 0, 640, 550], \"label\": \"column\"},\n  {\"bbox\": [0, 0, 900, 550], \"label\": \"window\"},\n  {\"bbox\": [320, 700, 860, 998], \"label\": \"stairs\"},\n  {\"bbox\": [0, 0, 998, 550], \"label\": \"outer wall\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770426141.0161855
+    },
+    "HIL_stairwell_mp4-0016_jpg.rf.ba538e7fa01f5bca2bd8c179e3f69b59.jpg": {
+      "raw_text": "[{\"bbox\":[1,1,998,998],\"label\":\"stairs\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770426164.4934063
+    },
+    "HIL_stairwell_mp4-0018_jpg.rf.7c9991379b8bbcd3bd7689df0418a35a.jpg": {
+      "raw_text": "[\n  {\n    \"category\": \"stairs\",\n    \"bbox\": [\n      100,\n      150,\n      900,\n      750\n    ]\n  },\n  {\n    \"category\": \"grating\",\n    \"bbox\": [\n      200,\n      600,\n      800,\n      750\n    ]\n  },\n  {\n    \"category\": \"ceiling light\",\n    \"bbox\": [\n      150,\n      50,\n      200,\n      100\n    ]\n  },\n  {\n    \"category\": \"ceiling light\",\n    \"bbox\": [\n      450,\n      50,\n      500,\n      100\n    ]\n  },\n  {\n    \"category\": \"ceiling light\",\n    \"bbox\": [\n      750,\n      50,\n      800,\n      100\n    ]\n  }\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770426710.1958752
+    },
+    "HIL_stairwell_mp4-0020_jpg.rf.5b10fbaf67dc1c0b4902dae15d568212.jpg": {
+      "raw_text": "[\n  {\n    \"label\": \"stairs\",\n    \"bbox\": [0, 500, 700, 998]\n  },\n  {\n    \"label\": \"ceiling light\",\n    \"bbox\": [50, 240, 110, 290]\n  },\n  {\n    \"label\": \"ceiling light\",\n    \"bbox\": [180, 300, 240, 350]\n  },\n  {\n    \"label\": \"outer wall\",\n    \"bbox\": [500, 300, 998, 800]\n  },\n  {\n    \"label\": \"inner door\",\n    \"bbox\": [700, 600, 800, 750]\n  },\n  {\n    \"label\": \"sign\",\n    \"bbox\": [700, 400, 730, 450]\n  }\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770427041.6049645
+    },
+    "HIL_stairwell_mp4-0023_jpg.rf.10493424274293309aeee4fb82567c1d.jpg": {
+      "raw_text": "[{\"bbox\":[690,385,800,495],\"label\":\"ceiling light\"},{\"bbox\":[580,500,670,600],\"label\":\"ceiling light\"},{\"bbox\":[460,600,550,700],\"label\":\"ceiling light\"},{\"bbox\":[500,650,800,850],\"label\":\"stairs\"},{\"bbox\":[0,250,400,800],\"label\":\"window\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770427295.594252
+    },
+    "HIL_stairwell_mp4-0037_jpg.rf.66d3d4e8a62acbee5d2c99faf8cc7659.jpg": {
+      "raw_text": "[{\"bbox\": [76, 88, 215, 253], \"label\": \"ceiling light\"}, {\"bbox\": [699, 503, 776, 572], \"label\": \"ceiling light\"}, {\"bbox\": [726, 597, 994, 998], \"label\": \"stairs\"}, {\"bbox\": [0, 250, 420, 998], \"label\": \"window\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770427507.5874994
+    },
+    "HIL_stairwell_mp4-0048_jpg.rf.3baadf8f030745d8186194744289118f.jpg": {
+      "raw_text": "[{\"bbox\":[100,100,900,900],\"label\":\"stairs\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770427656.1984456
+    },
+    "HIL_stairwell_mp4-0062_jpg.rf.6041a243e1209d6bd95533b4394a727e.jpg": {
+      "raw_text": "[\n  {\"bbox_2d\": [150, 320, 650, 700], \"label\": \"stairs\"},\n  {\"bbox_2d\": [320, 160, 350, 180], \"label\": \"ceiling light\"},\n  {\"bbox_2d\": [700, 390, 750, 500], \"label\": \"inner door\"},\n  {\"bbox_2d\": [200, 50, 250, 500], \"label\": \"column\"},\n  {\"bbox_2d\": [350, 320, 400, 400], \"label\": \"window\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770428038.466595
+    },
+    "HXE_B1_241205_mp4-0000_jpg.rf.0ebc567567f3b7b6ffc6ff316bda0666.jpg": {
+      "raw_text": "[{\"bbox\": [100, 150, 120, 170], \"label\": \"fire extinguisher\"}, {\"bbox\": [110, 130, 130, 150], \"label\": \"sign\"}, {\"bbox\": [160, 120, 340, 480], \"label\": \"inner door\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770428203.3334122
+    },
+    "HXE_B1_241205_mp4-0002_jpg.rf.693e1e353faa95692711d518b353f886.jpg": {
+      "raw_text": "[{\"bbox\":[0,460,95,600],\"label\":\"inner window\"},{\"bbox\":[100,550,245,675],\"label\":\"inner window\"},{\"bbox\":[150,290,340,450],\"label\":\"ceiling light\"},{\"bbox\":[285,750,500,995],\"label\":\"inner door\"},{\"bbox\":[275,785,290,820],\"label\":\"sign\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770428396.250179
+    },
+    "HXE_B1_241205_mp4-0009_jpg.rf.a769c67728e6971f7f8e1198fd250eeb.jpg": {
+      "raw_text": "The detected objects in the image are as follows, with their respective bounding boxes determined based on the fisheye view of the indoor space:\n\n- **Column** at the central position: `[480, 0, 630, 575]`  \n- **Column** to the left of the center: `[250, 0, 350, 375]`  \n- **Column** to the right of the center: `[700, 0, 800, 350]`  \n- **Column** on the far right: `[850, 0, 950, 250]`  \n- **Outer door** with an exit sign: `[100, 150, 250, 300]`  \n- **Window** on the wall: `[350, 150, 500, 250]`  \n- **Sign** (exit sign): `[150, 200, 175, 225]`  \n- **Bin** (stacked boxes): `[0, 300, 150, 500]`  \n- **Ceiling light** fixture: `[350, 20, 450, 50]`  \n\nThese objects represent the key elements visible in the indoor space described in the image.\n\n\\boxed{[{\"category\": \"column\", \"bbox\": [480, 0, 630, 575]}, {\"category\": \"column\", \"bbox\": [250, 0, 350, 375]}, {\"category\": \"column\", \"bbox\": [700, 0, 800, 350]}, {\"category\": \"column\", \"bbox\": [850, 0, 950, 250]}, {\"category\": \"outer door\", \"bbox\": [100, 150, 250, 300]}, {\"category\": \"window\", \"bbox\": [350, 150, 500, 250]}, {\"category\": \"sign\", \"bbox\": [150, 200, 175, 225]}, {\"category\": \"bin\", \"bbox\": [0, 300, 150, 500]}, {\"category\": \"ceiling light\", \"bbox\": [350, 20, 450, 50]}]}",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770428857.282913,
+      "processing_errors": {
+        "json_parse": "JSONDecodeError('Extra data: line 1 column 19 (char 18)')"
+      }
+    },
+    "HXE_B1_241205_mp4-0015_jpg.rf.244db9284c53bbdf6b66274b009f3bde.jpg": {
+      "raw_text": "[{\"bbox\": [300, 280, 580, 395], \"label\": \"ceiling light\"}, {\"bbox\": [530, 0, 760, 990], \"label\": \"column\"}, {\"bbox\": [440, 700, 470, 770], \"label\": \"fire extinguisher\"}, {\"bbox\": [140, 380, 360, 560], \"label\": \"window\"}, {\"bbox\": [450, 620, 650, 820], \"label\": \"inner door\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770429082.572242
+    },
+    "HXE_B1_241205_mp4-0031_jpg.rf.a3cd72a4843a1aa35e6b0a4a3d0e5e35.jpg": {
+      "raw_text": "{\n  \"elevator\": [\n    {\"bbox_2d\": [50, 70, 250, 385], \"label\": \"elevator\"}\n  ],\n  \"sign\": [\n    {\"bbox_2d\": [160, 70, 200, 90], \"label\": \"sign\"}\n  ],\n  \"column\": [\n    {\"bbox_2d\": [390, 80, 470, 350], \"label\": \"column\"},\n    {\"bbox_2d\": [750, 200, 875, 475], \"label\": \"column\"}\n  ],\n  \"ceiling light\": [\n    {\"bbox_2d\": [755, 125, 825, 150], \"label\": \"ceiling light\"}\n  ],\n  \"inner window\": [\n    {\"bbox_2d\": [350, 150, 650, 280], \"label\": \"inner window\"}\n  ]\n}\n</answer>\n</response>",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770429446.5918348,
+      "processing_errors": {
+        "json_parse": "JSONDecodeError('Extra data: line 3 column 4 (char 62)')"
+      }
+    },
+    "HXE_B1_241205_mp4-0043_jpg.rf.1e4cd758f31b62e6d605d224fec98369.jpg": {
+      "raw_text": "[{\"bbox\":[150,520,270,630],\"label\":\"inner window\"},{\"bbox\":[370,40,850,250],\"label\":\"ceiling light\"},{\"bbox\":[290,450,390,998],\"label\":\"column\"},{\"bbox\":[570,430,790,540],\"label\":\"inner window\"},{\"bbox\":[590,690,910,998],\"label\":\"inner door\"},{\"bbox\":[690,650,750,690],\"label\":\"sign\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770429714.416735
+    },
+    "HXE_B1_241205_mp4-0072_jpg.rf.4becd9f3b43a150d5c4d783dd660d010.jpg": {
+      "raw_text": "[{\"bbox\": [70, 130, 250, 270], \"label\": \"inner window\"}, {\"bbox\": [300, 0, 600, 100], \"label\": \"ceiling light\"}, {\"bbox\": [380, 530, 980, 930], \"label\": \"shelf\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770429938.0098562
+    },
+    "HXE_B2_241205_mp4-0033_jpg.rf.49eadb33ee990fc0213440ac64d5101d.jpg": {
+      "raw_text": "[\n  {\"bbox\": [40, 50, 280, 370], \"label\": \"window\"},\n  {\"bbox\": [480, 5, 650, 45], \"label\": \"ceiling light\"},\n  {\"bbox\": [330, 30, 770, 700], \"label\": \"shelf\"},\n  {\"bbox\": [750, 400, 880, 760], \"label\": \"ladder\"},\n  {\"bbox\": [335, 30, 550, 150], \"label\": \"bin\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770430214.3136265
+    },
+    "HXE_B2_241205_mp4-0039_jpg.rf.d3ff32d46eb7a8ac0e1b52fe195972d7.jpg": {
+      "raw_text": "[{\"window\": \"[282, 3, 557, 363]\"}, {\"outer door\": \"[0, 158, 257, 884]\"}, {\"sign\": \"[245, 599, 434, 878]\"}, {\"bin\": \"[435, 548, 856, 912]\"}, {\"shelf\": \"[494, 230, 715, 672]\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770430576.4864514
+    },
+    "HXE_B2_241205_mp4-0055_jpg.rf.2b8f649c85a5fc642ce5f69eb60d1b9b.jpg": {
+      "raw_text": "[{\"bbox\":[0,370,125,592],\"label\":\"window\"},{\"bbox\":[157,347,373,637],\"label\":\"window\"},{\"bbox\":[413,327,681,647],\"label\":\"window\"},{\"bbox\":[150,685,454,998],\"label\":\"cabinet\"},{\"bbox\":[467,801,568,882],\"label\":\"sink\"},{\"bbox\":[0,0,998,998],\"label\":\"kitchen\"},{\"bbox\":[636,754,692,800],\"label\":\"bin\"},{\"bbox\":[620,800,695,875],\"label\":\"bin\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770430823.267615
+    },
+    "HXE_C1_no_columns_241205_mp4-0000_jpg.rf.867cedfb309e56f84232a19c50581e27.jpg": {
+      "raw_text": "[\n  {\"bbox\": [0, 75, 175, 360], \"label\": \"inner window\"},\n  {\"bbox\": [0, 360, 245, 600], \"label\": \"heating\"},\n  {\"bbox\": [250, 80, 500, 520], \"label\": \"inner door\"},\n  {\"bbox\": [505, 80, 755, 540], \"label\": \"outer door\"},\n  {\"bbox\": [650, 160, 700, 200], \"label\": \"sign\"},\n  {\"bbox\": [450, 370, 480, 400], \"label\": \"switch\"},\n  {\"bbox\": [430, 370, 450, 400], \"label\": \"outlet\"},\n  {\"bbox\": [410, 370, 430, 400], \"label\": \"hanger\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770431133.7971525
+    },
+    "HXE_C1_no_columns_241205_mp4-0123_jpg.rf.cd9a037f2ad503bfd3f905c213e120e7.jpg": {
+      "raw_text": "[{\"bbox\":[245,405,775,753],\"label\":\"inner window\"},{\"bbox\":[500,0,780,395],\"label\":\"ceiling light\"},{\"bbox\":[0,0,145,700],\"label\":\"column\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770431402.2343752
+    },
+    "HXE_C1_no_columns_241205_mp4-0138_jpg.rf.6810e2814adc567e415b404acdf9db4a.jpg": {
+      "raw_text": "",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770431666.514214,
+      "processing_errors": {
+        "json_parse": "ValueError('No JSON array found in model output.')"
+      }
+    },
+    "STF_mp4-0014_jpg.rf.d9cdf69df3ef721577507fcde787e91f.jpg": {
+      "raw_text": "[\n  {\"bbox\": [0, 427, 998, 997], \"label\": \"kitchen\"},\n  {\"bbox\": [0, 571, 998, 997], \"label\": \"cabinet\"},\n  {\"bbox\": [427, 237, 526, 312], \"label\": \"ceiling light\"},\n  {\"bbox\": [745, 348, 998, 592], \"label\": \"inner window\"},\n  {\"bbox\": [0, 368, 102, 476], \"label\": \"inner door\"},\n  {\"bbox\": [229, 491, 317, 554], \"label\": \"partition\"}\n]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770431950.4704783
+    },
+    "STF_mp4-0018_jpg.rf.5da10336f6592c0369b0c231aa7d38ed.jpg": {
+      "raw_text": "[{\"bbox\":[395,470,505,565],\"label\":\"ceiling light\"},{\"bbox\":[500,550,998,800],\"label\":\"inner window\"}]",
+      "width": 640,
+      "height": 640,
+      "timestamp": 1770432118.2625227
+    }
+  }
+}
