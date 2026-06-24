@@ -1,0 +1,28 @@
+{
+  "split": "valid",
+  "yolo_baseline": {
+    "precision": 0.75,
+    "recall": 0.7704918032786885,
+    "f1": 0.7601078167115902,
+    "TP": 282,
+    "FP": 94,
+    "FN": 84
+  },
+  "yolo_qwen_mode1": {
+    "precision": 0.7513227513227513,
+    "recall": 0.7759562841530054,
+    "f1": 0.7634408602150538,
+    "TP": 284,
+    "FP": 94,
+    "FN": 82
+  },
+  "routing_stats": {
+    "auto_kept": 376,
+    "overlap_dropped": 0,
+    "qwen_sent": 101,
+    "qwen_kept": 2,
+    "qwen_dropped": 99,
+    "floor_dropped": 795
+  },
+  "dF1": 0.0033330435034635286
+}

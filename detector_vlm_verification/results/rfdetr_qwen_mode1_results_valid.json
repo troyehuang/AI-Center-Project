@@ -1,0 +1,28 @@
+{
+  "split": "valid",
+  "rfdetr_baseline": {
+    "precision": 0.7460732984293194,
+    "recall": 0.7786885245901639,
+    "f1": 0.7620320855614974,
+    "TP": 285,
+    "FP": 97,
+    "FN": 81
+  },
+  "rfdetr_qwen_mode1": {
+    "precision": 0.7192982456140351,
+    "recall": 0.7841530054644809,
+    "f1": 0.7503267973856209,
+    "TP": 287,
+    "FP": 112,
+    "FN": 79
+  },
+  "routing_stats": {
+    "auto_kept": 382,
+    "overlap_dropped": 0,
+    "qwen_sent": 406,
+    "qwen_kept": 17,
+    "qwen_dropped": 389,
+    "floor_dropped": 8212
+  },
+  "dF1": -0.01170528817587646
+}
